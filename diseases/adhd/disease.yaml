@@ -2,7 +2,7 @@
 id: adhd
 name: "ADHD"
 category: mental
-tracking: proposed
+tracking: active
 summary: "A brain development condition that causes ongoing trouble with attention, impulse control or hyperactivity."
 toll:
   text: "About 7 million US children aged 3 to 17 ever diagnosed (CDC, 2022 data)."
@@ -14,7 +14,7 @@ status:
   level: 2
   why: "Medicines and behavioral therapy control symptoms for many people, but they work only while used."
   today: "Stimulants such as methylphenidate and amphetamines reduce symptoms for most people who take them; non-stimulants are an option for others. Behavioral therapy and skills training help, especially in children. In July 2026 the FDA approved centanafadine (Simtriyo), a new kind of non-stimulant."
-  last_reviewed: null
+  last_reviewed: '2026-12-01'
 treatment:
   best:
   - "Stimulant medicines"
@@ -24,6 +24,20 @@ treatment:
   burden_note: "Daily pills, often for years, with side effects such as poor appetite and sleep trouble."
 forecast:
   bottleneck: biology-limited
+  normal:
+    p2035: 2
+    p2045: 7
+    median: 2075
+    low: 2045
+    high: 2100
+  faster:
+    p2035: 5
+    p2045: 15
+    median: 2060
+    low: 2038
+    high: 2100
+  faster_note: "Better understanding of the brain circuits behind ADHD would help most."
+  outlook: "Medicines and behavioral therapy control symptoms for many people, but only while they are used. A cure would need a way to change brain development or function for good, and no late-stage trial aims for that."
 pipeline: []
 recent:
 - date: "2026-07"

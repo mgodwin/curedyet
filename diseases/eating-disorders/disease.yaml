@@ -2,7 +2,7 @@
 id: eating-disorders
 name: "Eating disorders"
 category: mental
-tracking: proposed
+tracking: active
 summary: "Serious mental illnesses, including anorexia, bulimia and binge eating disorder, marked by harmful eating and deep concern about weight and shape."
 toll:
   text: "About 16 million people in 2021, including 3.4 million children and teens (WHO)."
@@ -11,7 +11,7 @@ status:
   level: 3
   why: "Many people fully recover with treatment, but fewer than half do within a few years and anorexia has one of the highest death rates of any mental illness."
   today: "Family-based therapy, cognitive behavioral therapy and nutritional rehabilitation are the main treatments. A 2023 review found about 46% of patients recovered overall, rising to about two thirds after 10 years. No drug is approved for anorexia."
-  last_reviewed: null
+  last_reviewed: '2026-12-01'
 treatment:
   best:
   - "Family-based therapy"
@@ -21,6 +21,20 @@ treatment:
   burden_note: "Months to years of therapy, sometimes hospital stays; access to specialist care is limited."
 forecast:
   bottleneck: biology-limited
+  normal:
+    p2035: 3
+    p2045: 10
+    median: 2065
+    low: 2040
+    high: 2100
+  faster:
+    p2035: 6
+    p2045: 18
+    median: 2054
+    low: 2036
+    high: 2100
+  faster_note: "Better understanding of the biology of anorexia and faster trials of new treatments would help most."
+  outlook: "Many people fully recover with treatment, but fewer than half do within a few years, and anorexia has one of the highest death rates of any mental illness. No drug is approved for anorexia, and no late-stage trial aims at a cure."
 pipeline: []
 recent: []
 next_milestone: null

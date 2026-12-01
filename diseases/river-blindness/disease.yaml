@@ -2,7 +2,7 @@
 id: river-blindness
 name: "River blindness (onchocerciasis)"
 category: infectious
-tracking: proposed
+tracking: active
 summary: "A worm infection spread by blackfly bites near rivers that causes severe itching, skin damage and blindness."
 toll:
   text: "171.6 million people treated in 26 countries in 2024 (WHO)."
@@ -11,7 +11,7 @@ status:
   level: 2
   why: "Yearly ivermectin kills the young worms and prevents blindness, but the adult worms survive for years, so treatment must continue."
   today: "Community-wide ivermectin controls symptoms and stops spread when taken for years. Colombia, Ecuador, Mexico, Guatemala and, in 2025, Niger have been verified free of the disease. There is no approved drug that kills the adult worm in a short course."
-  last_reviewed: null
+  last_reviewed: '2026-12-01'
 treatment:
   best:
   - "Ivermectin (yearly or twice yearly)"
@@ -19,6 +19,20 @@ treatment:
   burden_note: "A single dose of tablets once or twice a year, for 10 to 15 years."
 forecast:
   bottleneck: design-limited
+  normal:
+    p2035: 6
+    p2045: 22
+    median: 2050
+    low: 2033
+    high: 2095
+  faster:
+    p2035: 12
+    p2045: 34
+    median: 2044
+    low: 2031
+    high: 2085
+  faster_note: "Faster design of drugs that kill adult worms would help most."
+  outlook: "Yearly ivermectin kills young worms and prevents blindness, but adult worms live for years, so treatment must continue. A drug that kills adult worms, such as emodepside in Phase 2, or elimination would end the need."
 pipeline:
 - name: "Emodepside (DNDi and Bayer)"
   stage: "Phase 2"

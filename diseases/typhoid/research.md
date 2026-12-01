@@ -10,9 +10,11 @@ Evidence behind this disease's record. Every claim in disease.yaml should trace 
 
 ## Research log
 
+- 2026-12-01: Activated from proposed. Set reached and reached_easy to about 1950 (chloramphenicol).
 - 2026-11-22: Added as a proposed disease at Mark's request. Level, toll and treatment drafted from the sources above; forecasts left for the next rotation update.
 
 ## Open questions
 
 - Add a prevention ladder block now that conjugate vaccines exist.
 - Track azithromycin resistance; if it spreads, level 4 may slip.
+- Confirm the reached year (1950, approximate) against a historical source.

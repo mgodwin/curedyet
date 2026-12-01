@@ -9,9 +9,11 @@ Evidence behind this disease's record. Every claim in disease.yaml should trace 
 
 ## Research log
 
+- 2026-12-01: Activated from proposed. Set reached to about 2009 (NECT combination therapy).
 - 2026-11-22: Added as a proposed disease at Mark's request. Level, toll and treatment drafted from the sources above; forecasts left for the next rotation update.
 
 ## Open questions
 
 - Find the published cure rate for fexinidazole in late-stage disease to confirm level 4.
 - Check when acoziborole might be registered.
+- Confirm the reached year (2009, approximate) against a historical source.

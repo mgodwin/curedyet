@@ -21,7 +21,7 @@ status:
     raises cure rates in stage II-III. Metastatic disease is treated with targeted drugs (EGFR, ALK,
     ROS1, HER2 and others) or immunotherapy, which give years of control for some but rarely cure. Small
     cell lung cancer is still rarely cured.
-  last_reviewed: '2026-11-15'
+  last_reviewed: '2026-12-01'
 treatment:
   best:
   - Surgery or stereotactic radiation for early disease
@@ -100,6 +100,9 @@ pipeline:
   effect_note: If approved for first-line use, it would meaningfully lengthen survival in extensive small
     cell lung cancer, but few patients would be cured.
 recent:
+- date: 2026-11
+  text: "FDA gave accelerated approval to neladalkib (Nelkarmi) for previously treated advanced ALK-positive lung cancer."
+  url: https://www.ajmc.com/view/november-fda-approvals-bring-new-options-across-5-cancers
 - date: 2026-02
   text: Zongertinib became an approved oral option for HER2-mutant lung cancer.
   url: https://www.mdlinx.com/article/the-biggest-fda-decision-drops-in-2026-so-far-oncology-approvals/4WRnWWH8XhXAO0mgWJJvfm

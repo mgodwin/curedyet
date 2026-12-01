@@ -46,10 +46,10 @@ signals:
   url: https://www.pulse.bot/ai/news/fda-deploys-elsa-40-and-halo-platform-to-accelerate-regulatory-workflows-7ebf77d1-777e-46e5-a066-d69ced7debf5/
   value: Elsa 4.0 with agentic features; generative AI use reported above 80% of staff; no published review-time
     impact
-- asOf: 2026-05
+- asOf: 2026-11
   name: FDA leadership
-  url: https://www.clinicaltrialsarena.com/news/makary-resigns-with-diamantas-named-as-acting-fda-commissioner/
-  value: acting commissioner (Diamantas) after Makary resigned in May 2026
+  url: https://www.pharmexec.com/view/white-house-withdraws-dr-heidi-overton-nomination-fda-commissioner-report
+  value: still an acting commissioner; the White House withdrew nominee Heidi Overton on Nov 18, 2026
 watch: Voucher-style 1-2 month reviews extended beyond a pilot or codified in PDUFA VIII; FDA accepting
   a biomarker surrogate for Alzheimer's prevention or aging; a confirmed permanent commissioner.
 sources:

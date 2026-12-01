@@ -20,7 +20,7 @@ status:
     with Optune tumor treating fields. Median survival is still well under two years, and tumors with
     unmethylated MGMT respond worst. Recurrent disease has no reliably effective option; bevacizumab delays
     progression but does not extend survival.
-  last_reviewed: '2026-11-03'
+  last_reviewed: '2026-12-01'
 treatment:
   best:
   - Maximal safe resection
@@ -82,11 +82,7 @@ recent:
   text: Penn's dual-target CAR-T showed durable tumor shrinkage in some recurrent patients and no delayed
     toxicity at ASCO 2026.
   url: https://www.ascopost.com/news/september-2026/bivalent-car-t-cell-therapy-shows-no-delayed-toxicity-and-promising-survival-in-recurrent-glioblastoma/
-next_milestone:
-  date: '2026-11-12'
-  url: https://www.soc-neuro-onc.org/meetings-education/31st-society-for-neuro-oncology-annual-meeting-education-day
-  what: Society for Neuro-Oncology 2026 Annual Meeting in Philadelphia (Nov 12-15), main venue for new
-    CAR-T and trial data.
+next_milestone: null
 ai:
   impact: some
   note: AI is mostly used for MRI and pathology analysis and for drug repurposing screens, with no AI-discovered

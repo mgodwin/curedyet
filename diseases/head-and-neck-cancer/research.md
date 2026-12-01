@@ -26,9 +26,11 @@ Evidence behind this disease's record. Every claim in disease.yaml should trace 
 - [Chaturvedi et al., JCO 2018: HPV vaccination and oral HPV infection (PubMed)](https://pubmed.ncbi.nlm.nih.gov/29182497/) - NHANES; about 88% lower prevalence of oral HPV 16/18/6/11 in vaccinated young adults; population effect modest because of low uptake, especially in men
 - [CIDRAP: HPV vaccination and head and neck cancer (2026)](https://www.cidrap.umn.edu/human-papillomavirus-hpv/people-vaccinated-against-hpv-have-lower-risk-head-and-neck-cancer-study) - Int J Infect Dis; 1.4 million records; vaccination at 9-26 linked to 68% fewer head and neck and 91% fewer oropharyngeal cancers; small case numbers, observational
 - [Nikolov et al., JMIR 2021: Deep learning segmentation of head and neck anatomy](https://www.jmir.org/2021/7/e26151/) - 3D U-Net outlines 21 organs at risk on planning CT at expert level
+- [AJMC: November FDA approvals across 5 cancers (Nov 2026)](https://www.ajmc.com/view/november-fda-approvals-bring-new-options-across-5-cancers) - amivantamab SC approval
 
 ## Research log
 
+- 2026-12-01: Full review. FDA granted accelerated approval to subcutaneous amivantamab for recurrent or metastatic head and neck squamous cell cancer after platinum and PD-1 therapy (Nov 5, 2026). It treats advanced disease, so the cure forecast is unchanged.
 - 2026-11-05: First full record. Split into HPV-positive oropharyngeal cancer (non-metastatic), early and advanced HPV-negative cancer, and recurrent or metastatic disease, because HPV status changes outlook more than site does. Survival from SEER (2016-2022), RTOG 1016 and KEYNOTE-048. Prevention block placed on the HPV-positive variant only, since HPV vaccination does not prevent tobacco- and alcohol-related cancers.
 
 ## Open questions

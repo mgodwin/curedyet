@@ -20,7 +20,7 @@ status:
     of DLBCL patients are cured with R-CHOP or Pola-R-CHP. Relapsed aggressive disease can still be cured
     in a share of patients with CAR-T or bispecific antibodies. Follicular and other indolent lymphomas
     usually relapse over years and are managed as chronic disease.
-  last_reviewed: '2026-11-03'
+  last_reviewed: '2026-12-01'
 treatment:
   best:
   - R-CHOP or Pola-R-CHP for DLBCL

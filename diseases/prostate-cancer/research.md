@@ -14,6 +14,7 @@ Evidence behind this disease's record. Every claim in disease.yaml should trace 
 
 ## Research log
 
+- 2026-12-01: Full review. No approval, rejection or pivotal readout found since the last review. Forecast unchanged.
 - 2026-11-04: FDA approved talazoparib plus enzalutamide on Oct 26, 2026; stale next milestone removed and the short-range forecast voided.
 - 2026-11-04: Added status.groups rating each stage on the cure ladder with its own burden and survival.
 - 2026-11-03: Baseline research for the first Cure Watch snapshot (level, treatment, pipeline, forecasts).

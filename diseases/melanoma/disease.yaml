@@ -21,7 +21,7 @@ status:
     CTLA-4 or LAG-3 combinations and BRAF/MEK inhibitors produce long-term survival in roughly half of
     advanced patients. Adjuvant immunotherapy lowers relapse after surgery, and a personalized mRNA vaccine
     added to pembrolizumab cut recurrence further in a phase 3 trial.
-  last_reviewed: '2026-11-03'
+  last_reviewed: '2026-12-01'
 treatment:
   best:
   - Surgical excision
@@ -76,10 +76,7 @@ recent:
 - date: 2026-01
   text: ACS reported distant-stage melanoma 5-year survival climbed from 16% to 35%.
   url: https://pressroom.cancer.org/cancer-statistics-report-2026
-next_milestone:
-  date: '2026-11-11'
-  url: https://www.onclive.com/view/adjuvant-intismeran-autogene-plus-pembrolizumab-improves-rfs-and-dmfs-in-melanoma
-  what: Full INTerpath-001 results for intismeran plus pembrolizumab slated for publication in NEJM.
+next_milestone: null
 ai:
   impact: some
   note: Personalized mRNA vaccines like intismeran rely on computational neoantigen selection, and AI

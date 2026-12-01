@@ -1,14 +1,9 @@
 # Dated events that could move forecasts.
-- date: 2026-11
+- date: 2026-12
   disease: epilepsy
-  event: 'Epilepsy: FDA decision on whether to accept the azetukalner NDA for review (about 60 days after
-    the Sept 2026 submission)'
+  event: 'Epilepsy: FDA decision on whether to accept the azetukalner NDA for review (Sept 2026 submission;
+    acceptance not yet announced)'
   url: https://www.neurologylive.com/view/xenon-submits-new-drug-application-azetukalner-treatment-focal-seizures
-- date: '2026-11-30'
-  disease: breast-cancer
-  event: 'Breast cancer: FDA decision on giredestrant as adjuvant therapy for early ER-positive breast
-    cancer (lidERA).'
-  url: https://www.curetoday.com/view/breast-cancer-treatments-awaiting-fda-decisions-4-to-watch
 - date: 2026-12
   disease: ibd
   event: 'Crohn''s & ulcerative colitis: Abivax plans to submit obefazimod NDA for ulcerative colitis
@@ -63,6 +58,10 @@
   disease: hypertension
   event: 'High blood pressure: FDA decision on lorundrostat for blood pressure not controlled on other drugs'
   url: https://www.sec.gov/Archives/edgar/data/1933414/000193341426000082/mlys2026q18kex991.htm
+- date: '2026-12-23'
+  disease: myeloma
+  event: 'Multiple myeloma: FDA decision on anito-cel, a BCMA CAR-T, for myeloma after four or more prior lines'
+  url: https://www.sec.gov/Archives/edgar/data/1786205/000119312526063955/d112937dex991.htm
 - date: '2026-12-31'
   disease: h5n1
   event: 'H5N1 bird flu: Polymarket ''New Pandemic in 2026'' resolves; H5N1 is the main candidate (trading

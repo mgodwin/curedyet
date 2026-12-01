@@ -29,6 +29,7 @@ Evidence behind this disease's record. Every claim in disease.yaml should trace 
 
 ## Research log
 
+- 2026-12-01: Full review. No approval, rejection or pivotal readout found since the last review. Forecast unchanged.
 - 2026-11-05: Baseline research for the first Cure Watch record. Split into smoldering, newly diagnosed and relapsed or refractory variants, since myeloma is not staged like solid tumours and outlook and treatment differ by phase. Rated all three at level 2, with explicit discussion of the emerging "cured for some" evidence.
 
 ## Open questions

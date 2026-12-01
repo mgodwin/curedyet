@@ -2,7 +2,7 @@
 id: gout
 name: "Gout"
 category: metabolic
-tracking: proposed
+tracking: active
 summary: "A painful arthritis caused by uric acid crystals building up in the joints."
 toll:
   text: "About 56 million people in 2020, rising to 96 million by 2050 (Lancet Rheumatology, 2024)."
@@ -11,7 +11,7 @@ status:
   level: 2
   why: "Daily urate-lowering pills dissolve crystals and stop attacks for most people, but gout returns if they stop."
   today: "Allopurinol and febuxostat lower uric acid and, taken long term, prevent flares. Pegloticase infusions help the small group whose gout resists pills. Many patients are under-treated or stop their pills."
-  last_reviewed: null
+  last_reviewed: '2026-12-01'
 treatment:
   best:
   - "Allopurinol"
@@ -21,6 +21,20 @@ treatment:
   burden_note: "One cheap pill a day, long term, after an early period of flare prevention."
 forecast:
   bottleneck: access-limited
+  normal:
+    p2035: 3
+    p2045: 10
+    median: 2062
+    low: 2040
+    high: 2100
+  faster:
+    p2035: 6
+    p2045: 18
+    median: 2052
+    low: 2036
+    high: 2095
+  faster_note: "Better uptake of today's pills would help most patients sooner than new science."
+  outlook: "Daily urate-lowering pills dissolve crystals and stop attacks for most people, but gout returns if they stop. SEL-212, an enzyme treatment for hard-to-treat gout, is under FDA review. A cure would need lasting control without daily pills."
 pipeline:
 - name: "SEL-212 (pegadricase with ImmTOR)"
   stage: "Filed"

@@ -2,7 +2,7 @@
 id: preterm-birth
 name: "Complications of preterm birth"
 category: other
-tracking: proposed
+tracking: active
 summary: "Health problems in babies born before 37 weeks, such as breathing trouble, infections and brain bleeds, which can kill or leave lasting disability."
 toll:
   text: "About 900,000 child deaths in 2019, the leading cause of death under age 5 (WHO)."
@@ -11,7 +11,7 @@ status:
   level: 3
   why: "In rich countries almost all preterm babies survive, but many of the earliest-born live with lasting disability."
   today: "Neonatal intensive care, steroids before birth, kangaroo mother care and breathing support save most preterm babies in high-income countries. In the poorest countries most babies born before 32 weeks die within days. WHO says three quarters of these deaths could be prevented with current low-cost care."
-  last_reviewed: null
+  last_reviewed: '2026-12-01'
 treatment:
   best:
   - "Antenatal corticosteroids"
@@ -21,6 +21,20 @@ treatment:
   burden_note: "Weeks to months of hospital care for the earliest babies; survivors may need lifelong support."
 forecast:
   bottleneck: access-limited
+  normal:
+    p2035: 2
+    p2045: 8
+    median: 2068
+    low: 2042
+    high: 2100
+  faster:
+    p2035: 5
+    p2045: 15
+    median: 2056
+    low: 2038
+    high: 2100
+  faster_note: "Better understanding of why labor starts early would help most."
+  outlook: "In rich countries almost all preterm babies survive, but many of the earliest-born live with lasting disability. A cure would mean preventing preterm birth or its harms, and no late-stage trial does that reliably."
 pipeline: []
 recent: []
 next_milestone: null

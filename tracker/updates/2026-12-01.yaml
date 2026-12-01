@@ -1,0 +1,46 @@
+date: '2026-12-01'
+week: 5
+headline: "Cancers reviewed, pipeline gates checked and 21 new conditions now tracked. The FDA approved giredestrant, the first new hormone therapy for early breast cancer in over 20 years."
+summary: "Reviewed all 23 cancers and the seven pipeline stages, and refreshed the Ebola toll. Twenty-one proposed conditions got forecasts and joined the tracker. No level, treatment burden, long-range forecast or stage odds changed, so the acceleration index stays at 21%. The breast cancer check resolved yes, the epilepsy check was lowered, and one check was added."
+changes:
+- target: "Breast cancer check: FDA approves giredestrant by 2026-12-31"
+  from: 85
+  to: 100
+  why: "Resolved yes: the FDA approved giredestrant (Wilserdly) on Nov 23, 2026."
+  url: https://www.roche.com/media/releases/med-cor-2026-11-23
+  disease: breast-cancer
+- target: "Epilepsy check: FDA accepts azetukalner NDA by 2026-12-31"
+  from: 80
+  to: 70
+  why: "Still no acceptance announced, about 70 days after the September submission."
+  url: https://www.neurologylive.com/view/xenon-submits-new-drug-application-azetukalner-treatment-focal-seizures
+  disease: epilepsy
+news:
+- text: "Breast cancer: The FDA approved giredestrant (Wilserdly) after surgery for intermediate- to high-risk early ER-positive breast cancer, the first new hormone therapy in this setting in over 20 years."
+  date: '2026-11-23'
+  url: https://www.roche.com/media/releases/med-cor-2026-11-23
+  disease: breast-cancer
+- text: "Breast cancer: The FDA approved giredestrant with everolimus for ESR1-mutated advanced ER-positive breast cancer."
+  date: '2026-11-16'
+  url: https://www.ajmc.com/view/november-fda-approvals-bring-new-options-across-5-cancers
+  disease: breast-cancer
+- text: "Bladder cancer: The FDA approved durvalumab with enfortumab vedotin around surgery for muscle-invasive disease in people who cannot take cisplatin."
+  date: '2026-11-13'
+  url: https://www.ajmc.com/view/november-fda-approvals-bring-new-options-across-5-cancers
+  disease: bladder-cancer
+- text: "Bladder cancer: The PIVOT-006 Phase 3 trial of cretostimogene cut recurrence in intermediate-risk non-muscle-invasive bladder cancer."
+  date: '2026-11-16'
+  url: https://www.globenewswire.com/news-release/2026/11/16/3403439/0/en/pivot-006-phase-3-registrational-trial-demonstrates-unprecedented-improvement-in-recurrence-free-survival-rfs-for-intermediate-risk-and-high-grade-ta-non-muscle-invasive-bladder-ca.html
+  disease: bladder-cancer
+- text: "Lung cancer: The FDA gave accelerated approval to neladalkib (Nelkarmi) for previously treated advanced ALK-positive lung cancer."
+  date: '2026-11-17'
+  url: https://www.ajmc.com/view/november-fda-approvals-bring-new-options-across-5-cancers
+  disease: lung-cancer
+- text: "Head and neck cancer: The FDA gave accelerated approval to under-the-skin amivantamab for recurrent or metastatic disease after platinum and immunotherapy."
+  date: '2026-11-05'
+  url: https://www.ajmc.com/view/november-fda-approvals-bring-new-options-across-5-cancers
+  disease: head-and-neck-cancer
+- text: "Ebola: ECDC counted 12,021 confirmed Bundibugyo cases and 5,904 related deaths in DRC as of Nov 24."
+  date: '2026-11-26'
+  url: https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026
+  disease: ebola

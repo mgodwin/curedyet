@@ -28,7 +28,7 @@ status:
     with or without chemotherapy, and about one in six are alive five years later. Mouth cancer linked
     to areca nut and tobacco is far more common in South Asia, where radiotherapy and surgery are harder
     to reach.
-  last_reviewed: '2026-11-05'
+  last_reviewed: '2026-12-01'
 treatment:
   best:
   - Surgery (including transoral robotic or laser surgery) for small cancers
@@ -119,6 +119,9 @@ pipeline:
   effect_note: Already reported; it keeps full-dose chemoradiation as the standard and shows how hard
     it has been to make the cure gentler.
 recent:
+- date: 2026-11
+  text: "FDA gave accelerated approval to under-the-skin amivantamab (Rybrevant Faspro) for recurrent or metastatic head and neck cancer after platinum and immunotherapy."
+  url: https://www.ajmc.com/view/november-fda-approvals-bring-new-options-across-5-cancers
 - date: 2026-10
   text: Petosemtamab plus pembrolizumab cut the risk of death by about half in the Phase 3 LiGeR-HN1 trial
     in recurrent or metastatic disease (topline).

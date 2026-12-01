@@ -2,7 +2,7 @@
 id: celiac
 name: "Celiac disease"
 category: immune
-tracking: proposed
+tracking: active
 summary: "An immune reaction to gluten in wheat, barley and rye that damages the small intestine."
 toll:
   text: "About 1 in 100 people worldwide by blood tests and biopsy (Clinical Gastroenterology and Hepatology, 2018)."
@@ -11,7 +11,7 @@ status:
   level: 2
   why: "A strict gluten-free diet lets most people live normally, but there is no drug and the condition is lifelong."
   today: "A lifelong gluten-free diet lets the gut heal in most people. There are no FDA-approved drugs. Some people still have symptoms or gut damage despite the diet."
-  last_reviewed: null
+  last_reviewed: '2026-12-01'
 treatment:
   best:
   - "Strict gluten-free diet"
@@ -19,6 +19,20 @@ treatment:
   burden_note: "No drugs, but the diet is lifelong, costly and hard to keep, and small slips cause damage."
 forecast:
   bottleneck: biology-limited
+  normal:
+    p2035: 3
+    p2045: 12
+    median: 2060
+    low: 2040
+    high: 2100
+  faster:
+    p2035: 7
+    p2045: 24
+    median: 2050
+    low: 2036
+    high: 2090
+  faster_note: "Faster immune-tolerance research and larger trials would help most."
+  outlook: "A strict gluten-free diet lets most people live normally, but there is no drug and the condition is lifelong. Drugs such as an anti-IL-15 antibody are in Phase 2. A cure would need a way to retrain the immune system to tolerate gluten."
 pipeline:
 - name: "TEV-'408 (anti-IL-15)"
   stage: "Phase 2"

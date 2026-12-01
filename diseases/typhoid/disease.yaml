@@ -2,7 +2,7 @@
 id: typhoid
 name: "Typhoid fever"
 category: infectious
-tracking: proposed
+tracking: active
 summary: "A bacterial infection spread through contaminated food and water that causes high fever and can be fatal."
 toll:
   text: "About 9 million cases and 110,000 deaths a year (WHO, 2019 estimates)."
@@ -11,7 +11,7 @@ status:
   level: 4
   why: "Antibiotics cure most cases, but drug-resistant strains are leaving fewer options."
   today: "Antibiotics such as azithromycin cure most patients. Extensively drug-resistant typhoid, first seen in Pakistan in 2016, responds to only a few drugs. Typhoid conjugate vaccines prevent about 80% of cases in children."
-  last_reviewed: null
+  last_reviewed: '2026-12-01'
 treatment:
   best:
   - "Azithromycin"
@@ -21,6 +21,10 @@ treatment:
   burden_note: "One to two weeks of antibiotics; resistant cases may need hospital drip treatment."
 forecast:
   bottleneck: access-limited
+  reached: 1950
+  reached_easy: 1950
+  faster_note: "Already curable. New antibiotics for resistant strains and wider vaccination would help most."
+  outlook: "Antibiotics have cured most typhoid since chloramphenicol arrived around 1950 (approximate). Drug-resistant strains are leaving fewer options, and vaccines are the main defense."
 pipeline: []
 recent: []
 next_milestone: null
