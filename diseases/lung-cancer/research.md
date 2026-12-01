@@ -14,9 +14,11 @@ Evidence behind this disease's record. Every claim in disease.yaml should trace 
 - [Lung Cancer Survival Rates | American Cancer Society](https://www.cancer.org/cancer/types/lung-cancer/detection-diagnosis-staging/survival-rates.html) - survival by subtype
 - [Summit Therapeutics: update on ivonescimab BLA (Nov 15, 2026)](https://www.financialcontent.com/article/bizwire-2026-11-15-summit-therapeutics-provides-update-regarding-ivonescimab-biologics-license-application) - complete response letter and reasons
 - [CancerNetwork: FDA accepts taletrectinib sNDA (May 7, 2026)](https://www.cancernetwork.com/view/fda-accepts-snda-for-taletrectinib-in-ros1-positive-nsclc) - PDUFA Jan 4, 2027
+- [AJMC: November FDA approvals across 5 cancers (Nov 2026)](https://www.ajmc.com/view/november-fda-approvals-bring-new-options-across-5-cancers) - neladalkib approval
 
 ## Research log
 
+- 2026-12-01: Full review. FDA granted accelerated approval to neladalkib for previously treated ALK-positive NSCLC (Nov 17, 2026). It treats advanced disease, so the forecast is unchanged.
 - 2026-11-15: Pulled into this update out of turn by an FDA rejection. Summit announced on Nov 15 a complete response letter for ivonescimab plus chemotherapy in EGFR-mutated NSCLC after TKI: the FDA said progression-free benefit without a significant overall survival benefit does not establish effectiveness. The check on approval by year end resolved no. The drug targeted late-stage control, not cure, so level and forecast are unchanged. Next milestone set to the taletrectinib sNDA decision (Jan 4, 2027).
 - 2026-11-04: Added status.groups rating each subtype on the cure ladder with its own burden and survival.
 - 2026-11-03: Baseline research for the first Cure Watch snapshot (level, treatment, pipeline, forecasts).

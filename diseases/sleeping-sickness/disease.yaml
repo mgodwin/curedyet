@@ -2,7 +2,7 @@
 id: sleeping-sickness
 name: "Sleeping sickness (African trypanosomiasis)"
 category: infectious
-tracking: proposed
+tracking: active
 summary: "A parasite infection spread by tsetse flies in sub-Saharan Africa that invades the brain and is fatal without treatment."
 toll:
   text: "546 new cases of the main form in 2024, down 98% since 1999 (WHO)."
@@ -11,7 +11,7 @@ status:
   level: 4
   why: "Modern drugs, including an all-oral pill course, cure most patients, and cases have fallen to a few hundred a year."
   today: "Fexinidazole, a 10-day course of pills, treats both forms of the disease in most patients over age 6. Older drugs given by drip are used for some cases. A single-dose drug, acoziborole, is in late testing."
-  last_reviewed: null
+  last_reviewed: '2026-12-01'
 treatment:
   best:
   - "Fexinidazole"
@@ -20,6 +20,9 @@ treatment:
   burden_note: "About 10 days of pills taken with food; some patients still need hospital drip treatment."
 forecast:
   bottleneck: access-limited
+  reached: 2009
+  faster_note: "Already curable. A single-dose pill such as acoziborole would make treatment easy and help elimination."
+  outlook: "Modern drugs, including an all-oral pill course, cure most patients, and cases have fallen to a few hundred a year. This tracker dates cured for most to about 2009, when the NECT combination replaced older toxic drugs (approximate). Acoziborole, a single-dose pill, is in Phase 3."
 pipeline:
 - name: "Acoziborole"
   stage: "Phase 3"

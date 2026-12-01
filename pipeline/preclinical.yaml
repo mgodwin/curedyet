@@ -17,7 +17,7 @@ status_note: 'Policy has moved fast. FDA says it met its first-year milestones o
   studies'' as ''nonclinical studies'' (Sep 2026), and cleared an oncology IND on human vascularized organoid
   efficacy data (Qureator, Oct 2025). Formal acceptance still lags: FDA had qualified no organ-chip drug
   development tool as of Jan 2026, and Emulate only submitted the first full Liver-Chip qualification
-  package in Sep 2026. FDA Modernization Act 3.0 passed the Senate in Dec 2025 but has had no House vote,
+  package in Sep 2026. FDA Modernization Act 3.0 passed the Senate in Dec 2025 and the House in Jul 2026 but is not yet law,
   and no data yet show lower late-stage failure rates.'
 time_today:
   low: 1
@@ -37,10 +37,10 @@ signals:
   name: Organ-chip / MPS drug development tools fully qualified by FDA
   url: https://www.pharmaceuticalonline.com/doc/emulate-enters-final-stage-of-fda-istand-program-for-human-liver-chip-with-submission-of-qualification-package-covering-both-zo-and-ava-organ-chip-platforms-0001
   value: 0 qualified; Emulate Liver-Chip full qualification package submitted Sep 2026
-- asOf: 2025-12
+- asOf: 2026-07
   name: FDA Modernization Act 3.0 (S.355 / H.R.2821)
-  url: https://www.acsh.org/news/2025/12/23/holiday-gift-animals-49882
-  value: Passed Senate by unanimous consent Dec 2025; awaiting House vote
+  url: https://buchanan.house.gov/2026/07/21/house-passes-fda-modernization-act-3-0-building-on-landmark-reforms-led-by-congressman-buchanan/
+  value: Senate passed S.355 (Dec 2025) and House passed H.R.2821 (Jul 2026); not yet law
 - asOf: 2026-09
   name: FDA NAM guidance pipeline
   url: https://www.pharmtech.com/view/the-fda-finalizes-rule-recognizing-non-animal-testing-methods-building-on-year-long-reduction-push
@@ -50,8 +50,8 @@ signals:
   name: NIH Standardized Organoid Modeling Center
   url: https://www.fiercebiotech.com/biotech/nih-earmarks-87m-new-organoid-center-pivot-away-animal-testing-continues
   value: $87M over 3 years; liver, lung, heart, intestine first
-watch: FDA decision on Emulate's Liver-Chip qualification package, a House vote on FDA Modernization Act
-  3.0, and NAM validation guidance moving from draft to final.
+watch: FDA decision on Emulate's Liver-Chip qualification package, FDA Modernization Act
+  3.0 becoming law, and NAM validation guidance moving from draft to final.
 sources:
 - title: 'HHS ASPE / NCBI Bookshelf: Costs of drug development (phase durations)'
   url: https://www.ncbi.nlm.nih.gov/books/NBK611884/

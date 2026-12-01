@@ -32,6 +32,7 @@ Evidence behind this disease's record. Every claim in disease.yaml should trace 
 
 ## Research log
 
+- 2026-12-01: Full review. No approval, rejection or pivotal readout found since the last review. Forecast unchanged.
 - 2026-11-05: First full record. Split into stage 0 (CIN3/AIS) and FIGO stages I-IV with England stage survival from Cancer Research UK and US stage shares from SEER. Added a prevention block for HPV vaccination and screening with WHO elimination context.
 
 ## Open questions

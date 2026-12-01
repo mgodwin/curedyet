@@ -2,7 +2,7 @@
 id: schistosomiasis
 name: "Schistosomiasis (bilharzia)"
 category: infectious
-tracking: proposed
+tracking: active
 summary: "A parasitic worm infection picked up from freshwater that damages the bladder, gut and liver over years."
 toll:
   text: "At least 254 million people needed preventive treatment in 2024 (WHO)."
@@ -11,7 +11,7 @@ status:
   level: 3
   why: "One dose of praziquantel clears many infections, but not all, and people living near infested water are often reinfected."
   today: "Praziquantel treats all forms and is given in mass drug campaigns, mostly to schoolchildren in Africa. WHO says only about 40% of people who needed treatment got it in 2024. Arpraziquantel, a child-friendly version for under-5s, began rollout in Africa in 2025."
-  last_reviewed: null
+  last_reviewed: '2026-12-01'
 treatment:
   best:
   - "Praziquantel"
@@ -20,6 +20,20 @@ treatment:
   burden_note: "A single cheap dose of tablets, repeated in yearly campaigns where infection is common."
 forecast:
   bottleneck: access-limited
+  normal:
+    p2035: 5
+    p2045: 18
+    median: 2055
+    low: 2035
+    high: 2100
+  faster:
+    p2035: 9
+    p2045: 28
+    median: 2047
+    low: 2033
+    high: 2090
+  faster_note: "Faster progress depends on clean water, sanitation and a vaccine."
+  outlook: "One dose of praziquantel clears many infections, but not all, and people near infested water are often reinfected. Cured for most would need a better drug or a vaccine, plus safe water."
 pipeline: []
 recent:
 - date: "2025-09"

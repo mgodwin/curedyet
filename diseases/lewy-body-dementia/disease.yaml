@@ -2,7 +2,7 @@
 id: lewy-body-dementia
 name: "Lewy body dementia"
 category: neuro
-tracking: proposed
+tracking: active
 summary: "A dementia caused by clumps of alpha-synuclein protein in the brain, bringing memory loss, hallucinations, movement problems and swings in alertness."
 toll:
   text: "The second most common progressive dementia after Alzheimer's (Psychiatric Times, 2026)."
@@ -11,7 +11,7 @@ status:
   level: 1
   why: "Some drugs ease symptoms, but nothing slows the disease."
   today: "Cholinesterase inhibitors such as rivastigmine can help thinking and hallucinations, and Parkinson's drugs can help movement. Many antipsychotics are dangerous for these patients. No drug is approved in the US or EU to treat the disease itself."
-  last_reviewed: null
+  last_reviewed: '2026-12-01'
 treatment:
   best:
   - "Cholinesterase inhibitors"
@@ -20,6 +20,20 @@ treatment:
   burden_note: "Daily pills for symptoms, with careful drug choices because of sensitivity to antipsychotics."
 forecast:
   bottleneck: biology-limited
+  normal:
+    p2035: 1
+    p2045: 5
+    median: 2072
+    low: 2045
+    high: 2100
+  faster:
+    p2035: 3
+    p2045: 12
+    median: 2058
+    low: 2040
+    high: 2100
+  faster_note: "Biomarkers that catch the disease early and drugs that clear alpha-synuclein would help most."
+  outlook: "Some drugs ease symptoms, but nothing slows the disease. Neflamapimod is in Phase 3, but it aims to improve symptoms, not cure."
 pipeline:
 - name: "Neflamapimod"
   stage: "Phase 3"

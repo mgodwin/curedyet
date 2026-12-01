@@ -1,15 +1,15 @@
 # Latest summary, written by each update (1st, 8th, 15th and 22nd). `week` is a running update number.
 repo: mgodwin/curedyet
-week: 4
-updated: '2026-11-22'
-next_update: '2026-12-01'
-headline: "No metabolic, genetic or heart condition moved closer to a cure this update. Nineteen new conditions joined the tracker, the FDA approved a new kind of pill to prevent repeat strokes, and three countries lost measles elimination."
+week: 5
+updated: '2026-12-01'
+next_update: '2026-12-08'
+headline: "No cancer moved closer to a cure this update, and the pipeline stages held steady. Twenty-one new conditions joined the tracker, and the FDA approved the first new hormone therapy for early breast cancer in over 20 years."
 this_week:
-- "This update reviewed the metabolic, genetic, heart and other groups, 19 already-tracked conditions in all. No cure level, treatment burden or long-range forecast changed. The acceleration index stays at 21%."
-- "Nineteen proposed conditions now have forecasts and are tracked, including polio, guinea worm, hereditary angioedema, ATTR amyloidosis, PTSD and sepsis. Smallpox, leprosy, stomach ulcers, bacterial STIs and three cancers are already cured for most, so they carry the year that happened."
-- "The FDA approved asundexian (Sunharbo), the first factor XIa pill, to prevent repeat strokes. Full Lp(a)HORIZON results confirmed that cutting Lp(a) 78% did not prevent heart attacks. The EU approved denecimig for hemophilia A, Novo filed etavopivat for sickle cell, and the FDA rejected deramiocel for Duchenne again. The FDA is also investigating tumors after Zolgensma gene therapy for SMA."
-- "Alzheimer's AR1001 met its goal in one of two primary groups, so that check resolved yes against our 15% forecast, a Brier score of 0.72. PAHO said the US, Mexico and Bolivia lost measles elimination status. The Bundibugyo Ebola epidemic reached 11,613 confirmed cases and 5,678 deaths in DRC by Nov 17."
-- "Watch next: the FDA decision on giredestrant for breast cancer (Nov 30), CagriSema for obesity (by year end), sura-vec gene therapy results for macular degeneration (Q4), and lorundrostat for high blood pressure (Dec 22)."
+- "This update reviewed all 23 cancers and the seven pipeline stages. No cure level, treatment burden or long-range forecast changed, and no stage's odds moved, so the acceleration index stays at 21%."
+- "Twenty-one proposed conditions now have forecasts and are tracked, including ADHD, celiac disease, glaucoma, Rett syndrome, Chagas and river blindness. Diarrheal disease, scabies, sleeping sickness and typhoid are already cured for most, so they carry the approximate year that happened."
+- "The FDA approved giredestrant (Wilserdly) after surgery for early ER-positive breast cancer, the first new hormone therapy in this setting in over 20 years, so that check resolved yes against our 85% forecast. November also brought approvals in bladder, lung and head and neck cancer, and a positive Phase 3 for cretostimogene in early bladder cancer. These add options for advanced or early disease but do not yet change cure rates."
+- "On the pipeline, the White House withdrew its FDA commissioner nominee, so the agency still has an acting head. The House passed the FDA Modernization Act 3.0 in July, but it is not yet law. The Bundibugyo Ebola epidemic reached 12,021 confirmed cases and 5,904 related deaths in DRC by Nov 24."
+- "Watch next: ASH 2026 blood cancer data (Dec 12-15), the FDA decision on anito-cel for myeloma (Dec 23), lorundrostat for high blood pressure (Dec 22), and whether the FDA accepts azetukalner for epilepsy."
 scorecard:
 - id: chk-lung-cancer
   label: FDA approves ivonescimab for EGFR-mutated NSCLC by 2026-12-31
@@ -29,3 +29,9 @@ scorecard:
   outcome: 1
   resolvedOn: '2026-11-17'
   brier: 0.7225
+- id: chk-breast-cancer
+  label: FDA approves giredestrant for early ER-positive breast cancer by 2026-12-31
+  forecast: 85
+  outcome: 1
+  resolvedOn: '2026-11-23'
+  brier: 0.0225

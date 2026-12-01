@@ -12,6 +12,7 @@ Evidence behind this disease's record. Every claim in disease.yaml should trace 
 
 ## Research log
 
+- 2026-12-01: Full review. No pivotal result found from SNO 2026; early CAR-T studies continue. Cleared the past-dated milestone. Forecast unchanged.
 - 2026-11-03: Baseline research for the first Cure Watch snapshot (level, treatment, pipeline, forecasts).
 
 ## Open questions

@@ -23,6 +23,7 @@ Evidence behind this disease's record. Every claim in disease.yaml should trace 
 
 ## Research log
 
+- 2026-12-01: Full review. No approval, rejection or pivotal readout found since the last review. Forecast unchanged.
 - 2026-11-05: First full record. Split into FIGO stages I-IV with England stage survival from Cancer Research UK (2013-2017) and US stage shares from SEER. Covered molecular classification, 2023-24 immunotherapy approvals, rising incidence and the US racial survival gap. Uterine sarcoma excluded.
 
 ## Open questions

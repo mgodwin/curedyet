@@ -2,7 +2,7 @@
 id: fragile-x
 name: "Fragile X syndrome"
 category: genetic
-tracking: proposed
+tracking: active
 summary: "The most common inherited cause of intellectual disability, caused by a silenced FMR1 gene."
 toll:
   text: "About 1 in 4,000 to 5,000 boys and 1 in 6,000 to 8,000 girls (CDC estimates)."
@@ -11,7 +11,7 @@ status:
   level: 1
   why: "Therapy and medicines ease symptoms like anxiety and attention problems, but nothing treats the cause."
   today: "Care uses early intervention, special education, speech therapy and medicines for anxiety, attention or mood. No drug is approved for Fragile X itself. In 2026 the leading drug candidate, zatolmilast, missed its main goal in two Phase 3 trials."
-  last_reviewed: null
+  last_reviewed: '2026-12-01'
 treatment:
   best:
   - "Early intervention and special education"
@@ -20,6 +20,20 @@ treatment:
   burden_note: "Lifelong support and therapy; symptom medicines taken daily."
 forecast:
   bottleneck: biology-limited
+  normal:
+    p2035: 1
+    p2045: 6
+    median: 2070
+    low: 2045
+    high: 2100
+  faster:
+    p2035: 3
+    p2045: 14
+    median: 2058
+    low: 2040
+    high: 2100
+  faster_note: "Faster delivery of gene-reactivating or gene-editing tools to the brain would help most."
+  outlook: "Therapy and medicines ease symptoms such as anxiety and attention problems, but nothing treats the cause, a silenced FMR1 gene. Reactivating the gene works only in the lab so far."
 pipeline: []
 recent:
 - date: "2026-05"

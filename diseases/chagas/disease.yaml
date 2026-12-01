@@ -2,7 +2,7 @@
 id: chagas
 name: "Chagas disease"
 category: infectious
-tracking: proposed
+tracking: active
 summary: "A parasite infection spread mainly by kissing bugs in Latin America that can quietly damage the heart and gut over decades."
 toll:
   text: "About 7 million people infected, mostly in Latin America (WHO, 2025)."
@@ -11,7 +11,7 @@ status:
   level: 3
   why: "Two old drugs cure the infection if given early, but most people are found years later, when cure is less certain."
   today: "Benznidazole or nifurtimox cure Chagas in the acute phase and in infected newborns. In chronic infection they may prevent or slow damage, but a large trial found benznidazole did not halt existing heart disease. Most infected people are never diagnosed."
-  last_reviewed: null
+  last_reviewed: '2026-12-01'
 treatment:
   best:
   - "Benznidazole"
@@ -20,6 +20,20 @@ treatment:
   burden_note: "Up to two months of pills; side effects are common in adults and lead some to stop."
 forecast:
   bottleneck: design-limited
+  normal:
+    p2035: 6
+    p2045: 20
+    median: 2052
+    low: 2034
+    high: 2100
+  faster:
+    p2035: 12
+    p2045: 32
+    median: 2045
+    low: 2032
+    high: 2090
+  faster_note: "Better drug design for chronic infection and cheap tests to find people early would help most."
+  outlook: "Two old drugs cure the infection if given early, but most people are found years later, when cure is less certain. A Phase 3 trial is testing a shorter benznidazole course. Cured for most would need a drug that reliably clears long-standing infection, plus far more testing."
 pipeline:
 - name: "Short-course benznidazole (NuestroBen)"
   stage: "Phase 3"

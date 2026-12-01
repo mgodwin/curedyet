@@ -10,6 +10,7 @@ Evidence behind this disease's record. Every claim in disease.yaml should trace 
 
 ## Research log
 
+- 2026-12-01: Activated from proposed. Set reached and reached_easy to about 1980, after WHO adopted oral rehydration.
 - 2026-11-22: Added as a proposed disease at Mark's request. Level, toll and treatment drafted from the sources above; forecasts left for the next rotation update.
 
 ## Open questions
@@ -17,3 +18,4 @@ Evidence behind this disease's record. Every claim in disease.yaml should trace 
 - This entry pools many germs (rotavirus, cholera, E. coli, Shigella). Decide whether cholera deserves its own record or variants.
 - Check the level: treatment cures nearly everyone it reaches, so access, not biology, drives deaths. Consider a prevention ladder block.
 - Find pipeline items: Shigella and ETEC vaccines, next-generation rotavirus vaccines.
+- Confirm the reached year (1980, approximate) against a historical source.

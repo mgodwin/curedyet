@@ -2,7 +2,7 @@
 id: lymphatic-filariasis
 name: "Lymphatic filariasis (elephantiasis)"
 category: infectious
-tracking: proposed
+tracking: active
 summary: "A mosquito-borne worm infection that damages the lymph system and can cause severe swelling of the legs or genitals."
 toll:
   text: "657 million people in 39 countries live where mass treatment is needed (WHO, 2023)."
@@ -11,7 +11,7 @@ status:
   level: 3
   why: "Drugs clear the infection, but swelling and damage that have already set in can't be reversed."
   today: "Mass drug campaigns give yearly doses of albendazole with ivermectin or diethylcarbamazine to whole communities; a three-drug regimen cleared the parasite in 55 of 57 people for three years in one trial. Hygiene care and surgery ease swelling but do not cure it. About 51 million people were infected in 2018, down 74% since 2000."
-  last_reviewed: null
+  last_reviewed: '2026-12-01'
 treatment:
   best:
   - "Ivermectin, diethylcarbamazine and albendazole (IDA)"
@@ -21,6 +21,20 @@ treatment:
   burden_note: "A single yearly dose of tablets; people with lymphedema need lifelong daily care."
 forecast:
   bottleneck: access-limited
+  normal:
+    p2035: 10
+    p2045: 30
+    median: 2050
+    low: 2032
+    high: 2095
+  faster:
+    p2035: 14
+    p2045: 38
+    median: 2045
+    low: 2031
+    high: 2085
+  faster_note: "Faster progress depends on funding and reaching remaining endemic areas, not on new science."
+  outlook: "Drugs clear the infection, but swelling and damage that have set in can't be reversed. Mass drug campaigns have eliminated it as a public health problem in many countries. Cured for most would need either global elimination or a way to reverse damage."
 pipeline: []
 recent: []
 next_milestone: null

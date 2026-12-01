@@ -2,7 +2,7 @@
 id: rett-syndrome
 name: "Rett syndrome"
 category: genetic
-tracking: proposed
+tracking: active
 summary: "A rare genetic brain disorder, almost always in girls, that takes away speech, hand use and walking after early childhood."
 toll:
   text: "About 1 in 10,000 girls by age 12 in the US (BMC Neurology, 2023)."
@@ -11,7 +11,7 @@ status:
   level: 1
   why: "One approved drug eases some symptoms, but nothing restores lost abilities yet."
   today: "Trofinetide (Daybue), approved in 2023, modestly improves some symptoms. Physical, speech and seizure treatments help day to day. Gene therapies that add a working MECP2 gene are in pivotal trials."
-  last_reviewed: null
+  last_reviewed: '2026-12-01'
 treatment:
   best:
   - "Trofinetide (Daybue)"
@@ -20,6 +20,20 @@ treatment:
   burden_note: "Lifelong care needs; trofinetide is taken twice daily and often causes diarrhea."
 forecast:
   bottleneck: trial-limited
+  normal:
+    p2035: 6
+    p2045: 20
+    median: 2050
+    low: 2033
+    high: 2095
+  faster:
+    p2035: 12
+    p2045: 32
+    median: 2044
+    low: 2031
+    high: 2085
+  faster_note: "Faster gene therapy trials and outcome measures regulators accept would help most."
+  outlook: "One approved drug eases some symptoms, but nothing restores lost abilities yet. Two gene therapies, TSHA-102 and NGN-401, are in Phase 3. If they restore function in most girls, Rett could move toward cured for most, though how much lost ability returns is unknown."
 pipeline:
 - name: "TSHA-102 (Taysha)"
   stage: "Phase 3"

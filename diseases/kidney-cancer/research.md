@@ -27,6 +27,7 @@ Evidence behind this disease's record. Every claim in disease.yaml should trace 
 
 ## Research log
 
+- 2026-12-01: Full review. No approval, rejection or pivotal readout found since the last review. Forecast unchanged.
 - 2026-11-05: First full record. Split into AJCC stages I-IV with England stage survival from Cancer Research UK (2016-2020) and US stage shares from SEER. Covered nephrectomy, surveillance and ablation, adjuvant pembrolizumab and belzutifan, and first-line immunotherapy combinations.
 
 ## Open questions

@@ -12,6 +12,7 @@ Evidence behind this disease's record. Every claim in disease.yaml should trace 
 
 ## Research log
 
+- 2026-12-01: Full review. No approval, rejection or pivotal readout found since the last review. Forecast unchanged.
 - 2026-11-22: Activated from proposed. Added the ACS 2026 toll. Disease-level reached year matches the follicular and papillary variants (1975). Added a forecast for anaplastic disease.
 - 2026-11-17: Added as a proposed disease at Mark's request. Level, toll and treatment drafted from the sources above; forecasts left for the next rotation update.
 

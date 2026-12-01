@@ -27,7 +27,7 @@ status:
     but rarely cures it. A BCG shortage since 2019 limits the main treatment for early disease, and in
     parts of Africa and the Middle East bladder cancer linked to schistosomiasis is common and treatment
     harder to reach.
-  last_reviewed: '2026-11-05'
+  last_reviewed: '2026-12-01'
 treatment:
   best:
   - Transurethral resection (TURBT) and surveillance cystoscopy
@@ -135,6 +135,12 @@ pipeline:
   effect_note: Already approved; it doubled survival and some complete responders stay well for years,
     but most people still die of the cancer.
 recent:
+- date: 2026-11
+  text: "CG Oncology said the PIVOT-006 Phase 3 trial of cretostimogene cut recurrence risk in intermediate-risk non-muscle-invasive bladder cancer."
+  url: https://www.globenewswire.com/news-release/2026/11/16/3403439/0/en/pivot-006-phase-3-registrational-trial-demonstrates-unprecedented-improvement-in-recurrence-free-survival-rfs-for-intermediate-risk-and-high-grade-ta-non-muscle-invasive-bladder-ca.html
+- date: 2026-11
+  text: "FDA approved durvalumab with enfortumab vedotin around surgery for muscle-invasive bladder cancer in people who cannot take cisplatin."
+  url: https://www.ajmc.com/view/november-fda-approvals-bring-new-options-across-5-cancers
 - date: 2026-07
   text: FDA extended perioperative enfortumab vedotin plus pembrolizumab to all muscle-invasive bladder
     cancer patients who can have cystectomy, after KEYNOTE-B15 beat cisplatin chemotherapy.

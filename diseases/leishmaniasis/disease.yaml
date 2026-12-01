@@ -2,7 +2,7 @@
 id: leishmaniasis
 name: "Leishmaniasis (kala-azar and skin forms)"
 category: infectious
-tracking: proposed
+tracking: active
 summary: "A parasite infection spread by sandfly bites that causes skin sores or, in its visceral form (kala-azar), attacks the spleen, liver and bone marrow."
 toll:
   text: "50,000 to 90,000 new cases of the deadly visceral form each year (WHO)."
@@ -11,7 +11,7 @@ status:
   level: 3
   why: "Drugs cure many patients, but they are toxic or need hospital drips, and results vary by region."
   today: "Visceral leishmaniasis kills over 95% of people left untreated. Liposomal amphotericin B, miltefosine, paromomycin and antimony drugs, alone or combined, treat it, with regimens that differ between South Asia and East Africa. Only 25 to 45% of cases are reported to WHO."
-  last_reviewed: null
+  last_reviewed: '2026-12-01'
 treatment:
   best:
   - "Liposomal amphotericin B (AmBisome)"
@@ -21,6 +21,20 @@ treatment:
   burden_note: "Days to weeks of infusions or injections in hospital, with serious side effects for some drugs."
 forecast:
   bottleneck: design-limited
+  normal:
+    p2035: 8
+    p2045: 25
+    median: 2050
+    low: 2033
+    high: 2095
+  faster:
+    p2035: 14
+    p2045: 38
+    median: 2043
+    low: 2031
+    high: 2085
+  faster_note: "Faster design of safe oral drugs and quicker trials in endemic regions would help most."
+  outlook: "Drugs cure many patients, but they are toxic or need hospital drips, and results vary by region. An oral drug, LXE408, is in Phase 2. A safe short pill course that works everywhere would lift this to cured for most."
 pipeline:
 - name: "LXE408 (Novartis and DNDi)"
   stage: "Phase 2"

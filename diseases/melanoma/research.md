@@ -11,12 +11,14 @@ Evidence behind this disease's record. Every claim in disease.yaml should trace 
 - [ACS Cancer statistics report 2026](https://pressroom.cancer.org/cancer-statistics-report-2026)
 - [Gershenwald et al., Melanoma staging: AJCC eighth edition (CA Cancer J Clin 2017)](https://pmc.ncbi.nlm.nih.gov/articles/PMC5978683/) - survival by stage
 - [SEER Cancer Stat Facts: Melanoma of the Skin](https://seer.cancer.gov/statfacts/html/melan.html) - survival by stage
+- [ASCO Post: personalized mRNA vaccine reduces melanoma recurrence (Oct 2026)](https://ascopost.com/news/october-2026/high-risk-melanoma-personalized-mrna-vaccine-plus-immunotherapy-reduces-risk-of-recurrence-after-surgery/) - full INTerpath-001 results
 
 ## Research log
 
+- 2026-12-01: Full review. Full INTerpath-001 results were presented in Oct 2026 (recurrence risk cut 42%); cleared the past-dated milestone. No filing date announced yet. Forecast unchanged.
 - 2026-11-04: Added status.groups rating each stage on the cure ladder with its own burden and survival.
 - 2026-11-03: Baseline research for the first Cure Watch snapshot (level, treatment, pipeline, forecasts).
 
 ## Open questions
 
-- None noted yet. Add gaps, conflicting sources or things to verify here.
+- Add the intismeran filing date once Merck and Moderna announce it.

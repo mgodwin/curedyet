@@ -2,7 +2,7 @@
 id: glaucoma
 name: "Glaucoma"
 category: other
-tracking: proposed
+tracking: active
 summary: "Eye diseases that damage the optic nerve, usually linked to high eye pressure, slowly narrowing vision."
 toll:
   text: "About 76 million people aged 40 to 80 in 2020 (Ophthalmology, 2014 projection)."
@@ -11,7 +11,7 @@ status:
   level: 1
   why: "Treatment can slow vision loss by lowering eye pressure, but lost vision can't be restored."
   today: "Eye drops, laser treatment and surgery lower eye pressure and slow damage. Nothing repairs the optic nerve. Glaucoma is the leading cause of irreversible blindness; about 3.6 million people were blind from it in 2020."
-  last_reviewed: null
+  last_reviewed: '2026-12-01'
 treatment:
   best:
   - "Pressure-lowering eye drops"
@@ -21,6 +21,20 @@ treatment:
   burden_note: "Daily drops for life or a laser or surgical procedure, with regular eye checks."
 forecast:
   bottleneck: biology-limited
+  normal:
+    p2035: 2
+    p2045: 7
+    median: 2068
+    low: 2045
+    high: 2100
+  faster:
+    p2035: 4
+    p2045: 15
+    median: 2056
+    low: 2038
+    high: 2100
+  faster_note: "Faster progress on regrowing optic nerve cells would help most."
+  outlook: "Lowering eye pressure slows vision loss, but lost vision can't be restored. Nicotinamide is in Phase 3 to protect the optic nerve, which could slow damage but would not restore sight."
 pipeline:
 - name: "Nicotinamide (NAMinG trial)"
   stage: "Phase 3"

@@ -2,7 +2,7 @@
 id: frontotemporal-dementia
 name: "Frontotemporal dementia (FTD)"
 category: neuro
-tracking: proposed
+tracking: active
 summary: "A group of dementias that damage the front and sides of the brain, changing personality, behavior or language, often before age 65."
 toll:
   text: "unclear"
@@ -10,7 +10,7 @@ status:
   level: 0
   why: "No treatment slows or stops FTD."
   today: "Care focuses on managing behavior, speech and safety, using antidepressants and therapy. There is no approved drug for FTD itself. A leading antibody for the inherited progranulin form failed its Phase 3 trial in 2025."
-  last_reviewed: null
+  last_reviewed: '2026-12-01'
 treatment:
   best:
   - "Supportive care"
@@ -19,6 +19,20 @@ treatment:
   burden_note: "No disease-modifying treatment; families provide most care as symptoms worsen."
 forecast:
   bottleneck: biology-limited
+  normal:
+    p2035: 1
+    p2045: 5
+    median: 2072
+    low: 2045
+    high: 2100
+  faster:
+    p2035: 3
+    p2045: 12
+    median: 2058
+    low: 2040
+    high: 2100
+  faster_note: "Faster progress on the inherited forms, and biomarkers to run shorter trials, would help most."
+  outlook: "No treatment slows or stops FTD. Gene therapies for inherited forms, such as a progranulin gene therapy in Phase 2, are early. Most cases have no known single-gene cause."
 pipeline:
 - name: "LY3884963 (PR006, progranulin gene therapy)"
   stage: "Phase 2"

@@ -2,7 +2,7 @@
 id: pku
 name: "Phenylketonuria (PKU)"
 category: genetic
-tracking: proposed
+tracking: active
 summary: "An inherited disorder in which the body can't break down phenylalanine, an amino acid in protein, which builds up and harms the brain."
 toll:
   text: "unclear"
@@ -10,7 +10,7 @@ status:
   level: 2
   why: "Newborn screening and a strict low-protein diet, plus newer drugs, prevent brain damage, but treatment is lifelong."
   today: "Babies found by newborn screening start a special low-protein diet that prevents brain damage if kept up. Sapropterin and sepiapterin (approved 2025) help people whose enzyme still partly works; pegvaliase injections lower levels in adults. No one-time cure is approved."
-  last_reviewed: null
+  last_reviewed: '2026-12-01'
 treatment:
   best:
   - "Low-phenylalanine diet and medical formula"
@@ -20,6 +20,20 @@ treatment:
   burden_note: "A strict lifelong diet that is hard to keep, or daily injections with allergy risk."
 forecast:
   bottleneck: trial-limited
+  normal:
+    p2035: 4
+    p2045: 15
+    median: 2055
+    low: 2038
+    high: 2100
+  faster:
+    p2035: 9
+    p2045: 28
+    median: 2047
+    low: 2035
+    high: 2085
+  faster_note: "Faster, larger gene therapy trials would help most."
+  outlook: "Newborn screening, a strict low-protein diet and newer drugs prevent brain damage, but treatment is lifelong. Gene therapies, such as an AAV8 therapy in Phase 1/2, aim for a one-time cure."
 pipeline:
 - name: "NGGT002 (AAV8 gene therapy)"
   stage: "Phase 1/2"

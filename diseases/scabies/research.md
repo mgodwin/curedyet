@@ -10,9 +10,11 @@ Evidence behind this disease's record. Every claim in disease.yaml should trace 
 
 ## Research log
 
+- 2026-12-01: Activated from proposed. Set reached and reached_easy to about 1990 (permethrin era).
 - 2026-11-22: Added as a proposed disease at Mark's request. Level, toll and treatment drafted from the sources above; forecasts left for the next rotation update.
 
 ## Open questions
 
 - Find a cure-rate figure to confirm level 4.
 - Crusted scabies is much harder to treat; consider noting it as a variant.
+- Confirm the reached year (1990, approximate) against a historical source.

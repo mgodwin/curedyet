@@ -12,19 +12,19 @@
   disease: breast-cancer
   label: FDA approves giredestrant for early ER-positive breast cancer by 2026-12-31
   resolves_by: '2026-12-31'
-  prob: 85
-  resolved: null
-  last_forecast: null
-  note: ''
-  url: https://www.curetoday.com/view/breast-cancer-treatments-awaiting-fda-decisions-4-to-watch
+  prob: 100
+  resolved: 'yes'
+  last_forecast: 85
+  note: Resolved yes on 2026-11-23; last forecast 85%. FDA approved giredestrant (Wilserdly) as adjuvant therapy for intermediate- to high-risk early ER-positive, HER2-negative breast cancer.
+  url: https://www.roche.com/media/releases/med-cor-2026-11-23
 - id: chk-epilepsy
   disease: epilepsy
   label: FDA accepts the azetukalner NDA for review by 2026-12-31
   resolves_by: '2026-12-31'
-  prob: 80
+  prob: 70
   resolved: null
-  last_forecast: 88
-  note: Lowered from 88 on 2026-11-22 because no acceptance was announced by about 60 days after the Sept submission.
+  last_forecast: 80
+  note: Lowered from 88 to 80 on 2026-11-22 and to 70 on 2026-12-01 because no acceptance has been announced, about 70 days after the Sept submission.
   url: https://www.neurologylive.com/view/xenon-submits-new-drug-application-azetukalner-treatment-focal-seizures
 - id: chk-h5n1
   disease: h5n1
@@ -180,3 +180,12 @@
   last_forecast: null
   note: ''
   url: https://www.globenewswire.com/news-release/2026/11/05/3396399/0/en/intellia-therapeutics-announces-third-quarter-2026-financial-results-and-business-updates.html
+- id: chk-myeloma
+  disease: myeloma
+  label: FDA approves anito-cel (anitocabtagene autoleucel) for relapsed or refractory myeloma by 2026-12-31
+  resolves_by: '2026-12-31'
+  prob: 85
+  resolved: null
+  last_forecast: null
+  note: ''
+  url: https://www.sec.gov/Archives/edgar/data/1786205/000119312526063955/d112937dex991.htm
