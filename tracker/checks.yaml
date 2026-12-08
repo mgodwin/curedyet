@@ -21,11 +21,11 @@
   disease: epilepsy
   label: FDA accepts the azetukalner NDA for review by 2026-12-31
   resolves_by: '2026-12-31'
-  prob: 70
-  resolved: null
-  last_forecast: 80
-  note: Lowered from 88 to 80 on 2026-11-22 and to 70 on 2026-12-01 because no acceptance has been announced, about 70 days after the Sept submission.
-  url: https://www.neurologylive.com/view/xenon-submits-new-drug-application-azetukalner-treatment-focal-seizures
+  prob: 100
+  resolved: 'yes'
+  last_forecast: 70
+  note: Resolved yes on 2026-12-01; last forecast 70%. Xenon announced FDA acceptance of the NDA with a Sept 17, 2027 target date.
+  url: https://www.neurologylive.com/view/fda-accepts-azetukalner-nda-for-focal-seizures-sets-2027-date
 - id: chk-h5n1
   disease: h5n1
   label: WHO declares a new pandemic (H5N1 or other) by 2026-12-31

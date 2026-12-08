@@ -23,6 +23,7 @@ Evidence behind this disease's record. Every claim in disease.yaml should trace 
 
 ## Research log
 
+- 2026-12-08: Full review. No approval, rejection or pivotal readout found since the last review. Forecast unchanged.
 - 2026-11-15: WHO's Global TB Report 2026 (Nov 12) estimated 1.13 million TB deaths in 2025 (95% range 1.05-1.22M), down 4% from a revised 1.18M in 2024, and 10.6 million new cases. Updated the toll and resolved the check on fewer deaths as yes. Next milestone moved to the M72 vaccine Phase 3. Forecast unchanged (not in this update's batch).
 - 2026-11-09: WHO's Global TB Report 2026 had not been published as of Nov 9; the check on 2025 deaths stays open. M72/AS01E Phase 3 still due 2028. Forecasts unchanged.
 - 2026-11-04: Added status.groups rating each subtype on the cure ladder with its own burden and survival.

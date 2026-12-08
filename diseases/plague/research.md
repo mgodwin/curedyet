@@ -27,6 +27,7 @@ Evidence behind this disease's record. Every claim in disease.yaml should trace 
 
 ## Research log
 
+- 2026-12-08: Full review. No approval, rejection or pivotal readout found since the last review. Forecast unchanged.
 - 2026-11-09: Madagascar reported 4 confirmed plague cases in mid-October; no change to treatment or trials. Forecasts unchanged.
 - 2026-11-05: Baseline research: level, three variants (bubonic, septicemic, pneumonic), treatment, prevention block, pipeline and forecasts.
 

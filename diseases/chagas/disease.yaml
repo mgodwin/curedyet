@@ -11,7 +11,7 @@ status:
   level: 3
   why: "Two old drugs cure the infection if given early, but most people are found years later, when cure is less certain."
   today: "Benznidazole or nifurtimox cure Chagas in the acute phase and in infected newborns. In chronic infection they may prevent or slow damage, but a large trial found benznidazole did not halt existing heart disease. Most infected people are never diagnosed."
-  last_reviewed: '2026-12-01'
+  last_reviewed: '2026-12-08'
 treatment:
   best:
   - "Benznidazole"

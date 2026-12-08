@@ -11,7 +11,7 @@ status:
   level: 4
   why: "Modern drugs, including an all-oral pill course, cure most patients, and cases have fallen to a few hundred a year."
   today: "Fexinidazole, a 10-day course of pills, treats both forms of the disease in most patients over age 6. Older drugs given by drip are used for some cases. A single-dose drug, acoziborole, is in late testing."
-  last_reviewed: '2026-12-01'
+  last_reviewed: '2026-12-08'
 treatment:
   best:
   - "Fexinidazole"

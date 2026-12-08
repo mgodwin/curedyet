@@ -35,6 +35,7 @@ Evidence behind this disease's record. Every claim in disease.yaml should trace 
 
 ## Research log
 
+- 2026-12-08: Full review. Outbreak toll refreshed from ECDC (data to Dec 1, 2026): 12,484 confirmed cases including 6,162 related deaths in DRC. No treatment or vaccine efficacy results yet. Forecast unchanged.
 - 2026-12-01: Outbreak toll refreshed from ECDC (data to Nov 24, 2026): 12,021 confirmed cases and 5,904 related deaths in DRC.
 - 2026-11-22: Outbreak toll refreshed from WHO Disease Outbreak News 630 (data to Nov 17, 2026): 11,613 confirmed cases and 5,678 deaths in DRC; Uganda outbreak declared over.
 - 2026-11-15: Refreshed the toll from ECDC (11,197 confirmed cases and 5,471 related deaths in DRC as of 12 Nov; Kenya 9 cases, 2 deaths; Nigeria 1 imported case; Uganda outbreak over). No trial result yet, so forecasts are unchanged.

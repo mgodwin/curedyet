@@ -10,6 +10,7 @@ Evidence behind this disease's record. Every claim in disease.yaml should trace 
 
 ## Research log
 
+- 2026-12-08: Full review. No approval, rejection or pivotal readout found since the last review. Forecast unchanged.
 - 2026-11-22: Activated from proposed. Added a toll from the CUHK release on the Hooi 2017 meta-analysis. Set reached years to 1994 (approximate).
 - 2026-11-17: Added as a proposed disease at Mark's request. Level, toll and treatment drafted from the sources above; forecasts left for the next rotation update.
 

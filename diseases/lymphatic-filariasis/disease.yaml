@@ -11,7 +11,7 @@ status:
   level: 3
   why: "Drugs clear the infection, but swelling and damage that have already set in can't be reversed."
   today: "Mass drug campaigns give yearly doses of albendazole with ivermectin or diethylcarbamazine to whole communities; a three-drug regimen cleared the parasite in 55 of 57 people for three years in one trial. Hygiene care and surgery ease swelling but do not cure it. About 51 million people were infected in 2018, down 74% since 2000."
-  last_reviewed: '2026-12-01'
+  last_reviewed: '2026-12-08'
 treatment:
   best:
   - "Ivermectin, diethylcarbamazine and albendazole (IDA)"

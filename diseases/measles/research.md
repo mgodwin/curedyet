@@ -26,6 +26,7 @@ Evidence behind this disease's record. Every claim in disease.yaml should trace 
 
 ## Research log
 
+- 2026-12-08: Full review. No approval, rejection or pivotal readout found since the last review. Forecast unchanged.
 - 2026-11-22: Event check: PAHO announced on Nov 17, 2026 that the US, Mexico and Bolivia lost measles elimination status. Mexico had 13,800 confirmed cases Jan-Oct 2026. Prevention level unchanged: the vaccine still protects strongly; the failure is coverage.
 - 2026-11-09: Updated the US count to 5,182 cases through Nov 5 (CDC via Contagion Live). PAHO's commission meets Nov 10-13 to classify elimination status; set next_milestone to that meeting. Forecasts unchanged.
 - 2026-11-05: First full record. Rated the cure ladder on treatment (supportive care and vitamin A, no antiviral) and the prevention ladder on MMR. Chose prevention rung 3, not 4: only 82 of 194 countries (42%) were verified measles-free at the end of 2023, and since then Canada (Nov 2025) and six European countries including the UK and Spain (Jan 2026) lost status, the Americas lost regional status, and the US decision is due at PAHO's November 2026 meeting.

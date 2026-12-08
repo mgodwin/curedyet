@@ -28,6 +28,7 @@ Evidence behind this disease's record. Every claim in disease.yaml should trace 
 
 ## Research log
 
+- 2026-12-08: Full review. No approval, rejection or pivotal readout found since the last review. Forecast unchanged.
 - 2026-11-09: Added the Serum Institute of India dengue antibody (formerly VIS513), in a pivotal Phase 3 in India, with a DNDi-led Phase 3 in Brazil, Malaysia and Thailand due to start in early 2027. No approvals or readouts this month; forecasts unchanged.
 - 2026-11-05: Baseline research for the first Cure Watch record (level, treatment, prevention, pipeline, forecasts).
 

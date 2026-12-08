@@ -10,6 +10,7 @@ Evidence behind this disease's record. Every claim in disease.yaml should trace 
 
 ## Research log
 
+- 2026-12-08: Full review. No approval, rejection or pivotal readout found since the last review. Forecast unchanged.
 - 2026-11-22: Activated from proposed. Wrote both forecast tracks from base rates for its level and pipeline, and set tracking to active. Updated the toll with the final 2025 count (52) and 2026 to date (29) from the WHO emergency committee statement; the 2026 count is likely as of mid-September.
 - 2026-11-17: Added as a proposed disease at Mark's request. Level, toll and treatment drafted from the sources above; forecasts left for the next rotation update.
 
