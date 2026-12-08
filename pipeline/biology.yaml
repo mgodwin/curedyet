@@ -41,11 +41,16 @@ signals:
   name: Virtual-cell models beating naive baselines (Arc Virtual Cell Challenge)
   url: https://genomeweb.com/informatics/inaugural-virtual-cell-challenge-reveals-shortcomings-current-ai-cellular-prediction
   value: '2025: no model beat baseline on mean absolute error; 2026 zero-shot round underway'
+- asOf: 2026-12
+  name: Virtual-cell model predictions confirmed in the lab
+  url: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/
+  value: "Cell lines only: Google DeepMind's CellGemma picked drugs that made resistant thyroid cancer cells killable by GPNMB CAR T cells (Dec 2026, not peer reviewed)"
 - asOf: 2026-03
   name: Largest virtual-cell model
   url: https://www.pulse.bot/biotech/news/xairas-first-virtual-cell-model-is-largest-to-date-toward-complex-biology-c7d2e8e1-e54e-4912-8f4f-bbbae3e1b3aa
   value: Xaira X-Cell, 4.9B parameters, trained on 25.6M cells
-watch: A virtual-cell model clearly beating baselines on unseen cell types, or a positive Phase 3 for
+watch: A virtual-cell model clearly beating baselines on unseen cell types in independent tests (CellGemma
+  claims this in its own benchmarks), or a positive Phase 3 for
   an AI-nominated novel target (rentosertib readout about end-2029).
 sources:
 - title: 'ACC: PCSK9, From Discovery and Validation to Therapy'
@@ -62,3 +67,5 @@ sources:
   url: https://runtimewire.com/article/arc-institute-2026-virtual-cell-challenge-zero-shot
 - title: Xaira's first virtual cell model
   url: https://www.pulse.bot/biotech/news/xairas-first-virtual-cell-model-is-largest-to-date-toward-complex-biology-c7d2e8e1-e54e-4912-8f4f-bbbae3e1b3aa
+- title: 'Google: CellGemma, predicting cell responses to help accelerate cancer research (Dec 2026)'
+  url: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/
