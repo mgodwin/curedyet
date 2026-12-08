@@ -10,6 +10,10 @@ changes:
   url: https://www.neurologylive.com/view/fda-accepts-azetukalner-nda-for-focal-seizures-sets-2027-date
   disease: epilepsy
 news:
+- text: "AI: Google DeepMind released CellGemma, an open model that predicts how cells respond to drugs. In lab tests, drugs it picked made resistant thyroid cancer cells killable by CAR T cells. Logged as a signal for the simulation and biology stages; no number moved."
+  date: '2026-12-01'
+  url: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/
+  disease: thyroid-cancer
 - text: "Epilepsy: The FDA accepted Xenon's application for azetukalner in focal seizures, with a decision due Sept 17, 2027."
   date: '2026-12-01'
   url: https://www.neurologylive.com/view/fda-accepts-azetukalner-nda-for-focal-seizures-sets-2027-date

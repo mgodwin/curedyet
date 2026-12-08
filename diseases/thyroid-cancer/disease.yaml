@@ -29,4 +29,7 @@ forecast:
 pipeline: []
 recent: []
 next_milestone: null
+ai:
+  impact: low
+  note: "Google DeepMind's CellGemma model picked drugs that raised the CAR T target GPNMB on resistant thyroid cancer cells, letting CAR T cells kill them in the lab (Dec 2026). No patient has been treated this way yet."
 markets: []
