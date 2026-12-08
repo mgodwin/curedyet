@@ -1,15 +1,14 @@
 # Latest summary, written by each update (1st, 8th, 15th and 22nd). `week` is a running update number.
 repo: mgodwin/curedyet
-week: 5
-updated: '2026-12-01'
-next_update: '2026-12-08'
-headline: "No cancer moved closer to a cure this update, and the pipeline stages held steady. Twenty-one new conditions joined the tracker, and the FDA approved the first new hormone therapy for early breast cancer in over 20 years."
+week: 6
+updated: '2026-12-08'
+next_update: '2026-12-15'
+headline: "No infectious disease moved closer to a cure this update. The FDA accepted a new epilepsy drug for review, and the Ebola epidemic in DRC passed 12,000 confirmed cases."
 this_week:
-- "This update reviewed all 23 cancers and the seven pipeline stages. No cure level, treatment burden or long-range forecast changed, and no stage's odds moved, so the acceleration index stays at 21%."
-- "Twenty-one proposed conditions now have forecasts and are tracked, including ADHD, celiac disease, glaucoma, Rett syndrome, Chagas and river blindness. Diarrheal disease, scabies, sleeping sickness and typhoid are already cured for most, so they carry the approximate year that happened."
-- "The FDA approved giredestrant (Wilserdly) after surgery for early ER-positive breast cancer, the first new hormone therapy in this setting in over 20 years, so that check resolved yes against our 85% forecast. November also brought approvals in bladder, lung and head and neck cancer, and a positive Phase 3 for cretostimogene in early bladder cancer. These add options for advanced or early disease but do not yet change cure rates."
-- "On the pipeline, the White House withdrew its FDA commissioner nominee, so the agency still has an acting head. The House passed the FDA Modernization Act 3.0 in July, but it is not yet law. The Bundibugyo Ebola epidemic reached 12,021 confirmed cases and 5,904 related deaths in DRC by Nov 24."
-- "Watch next: ASH 2026 blood cancer data (Dec 12-15), the FDA decision on anito-cel for myeloma (Dec 23), lorundrostat for high blood pressure (Dec 22), and whether the FDA accepts azetukalner for epilepsy."
+- "This update reviewed the infectious diseases and outbreaks groups, 39 conditions in all. No cure level, treatment burden or long-range forecast changed. The acceleration index stays at 21%."
+- "The FDA accepted Xenon's application for azetukalner, a new add-on pill for focal seizures, with a decision due Sept 17, 2027. That check resolved yes against our 70% forecast, a Brier score of 0.09."
+- "The Bundibugyo Ebola epidemic reached 12,484 confirmed cases including 6,162 related deaths in DRC by Dec 1. No treatment or vaccine trial has reported efficacy yet."
+- "Watch next: WHO's World Malaria Report (Dec 9), ASH 2026 blood cancer data (Dec 12-15), lorundrostat for high blood pressure (Dec 22), and anito-cel for myeloma (Dec 23)."
 scorecard:
 - id: chk-lung-cancer
   label: FDA approves ivonescimab for EGFR-mutated NSCLC by 2026-12-31
@@ -35,3 +34,9 @@ scorecard:
   outcome: 1
   resolvedOn: '2026-11-23'
   brier: 0.0225
+- id: chk-epilepsy
+  label: FDA accepts the azetukalner NDA for review by 2026-12-31
+  forecast: 70
+  outcome: 1
+  resolvedOn: '2026-12-01'
+  brier: 0.09

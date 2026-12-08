@@ -11,7 +11,7 @@ status:
   level: 3
   why: "Drugs cure many patients, but they are toxic or need hospital drips, and results vary by region."
   today: "Visceral leishmaniasis kills over 95% of people left untreated. Liposomal amphotericin B, miltefosine, paromomycin and antimony drugs, alone or combined, treat it, with regimens that differ between South Asia and East Africa. Only 25 to 45% of cases are reported to WHO."
-  last_reviewed: '2026-12-01'
+  last_reviewed: '2026-12-08'
 treatment:
   best:
   - "Liposomal amphotericin B (AmBisome)"

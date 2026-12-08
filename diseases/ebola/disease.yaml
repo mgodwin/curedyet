@@ -6,9 +6,9 @@ tracking: active
 summary: A severe, often fatal viral hemorrhagic fever caused by several ebolavirus species, spread by
   contact with body fluids.
 toll:
-  text: '2026 Bundibugyo outbreak: 12,021 confirmed cases and 5,904 related deaths in DRC as of 24 Nov
-    2026, plus 9 cases and 2 deaths in Kenya earlier in the outbreak (ECDC, WHO); historic outbreaks kill
-    roughly 25-90% of cases.'
+  text: '2026 Bundibugyo outbreak: 12,484 confirmed cases including 6,162 related deaths in DRC as of
+    1 Dec 2026, plus 9 cases and 2 deaths in Kenya earlier in the outbreak (ECDC, WHO); historic outbreaks
+    kill roughly 25-90% of cases.'
   url: https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026
 status:
   level: 3
@@ -21,7 +21,7 @@ status:
     treatment, so care is fluids, symptom management and isolation; about 49% of confirmed DRC cases in
     2026 have died. Post-exposure prevention is being tested: oral obeldesivir for contacts and ring vaccination
     in the TUMAINI trial. WHO expects first findings from the treatment trials in the coming months.'
-  last_reviewed: '2026-11-09'
+  last_reviewed: '2026-12-08'
 treatment:
   best:
   - Ebanga (ansuvimab), Zaire only

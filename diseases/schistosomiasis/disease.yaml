@@ -11,7 +11,7 @@ status:
   level: 3
   why: "One dose of praziquantel clears many infections, but not all, and people living near infested water are often reinfected."
   today: "Praziquantel treats all forms and is given in mass drug campaigns, mostly to schoolchildren in Africa. WHO says only about 40% of people who needed treatment got it in 2024. Arpraziquantel, a child-friendly version for under-5s, began rollout in Africa in 2025."
-  last_reviewed: '2026-12-01'
+  last_reviewed: '2026-12-08'
 treatment:
   best:
   - "Praziquantel"

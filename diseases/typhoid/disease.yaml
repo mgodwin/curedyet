@@ -11,7 +11,7 @@ status:
   level: 4
   why: "Antibiotics cure most cases, but drug-resistant strains are leaving fewer options."
   today: "Antibiotics such as azithromycin cure most patients. Extensively drug-resistant typhoid, first seen in Pakistan in 2016, responds to only a few drugs. Typhoid conjugate vaccines prevent about 80% of cases in children."
-  last_reviewed: '2026-12-01'
+  last_reviewed: '2026-12-08'
 treatment:
   best:
   - "Azithromycin"

@@ -20,6 +20,7 @@ Evidence behind this disease's record. Every claim in disease.yaml should trace 
 
 ## Research log
 
+- 2026-12-08: Full review. No approval, rejection or pivotal readout found since the last review. Forecast unchanged.
 - 2026-11-09: Added the FDA's tentative approval of Dr. Reddy's generic twice-yearly lenacapavir for 120 lower-income countries (about $40 a year). Once-weekly oral lenacapavir PrEP decision still due Feb 2, 2027. Forecasts unchanged.
 - 2026-11-03: Baseline research for the first Cure Watch snapshot (level, treatment, pipeline, forecasts).
 

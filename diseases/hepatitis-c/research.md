@@ -14,6 +14,7 @@ Evidence behind this disease's record. Every claim in disease.yaml should trace 
 
 ## Research log
 
+- 2026-12-08: Full review. No approval, rejection or pivotal readout found since the last review. Forecast unchanged.
 - 2026-11-09: No change: cure rates and treatment are unchanged; reviewed for elimination news only.
 - 2026-11-03: Baseline research for the first Cure Watch snapshot (level, treatment, pipeline, forecasts).
 

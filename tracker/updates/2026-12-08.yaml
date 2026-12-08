@@ -1,0 +1,24 @@
+date: '2026-12-08'
+week: 6
+headline: "Infectious and outbreak diseases reviewed with no change. The FDA accepted azetukalner for epilepsy, and the Ebola epidemic in DRC passed 12,000 confirmed cases."
+summary: "Reviewed all 39 infectious and outbreak conditions, plus epilepsy for news. No level, treatment burden or long-range forecast changed. The epilepsy check resolved yes. No proposed conditions were waiting."
+changes:
+- target: "Epilepsy check: FDA accepts azetukalner NDA by 2026-12-31"
+  from: 70
+  to: 100
+  why: "Resolved yes: Xenon announced FDA acceptance on Dec 1, 2026."
+  url: https://www.neurologylive.com/view/fda-accepts-azetukalner-nda-for-focal-seizures-sets-2027-date
+  disease: epilepsy
+news:
+- text: "Epilepsy: The FDA accepted Xenon's application for azetukalner in focal seizures, with a decision due Sept 17, 2027."
+  date: '2026-12-01'
+  url: https://www.neurologylive.com/view/fda-accepts-azetukalner-nda-for-focal-seizures-sets-2027-date
+  disease: epilepsy
+- text: "Ebola: ECDC counted 12,484 confirmed Bundibugyo cases including 6,162 related deaths in DRC as of Dec 1."
+  date: '2026-12-03'
+  url: https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026
+  disease: ebola
+- text: "Malaria: WHO set Dec 9 for the release of its World Malaria Report 2026."
+  date: '2026-12-08'
+  url: https://www.who.int/teams/global-malaria-programme/reports/world-malaria-report-2026
+  disease: malaria

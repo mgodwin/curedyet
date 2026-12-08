@@ -10,6 +10,7 @@ Evidence behind this disease's record. Every claim in disease.yaml should trace 
 
 ## Research log
 
+- 2026-12-08: Full review. No approval, rejection or pivotal readout found since the last review. Forecast unchanged.
 - 2026-11-22: Activated from proposed. Set reached and reached_easy to 1945 as an approximate date for wide penicillin use; confirm against a historical source.
 - 2026-11-17: Added as a proposed disease at Mark's request. Level, toll and treatment drafted from the sources above; forecasts left for the next rotation update.
 

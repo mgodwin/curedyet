@@ -16,9 +16,11 @@ Evidence behind this disease's record. Every claim in disease.yaml should trace 
 - [Cairns et al., PLoS Med 2021: SMC effectiveness at scale](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8457484/) - SMC 88% protective within 28 days of a dose, 61% at 29-42 days
 - [NIH: antibody reduces risk of malaria in children (L9LS, Mali)](https://www.nih.gov/news-events/nih-research-matters/antibody-reduces-risk-malaria-children) - L9LS phase 2: 77% (300 mg) and 67% (150 mg) protection in children 6-10
 - [LSTM: safety and efficacy of L9LS in Kenyan children](https://research.lstmed.ac.uk/en/publications/safety-and-efficacy-of-the-monoclonal-antibody-l9ls-for-malaria-p/) - Lower efficacy (about 43%) in young children with intense transmission
+- [WHO: World malaria report 2026 page](https://www.who.int/teams/global-malaria-programme/reports/world-malaria-report-2026) - release date Dec 9, 2026
 
 ## Research log
 
+- 2026-12-08: Full review. WHO says the World Malaria Report 2026 will be released on Dec 9, 2026; updated the milestone. Forecast unchanged.
 - 2026-11-09: World Malaria Report 2026 still expected in December. No GanLum approval found yet. Forecasts unchanged.
 - 2026-11-03: Baseline research for the first Cure Watch snapshot (level, treatment, pipeline, forecasts).
 

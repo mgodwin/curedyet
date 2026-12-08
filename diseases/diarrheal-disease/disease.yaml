@@ -11,7 +11,7 @@ status:
   level: 4
   why: "Oral rehydration salts and zinc save almost everyone who gets them, but children still die where care is out of reach."
   today: "Most episodes clear once fluids are replaced; oral rehydration salts, zinc and, for cholera, antibiotics treat severe cases. Rotavirus and cholera vaccines prevent many cases. Cholera killed 7,870 people in 2025, the most since 1999, according to WHO."
-  last_reviewed: '2026-12-01'
+  last_reviewed: '2026-12-08'
 treatment:
   best:
   - "Oral rehydration salts and zinc"

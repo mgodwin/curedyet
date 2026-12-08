@@ -20,7 +20,7 @@ status:
     can stop seizures for some people with drug-resistant focal epilepsy, and devices such as responsive
     neurostimulation reduce seizures for others. In low-income countries about three quarters of people
     with epilepsy do not get the treatment they need.
-  last_reviewed: '2026-11-15'
+  last_reviewed: '2026-12-08'
 treatment:
   best:
   - Antiseizure medicines (e.g. levetiracetam, lamotrigine, cenobamate)
@@ -54,12 +54,12 @@ forecast:
 pipeline:
 - name: Azetukalner (Kv7 opener)
   stage: Filed
-  note: Xenon submitted the NDA for focal seizures in Sept 2026 after the positive Phase 3 X-TOLE2;
-    FDA acceptance not yet announced as of Nov 9.
-  url: https://www.neurologylive.com/view/xenon-submits-new-drug-application-azetukalner-treatment-focal-seizures
+  note: FDA accepted the NDA for focal seizures (announced Dec 1, 2026), with a target action date of
+    Sept 17, 2027, after the positive Phase 3 X-TOLE2.
+  url: https://www.neurologylive.com/view/fda-accepts-azetukalner-nda-for-focal-seizures-sets-2027-date
   variants:
   - drug-resistant
-  expected: '2027'
+  expected: '2027-09-17'
   effect: small
   effect_note: If approved, it adds another add-on pill for focal seizures; new seizure drugs rarely make
     many drug-resistant patients seizure-free.
@@ -117,6 +117,9 @@ pipeline:
   effect_note: If positive, it adds another add-on pill that reduces seizures, but it is unlikely to make
     most drug-resistant patients seizure-free.
 recent:
+- date: 2026-12
+  text: "FDA accepted the azetukalner application for focal seizures, with a decision due Sept 17, 2027."
+  url: https://www.neurologylive.com/view/fda-accepts-azetukalner-nda-for-focal-seizures-sets-2027-date
 - date: 2026-03
   text: Azetukalner cut focal seizures by a median 53% at 25 mg vs 10% on placebo in Phase 3 X-TOLE2.
   url: https://www.sec.gov/Archives/edgar/data/0001582313/000119312526211843/xene-ex99_1.htm
@@ -129,10 +132,9 @@ recent:
     at AAN 2026.
   url: https://www.neurologylive.com/view/phase-3-epic-trial-evaluate-nrtx-1001-cell-therapy-drug-resistant-mesial-temporal-lobe-epilepsy
 next_milestone:
-  date: 2026-11
-  url: https://www.neurologylive.com/view/xenon-submits-new-drug-application-azetukalner-treatment-focal-seizures
-  what: FDA decision on whether to accept the azetukalner NDA for review (about 60 days after the Sept
-    2026 submission)
+  date: '2027-09-17'
+  url: https://www.neurologylive.com/view/fda-accepts-azetukalner-nda-for-focal-seizures-sets-2027-date
+  what: FDA target action date for azetukalner as an add-on treatment for focal seizures in adults.
 ai:
   impact: some
   note: AI-enabled wearable EEG, such as the CE-marked EPISERAS earpiece, is improving seizure monitoring,

@@ -18,6 +18,7 @@ Evidence behind this disease's record. Every claim in disease.yaml should trace 
 
 ## Research log
 
+- 2026-12-08: Full review. No approval, rejection or pivotal readout found since the last review. Forecast unchanged.
 - 2026-11-09: Added AASLD 2026 week-96 data: about 91% of bepirovirsen functional cures held about a year off all treatment. Also noted Brii's Phase 2 BRII-179 plus elebsiran plus peginterferon results (HBsAg loss 17% vs 6% at 24 weeks off treatment). EU decision on bepirovirsen still expected in 2027. Durable cures support the low-HBsAg rating, but this is follow-up data, not a new approval, so forecasts are unchanged.
 - 2026-11-04: Japan approved bepirovirsen on Aug 24, 2026, before the US; next milestone moved to the EU decision and the Japan short-range forecast voided.
 - 2026-11-04: Added status.groups rating each subtype on the cure ladder with its own burden and survival.

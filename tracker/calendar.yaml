@@ -1,10 +1,5 @@
 # Dated events that could move forecasts.
 - date: 2026-12
-  disease: epilepsy
-  event: 'Epilepsy: FDA decision on whether to accept the azetukalner NDA for review (Sept 2026 submission;
-    acceptance not yet announced)'
-  url: https://www.neurologylive.com/view/xenon-submits-new-drug-application-azetukalner-treatment-focal-seizures
-- date: 2026-12
   disease: ibd
   event: 'Crohn''s & ulcerative colitis: Abivax plans to submit obefazimod NDA for ulcerative colitis
     by end of 2026'
@@ -18,10 +13,6 @@
   event: 'Macular degeneration: Topline data from REGENXBIO/AbbVie ATMOSPHERE and ASCENT Phase 3 trials
     of sura-vec gene therapy in wet AMD (Q4 2026)'
   url: https://eyewire.news/news/regenxbio-completes-enrollment-in-atmosphere-and-ascent-trials-of-sura-vec-gene-therapy-for-wet-amd
-- date: 2026-12
-  disease: malaria
-  event: 'Malaria: WHO World Malaria Report 2026 with 2025 data (expected, based on the Dec 2025 release)'
-  url: https://www.who.int/teams/global-malaria-programme/reports/world-malaria-report-2025
 - date: 2026-12
   disease: marburg
   event: 'Marburg virus disease: Sabin expects initial immunogenicity findings from its African Phase
@@ -45,6 +36,10 @@
   disease: depression
   event: 'Major depression: Topline results from Xenon''s X-NOVA2 Phase 3 of azetukalner in major depression'
   url: https://finviz.com/news/419393/xenon-reports-q3-2026-financial-results-and-provides-business-update
+- date: '2026-12-09'
+  disease: malaria
+  event: 'Malaria: WHO releases the World Malaria Report 2026 with 2025 estimates'
+  url: https://www.who.int/teams/global-malaria-programme/reports/world-malaria-report-2026
 - date: '2026-12-12'
   disease: leukemia
   event: 'Leukemias: ASH 2026 Annual Meeting (Dec 12-15, New Orleans) with major AML, ALL and CLL trial
@@ -152,6 +147,10 @@
   event: 'Schizophrenia: Topline results from the Phase 3 NOVA-2 trial of LB-102 (guided for first half
     of 2027).'
   url: https://www.biospace.com/press-releases/lb-pharmaceuticals-announces-accelerated-timing-of-topline-results-from-the-phase-3-nova-2-trial-of-lb-102-in-schizophrenia
+- date: '2027-09-17'
+  disease: epilepsy
+  event: 'Epilepsy: FDA target action date for azetukalner as an add-on treatment for focal seizures'
+  url: https://www.neurologylive.com/view/fda-accepts-azetukalner-nda-for-focal-seizures-sets-2027-date
 - date: '2028'
   disease: tuberculosis
   event: 'Tuberculosis: Expected results from the 20,000-person Phase 3 trial of the M72/AS01E vaccine.'
