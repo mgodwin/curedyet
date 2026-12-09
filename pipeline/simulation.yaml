@@ -10,8 +10,8 @@ cleared_when: Cleared when computational models (virtual cell / bio foundation m
   control arms shrinking trials and in-silico evidence in submissions.
 status: easing
 odds_much_faster:
-  by_2030: 29
-  by_2035: 55
+  by_2030: 31
+  by_2035: 57
 ai_linked: true
 status_note: 'Narrow mechanistic models are already accepted: FDA took Certara Simcyp PBPK simulations
   in place of at least ten clinical pharmacology studies for asciminib (Mar 2026), EMA has qualified Unlearn''s
@@ -20,11 +20,13 @@ status_note: 'Narrow mechanistic models are already accepted: FDA took Certara S
   Arc''s 2025 Virtual Cell Challenge models did not consistently beat naive baselines, Boltz-2 affinity
   correlation hit about 0.66 on an FEP+ subset but did poorly on 5 of 8 blinded Recursion assays, and
   FDA''s Jan 2025 AI-credibility guidance was still a draft as of Apr 2026 (FDA and EMA did publish joint
-  good-AI-practice principles in Jan 2026). Google DeepMind''s open CellGemma model (Dec 2026)
-  beat a population-average baseline on all 32 of its own benchmarks and led to a cell-line CAR T result,
-  but it is not yet peer reviewed or independently tested, so it is logged as a signal and the odds
-  are unchanged. pOpen2030 = 0.55 x 0.30 (transformative) + 0.20 x 0.60 (jagged)
-  + 0.05 x 0.10 (plateau) = 0.29.'
+  good-AI-practice principles in Jan 2026). Virtual-cell models are now starting to beat simple
+  averages. Google DeepMind''s open CellGemma (Dec 2026) beat a population-average baseline on all 32
+  of its own benchmarks, and drugs it picked made resistant thyroid cancer cells killable by CAR T cells
+  in the lab. Arc''s 2026 challenge winner closed 44% of the gap from the average to a repeat experiment,
+  though cell-specific responses stay hard. Neither is peer reviewed or used by regulators yet, so the
+  odds rise by 2 points, the cap without a discrete event. pOpen2030 = 0.58 x 0.30 (transformative)
+  + 0.22 x 0.60 (jagged) + 0.05 x 0.10 (plateau) = 0.31.'
 shortens:
 - preclinical
 - trials
@@ -36,8 +38,8 @@ effect_note: Model-informed drug development saved one large sponsor about 10 mo
 signals:
 - asOf: 2026-11
   name: 'Virtual Cell Challenge: top models beat naive baselines on all metrics'
-  url: https://arcinstitute.org/news/virtual-cell-challenge-2026
-  value: No (2025 results); 2026 zero-shot round winners due mid-to-late Nov 2026
+  url: https://arcinstitute.org/news/virtual-cell-challenge-2026-wrap-up
+  value: "Partly (2026): Illumina's winner closed 44% of the gap from the cross-line average to a repeat experiment; cell-specific responses still largely missed"
 - asOf: 2026-12
   name: Open virtual-cell model beating a population-average baseline on all of its developer's benchmarks
   url: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/
@@ -54,7 +56,7 @@ signals:
   name: Clinical studies replaced by accepted simulation in a single NDA (best case)
   url: https://stocks.observer-reporter.com/observerreporter/article/gnwcq-2026-3-3-certara-simcyp-simulator-results-replace-ten-human-trials-for-chronic-myeloid-leukemia-cml-therapy-asciminib
   value: At least 10 (asciminib PBPK, Certara Simcyp)
-watch: Arc 2026 Virtual Cell Challenge results (Nov 2026), independent benchmarks of Google's CellGemma, and whether FDA finalizes its AI-credibility
+watch: Independent benchmarks of Google's CellGemma, and whether FDA finalizes its AI-credibility
   guidance or qualifies an AI/in-silico tool.
 sources:
 - title: Impact of Model-Informed Drug Development on Drug Development Cycle Times and Clinical Trial
@@ -88,3 +90,5 @@ sources:
   url: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/
 - title: 'Google DeepMind: Predicting transcriptional responses to diverse perturbations with CellGemma (preprint)'
   url: https://storage.googleapis.com/deepmind-media/gemma/cellgemma-report.pdf
+- title: 'Arc Institute: Virtual Cell Challenge 2026 winners and wrap-up'
+  url: https://arcinstitute.org/news/virtual-cell-challenge-2026-wrap-up

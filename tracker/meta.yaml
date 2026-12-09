@@ -8,7 +8,7 @@ this_week:
 - "This update reviewed the infectious diseases and outbreaks groups, 39 conditions in all. No cure level, treatment burden or long-range forecast changed. The acceleration index stays at 21%."
 - "The FDA accepted Xenon's application for azetukalner, a new add-on pill for focal seizures, with a decision due Sept 17, 2027. That check resolved yes against our 70% forecast, a Brier score of 0.09."
 - "The Bundibugyo Ebola epidemic reached 12,484 confirmed cases including 6,162 related deaths in DRC by Dec 1. No treatment or vaccine trial has reported efficacy yet."
-- "Google DeepMind released CellGemma on Dec 1, an open AI model that predicts how cells react to drugs. In cell-line tests, drugs it picked let CAR T cells kill resistant thyroid cancer cells. It is not peer reviewed or independently tested, so we logged it as a signal for the simulation and biology stages and moved no numbers."
+- "Google DeepMind released CellGemma on Dec 1, an open AI model that predicts how cells react to drugs. In cell-line tests, drugs it picked let CAR T cells kill resistant thyroid cancer cells. Together with Arc's 2026 Virtual Cell Challenge results, it shows cell-simulation models starting to beat simple averages. We raised the simulation booster's odds of getting much faster by 2030 from 29% to 31%, the most allowed without peer review or regulator use. The acceleration index stays at 21%."
 - "Watch next: WHO's World Malaria Report (Dec 9), ASH 2026 blood cancer data (Dec 12-15), lorundrostat for high blood pressure (Dec 22), and anito-cel for myeloma (Dec 23)."
 scorecard:
 - id: chk-lung-cancer
