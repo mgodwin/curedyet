@@ -9,8 +9,13 @@ changes:
   why: "Resolved yes: Xenon announced FDA acceptance on Dec 1, 2026."
   url: https://www.neurologylive.com/view/fda-accepts-azetukalner-nda-for-focal-seizures-sets-2027-date
   disease: epilepsy
+- target: "Simulation: odds of much faster by 2030"
+  from: 29
+  to: 31
+  why: "Virtual-cell models started beating simple averages: Google DeepMind's CellGemma on its own 32 benchmarks, and Arc's 2026 challenge winner on hidden data. Neither is peer reviewed yet, so the move is held to the 2-point cap. The acceleration index stays at 21%."
+  url: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/
 news:
-- text: "AI: Google DeepMind released CellGemma, an open model that predicts how cells respond to drugs. In lab tests, drugs it picked made resistant thyroid cancer cells killable by CAR T cells. Logged as a signal for the simulation and biology stages; no number moved."
+- text: "AI: Google DeepMind released CellGemma, an open model that predicts how cells respond to drugs. In lab tests, drugs it picked made resistant thyroid cancer cells killable by CAR T cells. It counts toward the simulation booster, whose odds rose 2 points."
   date: '2026-12-01'
   url: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/
   disease: thyroid-cancer
