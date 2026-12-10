@@ -1118,7 +1118,7 @@
  "gates": {
   "access": 8,
   "approval": 15,
-  "biology": 20,
+  "biology": 22,
   "design": 40,
   "preclinical": 20,
   "simulation": 31,

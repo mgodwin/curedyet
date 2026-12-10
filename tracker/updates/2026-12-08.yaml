@@ -14,6 +14,11 @@ changes:
   to: 31
   why: "Virtual-cell models started beating simple averages: Google DeepMind's CellGemma on its own 32 benchmarks, and Arc's 2026 challenge winner on hidden data. Neither is peer reviewed yet, so the move is held to the 2-point cap. The acceleration index stays at 21%."
   url: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/
+- target: "Biology: odds of much faster by 2030"
+  from: 20
+  to: 22
+  why: "Google DeepMind's AlphaFold Kinome predicts which kinase switches on each protein site, beats wet-lab peptide screens on human data, and its new yeast predictions held up in live cells. It is not peer reviewed and covers serine/threonine kinases only, so the move is held to the 2-point cap. The acceleration index stays at 21%."
+  url: https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/
 news:
 - text: "AI: Google DeepMind released CellGemma, an open model that predicts how cells respond to drugs. In lab tests, drugs it picked made resistant thyroid cancer cells killable by CAR T cells. It counts toward the simulation booster, whose odds rose 2 points."
   date: '2026-12-01'
@@ -31,3 +36,6 @@ news:
   date: '2026-12-08'
   url: https://www.who.int/teams/global-malaria-programme/reports/world-malaria-report-2026
   disease: malaria
+- text: "AI: Google DeepMind released AlphaFold Kinome, which maps how kinases wire cell signaling, with over 150 million predictions across six species in the AlphaFold Database. It counts toward the biology stage, whose odds rose 2 points."
+  date: '2026-12-10'
+  url: https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/
