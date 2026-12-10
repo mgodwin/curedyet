@@ -9,15 +9,19 @@ cleared_when: 'AI or new tools routinely identify validated causal targets for d
   or biology foundation models used routinely in target choice.'
 status: easing
 odds_much_faster:
-  by_2030: 20
+  by_2030: 22
   by_2035: 40
 ai_linked: true
 status_note: 'There is one strong test case: Insilico''s AI-ranked target TNIK (rentosertib, for lung
   fibrosis) entered a 320-patient Phase 3 in mid-2026, but results aren''t due until about Dec 2029. Virtual-cell
   models are growing fast (Xaira X-Cell has 4.9B parameters; Arc runs a zero-shot challenge in 2026),
-  yet in Arc''s 2025 challenge no entry beat a naive baseline on mean absolute error. Calibration: P(open
-  | transformative AI) about 45%, P(open | jagged) about 10%, P(open | plateau) about 3%. Weighted 0.30/0.60/0.10
-  that gives about 20%, and human confirmation lags discovery by years.'
+  yet in Arc''s 2025 challenge no entry beat a naive baseline on mean absolute error. AI maps of cell wiring
+  are now checked in living cells: Google DeepMind''s AlphaFold Kinome (Dec 2026) ranks which kinase tags
+  each protein site, beats wet-lab peptide screens on human data, and its new yeast predictions held up
+  in live-cell tests. It covers serine/threonine kinases only and is not peer reviewed, so the odds rise
+  by 2 points, the cap without a discrete event. Calibration: P(open | transformative AI) about 45%,
+  P(open | jagged) about 13%, P(open | plateau) about 3%. Weighted 0.30/0.60/0.10 that gives about 22%,
+  and human confirmation lags discovery by years.'
 time_today:
   low: 3
   high: 10
@@ -45,13 +49,18 @@ signals:
   name: Virtual-cell model predictions confirmed in the lab
   url: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/
   value: "Cell lines only: Google DeepMind's CellGemma picked drugs that made resistant thyroid cancer cells killable by GPNMB CAR T cells (Dec 2026, not peer reviewed)"
+- asOf: 2026-12
+  name: AI-predicted signaling links confirmed in living cells
+  url: https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/
+  value: "Google DeepMind AlphaFold Kinome, Dec 10, 2026: true kinase in top 12 of 372 on unseen human sites (peptide screens: top 33); new yeast Ark1 targets confirmed in live cells; not peer reviewed"
 - asOf: 2026-03
   name: Largest virtual-cell model
   url: https://www.pulse.bot/biotech/news/xairas-first-virtual-cell-model-is-largest-to-date-toward-complex-biology-c7d2e8e1-e54e-4912-8f4f-bbbae3e1b3aa
   value: Xaira X-Cell, 4.9B parameters, trained on 25.6M cells
 watch: A virtual-cell model clearly beating baselines on unseen cell types in independent tests (CellGemma
   claims this in its own benchmarks), or a positive Phase 3 for
-  an AI-nominated novel target (rentosertib readout about end-2029).
+  an AI-nominated novel target (rentosertib readout about end-2029). Also whether AlphaFold Kinome
+  predictions lead to a new human drug target, and whether it extends to tyrosine kinases.
 sources:
 - title: 'ACC: PCSK9, From Discovery and Validation to Therapy'
   url: https://www.acc.org/Latest-in-Cardiology/Articles/2014/07/18/16/07/PCSK9-From-Discovery-and-Validation-to-Therapy
@@ -69,3 +78,7 @@ sources:
   url: https://www.pulse.bot/biotech/news/xairas-first-virtual-cell-model-is-largest-to-date-toward-complex-biology-c7d2e8e1-e54e-4912-8f4f-bbbae3e1b3aa
 - title: 'Google: CellGemma, predicting cell responses to help accelerate cancer research (Dec 2026)'
   url: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/
+- title: 'Google DeepMind: AlphaFold Kinome, mapping the internal wiring of the cell (Dec 2026)'
+  url: https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/
+- title: 'Basu et al.: Structure-based prediction of kinase signalling across evolution (preprint)'
+  url: https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/Structure-based%20prediction%20of%20kinase%20signalling%20across%20evolution.pdf
