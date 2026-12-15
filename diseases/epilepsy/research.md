@@ -18,6 +18,7 @@ Evidence behind this disease's record. Every claim in disease.yaml should trace 
 
 ## Research log
 
+- 2026-12-15: Full review. No approval, rejection or pivotal readout found since the last review. Forecast unchanged.
 - 2026-12-08: Pulled into the batch: FDA accepted the azetukalner NDA (announced Dec 1, 2026), PDUFA Sept 17, 2027. Forecast unchanged.
 - 2026-11-15: Full review. Xenon's Q3 report (Nov 9) did not yet announce FDA acceptance of the azetukalner NDA; it also paused new enrollment in its depression and bipolar studies after a safety board review of neuropsychiatric side effects. No RISE3 (opakalim) topline yet. Forecast unchanged.
 - 2026-11-04: Added status.groups rating each subtype on the cure ladder with its own burden and survival.

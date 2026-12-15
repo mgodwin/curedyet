@@ -15,6 +15,7 @@ Evidence behind this disease's record. Every claim in disease.yaml should trace 
 
 ## Research log
 
+- 2026-12-15: Full review. No approval, rejection or pivotal readout found since the last review. Forecast unchanged.
 - 2026-11-15: Full review. Pelage started the 600-person Phase 2/3 AWAKEN trial of PP405 (Oct 2026), and Veradermics reported 12-month regrowth with extended-release oral minoxidil (Nov 2026). Both add options; neither is a pivotal win yet, so the forecast is unchanged.
 - 2026-11-03: Baseline research for the first Cure Watch snapshot (level, treatment, pipeline, forecasts).
 

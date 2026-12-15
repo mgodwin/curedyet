@@ -13,6 +13,7 @@ Evidence behind this disease's record. Every claim in disease.yaml should trace 
 
 ## Research log
 
+- 2026-12-15: Full review. No approval, rejection or pivotal readout found since the last review. Forecast unchanged.
 - 2026-11-15: Full review. The FDA approved Teva's once-monthly olanzapine injection (Weltruza, TEV-749), announced Oct 9, 2026, before the Q4 check was written; the check is voided, not scored. A new injection improves adherence, not cure, so the forecast is unchanged. Next milestone moved to LB-102 NOVA-2 topline (1H 2027).
 - 2026-11-03: Baseline research for the first Cure Watch snapshot (level, treatment, pipeline, forecasts).
 

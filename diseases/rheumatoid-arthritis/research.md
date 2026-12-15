@@ -11,6 +11,7 @@ Evidence behind this disease's record. Every claim in disease.yaml should trace 
 
 ## Research log
 
+- 2026-12-15: Full review. No approval, rejection or pivotal readout found since the last review. Forecast unchanged.
 - 2026-11-15: Full review. Charite presented the COMPARE CD19 CAR-T data at ACR 2026; its Phase 2 is fully enrolled (13 people) with results in 2027. No approvals or pivotal readouts. Forecast unchanged.
 - 2026-11-03: Baseline research for the first Cure Watch snapshot (level, treatment, pipeline, forecasts).
 

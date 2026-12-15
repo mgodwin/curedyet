@@ -20,6 +20,7 @@ Evidence behind this disease's record. Every claim in disease.yaml should trace 
 
 ## Research log
 
+- 2026-12-15: Full review. No approval, rejection or pivotal readout found since the last review. Forecast unchanged.
 - 2026-11-15: Full review. No approval, rejection or pivotal readout this month. Xenon paused new enrollment in its azetukalner bipolar depression study after a safety review (not in this record's pipeline). Forecast unchanged.
 - 2026-11-05: First full record. Kept as a single record rather than splitting bipolar I and II: both are lifelong and recurrent, treated with the same families of medicines (mood stabilisers, some antipsychotics) plus therapy, and would sit at the same level with the same burden. The main differences (mania needing hospital care in bipolar I; depression dominating in bipolar II) change which drug is used for an episode, not the outlook for cure.
 

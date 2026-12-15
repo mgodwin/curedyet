@@ -15,6 +15,7 @@ Evidence behind this disease's record. Every claim in disease.yaml should trace 
 
 ## Research log
 
+- 2026-12-15: Full review. No approval, rejection or pivotal readout found since the last review. Forecast unchanged.
 - 2026-11-15: Full review. No approval, rejection or pivotal readout this month. Ionis and Otsuka still plan to seek expedited FDA review of ulefnersen, with no filing date yet. AL-S Pharma outlined a planned Phase 3 of AP-101 (SOD1 antibody) at NEALS 2026. Forecast unchanged.
 - 2026-11-03: Baseline research for the first Cure Watch snapshot (level, treatment, pipeline, forecasts).
 

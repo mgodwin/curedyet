@@ -26,6 +26,7 @@ Scope: the common, near-universal ways vision fades with age, split into presbyo
 
 ## Research log
 
+- 2026-12-15: Full review. No approval, rejection or pivotal readout found since the last review. Forecast unchanged.
 - 2026-11-15: Full review. The FDA approved Ryzumvi (phentolamine 0.75%) for presbyopia in Oct 2026, adding another temporary near-vision drop. Drops still need daily use and do not restore focusing, so the level and forecast are unchanged.
 - 2026-11-05: New record with two variants, presbyopia (level 2, light) and cataract (level 4, moderate). Disease-level forecast follows presbyopia. Macular degeneration and glaucoma left to their own records.
 

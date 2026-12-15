@@ -25,6 +25,7 @@ Evidence behind this disease's record. Every claim in disease.yaml should trace 
 
 ## Research log
 
+- 2026-12-15: Full review. No approval, rejection or pivotal readout found since the last review. Forecast unchanged.
 - 2026-11-15: Full review. Entera still expects first Phase 3 site activation for EB613 in late 2026, with topline results in 2H 2028. Forecast unchanged.
 - 2026-11-05: Baseline research for the first Cure Watch record (level, treatment, pipeline, forecasts).
 
