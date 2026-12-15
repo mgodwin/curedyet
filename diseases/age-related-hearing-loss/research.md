@@ -21,6 +21,7 @@ Evidence behind this disease's record. Every claim in disease.yaml should trace 
 
 ## Research log
 
+- 2026-12-15: Full review. No approval, rejection or pivotal readout found since the last review. Forecast unchanged.
 - 2026-11-15: Full review. No new approvals or readouts; no public report yet of first dosing in the Rincell-1 trial. Forecast unchanged.
 - 2026-11-05: New record. Rated level 2 (controlled) with moderate burden; forecasts, pipeline and toll ratio added. Framed as the common age-related loss, not congenital or genetic deafness.
 

@@ -18,16 +18,16 @@ status:
     patients reach lasting remission.
   today: Hydroxychloroquine, steroids and immunosuppressants are the base, with belimumab, anifrolumab
     and voclosporin for harder cases or lupus nephritis. Obinutuzumab is approved for lupus nephritis
-    and is under FDA review for broader SLE. CD19 CAR-T has produced drug-free remissions in small studies
+    and, since Dec 2026, for moderate to severe SLE. CD19 CAR-T has produced drug-free remissions in small studies
     but is still experimental.
-  last_reviewed: '2026-11-15'
+  last_reviewed: '2026-12-15'
 treatment:
   best:
   - Hydroxychloroquine
   - Belimumab
   - Anifrolumab (now subcutaneous)
   - Mycophenolate / voclosporin
-  - Obinutuzumab (lupus nephritis)
+  - Obinutuzumab
   burden: moderate
   burden_note: Lifelong hydroxychloroquine needing eye screening plus intermittent steroids with weight,
     bone and infection effects; people with lupus nephritis need heavier immunosuppression and costly
@@ -54,9 +54,9 @@ forecast:
     delivery. Better B-cell drugs will raise control levels sooner.
 pipeline:
 - name: Obinutuzumab for SLE
-  note: 'ALLEGORY: SRI-4 response 77% vs 54%; FDA decision targeted December 2026.'
-  stage: Filed
-  url: https://www.pharmanow.live/de/latest-news/fda-accepts-roche-sbla-obinutuzumab-sle-december-2026
+  note: 'FDA approved it on Dec 4, 2026 for adults with moderate to severe SLE on standard therapy; ALLEGORY SRI-4 response 77% vs 54%.'
+  stage: Approved 2026
+  url: https://www.hcplive.com/view/obinutuzumab-receives-fda-approval-for-systemic-lupus-erythematosus
 - name: Subcutaneous anifrolumab (Saphnelo)
   note: FDA approved weekly self-injection in April 2026.
   stage: Approved 2025-26
@@ -74,6 +74,9 @@ pipeline:
   stage: Phase 2
   url: https://www.rheum-live.com/view/what-we-re-looking-forward-rheumatology-h2-2026
 recent:
+- date: 2026-12
+  text: "FDA approved obinutuzumab (Gazyva) for adults with moderate to severe lupus on standard therapy, after ALLEGORY raised response to 77% from 54%."
+  url: https://www.hcplive.com/view/obinutuzumab-receives-fda-approval-for-systemic-lupus-erythematosus
 - date: 2026-11
   text: At ACR 2026, Novartis's CD19 CAR-T rapcabtagene autoleucel cleared urine protein in 8 of 14 people
     with lupus by 12 months, and dapirolizumab pegol showed more remission than placebo in Phase 3.
@@ -84,10 +87,7 @@ recent:
 - date: 2026-04
   text: FDA approved subcutaneous anifrolumab for self-injection.
   url: https://www.hcplive.com/view/anifrolumab-saphnelo-wins-fda-approval-for-subcutaneous-self-administration-in-sle
-next_milestone:
-  date: 2026-12
-  url: https://www.pharmanow.live/de/latest-news/fda-accepts-roche-sbla-obinutuzumab-sle-december-2026
-  what: FDA decision on obinutuzumab (Gazyva) for systemic lupus erythematosus
+next_milestone: null
 ai:
   impact: low
   note: No AI-discovered lupus drug is known to be in late-stage trials.

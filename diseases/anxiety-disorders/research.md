@@ -30,6 +30,7 @@ Evidence behind this disease's record. Every claim in disease.yaml should trace 
 
 ## Research log
 
+- 2026-12-15: Full review. No approval, rejection or pivotal readout found since the last review. Forecast unchanged.
 - 2026-11-15: Full review. No new approvals or readouts; Definium still plans a pre-NDA meeting in Q4 2026 and a DT120 filing in 1H 2027. Forecast unchanged.
 - 2026-11-05: Baseline research for the first Cure Watch record (level, variants, treatment, pipeline, forecasts).
 

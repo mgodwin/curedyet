@@ -1,0 +1,20 @@
+date: '2026-12-15'
+week: 7
+headline: "Brain, mental health, immune and aging conditions reviewed with no change. The FDA approved obinutuzumab for lupus, and WHO reported malaria deaths rose in 2025."
+summary: "Reviewed all 31 conditions in the brain and nerves, mental health, autoimmune, and aging groups, plus malaria for the WHO report. No level, treatment burden or long-range forecast changed. The lupus check resolved yes and one check was added."
+changes:
+- target: "Lupus check: FDA approves obinutuzumab for SLE by 2026-12-31"
+  from: 85
+  to: 100
+  why: "Resolved yes: Roche announced FDA approval on Dec 4, 2026."
+  url: https://www.hcplive.com/view/obinutuzumab-receives-fda-approval-for-systemic-lupus-erythematosus
+  disease: lupus
+news:
+- text: "Lupus: The FDA approved obinutuzumab (Gazyva) for adults with moderate to severe lupus on standard therapy."
+  date: '2026-12-04'
+  url: https://www.hcplive.com/view/obinutuzumab-receives-fda-approval-for-systemic-lupus-erythematosus
+  disease: lupus
+- text: "Malaria: WHO estimated about 287 million cases and 634,000 deaths in 2025, both up from 2024, with funding meeting 38% of need."
+  date: '2026-12-09'
+  url: https://www.timeslive.co.za/news/africa/2026-12-09-malaria-deaths-climbed-in-2025-amid-funding-gaps-who-warns/
+  disease: malaria

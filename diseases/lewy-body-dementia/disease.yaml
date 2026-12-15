@@ -11,7 +11,7 @@ status:
   level: 1
   why: "Some drugs ease symptoms, but nothing slows the disease."
   today: "Cholinesterase inhibitors such as rivastigmine can help thinking and hallucinations, and Parkinson's drugs can help movement. Many antipsychotics are dangerous for these patients. No drug is approved in the US or EU to treat the disease itself."
-  last_reviewed: '2026-12-01'
+  last_reviewed: '2026-12-15'
 treatment:
   best:
   - "Cholinesterase inhibitors"

@@ -32,6 +32,7 @@ Evidence behind this disease's record. Every claim in disease.yaml should trace 
 
 ## Research log
 
+- 2026-12-15: Full review. No approval, rejection or pivotal readout found since the last review. Forecast unchanged.
 - 2026-11-15: Full review. Added AbCellera's ABCL635, whose Phase 2 (Aug 2026) cut hot flashes by about half more than placebo after one injection; AbCellera said in Nov it is preparing a roughly 1,500-person Phase 3. ACOG issued expanded menopause guidance in Oct 2026. Phase 2 data do not move the forecast.
 - 2026-11-05: New record with three variants: hot flashes and night sweats (level 2, moderate), genitourinary syndrome of menopause (level 2, light) and menopause before 40 (level 2, moderate). Disease-level forecast follows the vasomotor variant. Bone loss is left to the osteoporosis record. No prevention block, since this isn't an infection.
 

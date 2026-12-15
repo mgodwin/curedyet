@@ -25,6 +25,7 @@ Evidence behind this disease's record. Every claim in disease.yaml should trace 
 
 ## Research log
 
+- 2026-12-15: Full review. No approval, rejection or pivotal readout found since the last review. Forecast unchanged.
 - 2026-11-15: Full review. Lundbeck said on its Q3 call (Nov 2026) it is on track to start the bocunebart Phase 3 this quarter. No approvals or pivotal readouts. Forecast unchanged.
 - 2026-11-05: First record. Split into episodic and chronic variants; baseline sources, ratings, pipeline and forecasts.
 

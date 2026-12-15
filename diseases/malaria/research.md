@@ -17,9 +17,11 @@ Evidence behind this disease's record. Every claim in disease.yaml should trace 
 - [NIH: antibody reduces risk of malaria in children (L9LS, Mali)](https://www.nih.gov/news-events/nih-research-matters/antibody-reduces-risk-malaria-children) - L9LS phase 2: 77% (300 mg) and 67% (150 mg) protection in children 6-10
 - [LSTM: safety and efficacy of L9LS in Kenyan children](https://research.lstmed.ac.uk/en/publications/safety-and-efficacy-of-the-monoclonal-antibody-l9ls-for-malaria-p/) - Lower efficacy (about 43%) in young children with intense transmission
 - [WHO: World malaria report 2026 page](https://www.who.int/teams/global-malaria-programme/reports/world-malaria-report-2026) - release date Dec 9, 2026
+- [Reuters via TimesLIVE: malaria deaths climbed in 2025 (Dec 2026)](https://www.timeslive.co.za/news/africa/2026-12-09-malaria-deaths-climbed-in-2025-amid-funding-gaps-who-warns/) - 2025 cases, deaths and funding
 
 ## Research log
 
+- 2026-12-15: Pulled in for the WHO malaria report (Dec 9, 2026): about 287 million cases and 634,000 deaths in 2025, both up from 2024. Toll updated; the level and forecast are unchanged because the cure works where people get it.
 - 2026-12-08: Full review. WHO says the World Malaria Report 2026 will be released on Dec 9, 2026; updated the milestone. Forecast unchanged.
 - 2026-11-09: World Malaria Report 2026 still expected in December. No GanLum approval found yet. Forecasts unchanged.
 - 2026-11-03: Baseline research for the first Cure Watch snapshot (level, treatment, pipeline, forecasts).
@@ -27,3 +29,4 @@ Evidence behind this disease's record. Every claim in disease.yaml should trace 
 ## Open questions
 
 - Burden figures are 2024 data; check the WHO World Malaria Report 2026. Next milestone is an expected report date, not an announced one.
+- Replace the news source with the WHO World Malaria Report 2026 page once it is readable, and update the ratio to 2025.
