@@ -8,6 +8,7 @@ this_week:
 - "This update reviewed the brain and nerves, mental health, autoimmune, and aging groups, 31 conditions in all. No cure level, treatment burden or long-range forecast changed. The acceleration index is 21%."
 - "The FDA approved obinutuzumab (Gazyva) for moderate to severe lupus after it raised response rates to 77% from 54% in a Phase 3 trial. That check resolved yes against our 85% forecast, a Brier score of 0.02. It controls lupus better but is not a cure."
 - "WHO's annual report estimated about 287 million malaria cases and 634,000 deaths in 2025, both up from 2024, as funding met only 38% of need. Malaria stays cured for most where people get treatment."
+- "Two Anthropic releases came in after this update. On Dec 10 it said its unreleased Model 7 has sped up its own AI research, with capability gains about 2.2 times their pace before late 2025. On Dec 17 it published Claude Conjectures, several hundred AI-generated biology leads with up to $100 million to test them; a few have early lab support, none is tied to a disease yet. We moved the AI stages to Futures Watch's current AI odds and counted Conjectures as a small plus for the biology stage. Biology rose to 23%, design to 42% and simulation to 33%, and the acceleration index rose from 21% to 22%. No disease was pulled in, and no cure level or burden changed."
 - "Watch next: lorundrostat for high blood pressure (Dec 22), anito-cel for myeloma (Dec 23), Xenon's azetukalner depression results, and Abivax's obefazimod filing for ulcerative colitis."
 scorecard:
 - id: chk-lung-cancer

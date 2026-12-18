@@ -9,7 +9,7 @@ cleared_when: AI-designed molecules (small molecules, antibodies, proteins, gene
   1/2 success than historical rates.
 status: easing
 odds_much_faster:
-  by_2030: 40
+  by_2030: 42
   by_2035: 62
 ai_linked: true
 status_note: 'Speed is largely shown: about 117 AI-enabled assets had entered trials by Dec 2025, Insilico
@@ -17,7 +17,10 @@ status_note: 'Speed is largely shown: about 117 AI-enabled assets had entered tr
   success looks high (BCG: 80-90%), but Phase 2 success (about 40%) matches historical rates. No AI-discovered
   drug is fully approved, Isomorphic slipped its first trial to late 2026, and positive mid-stage readouts
   remain few (e.g. Recursion REC-4881 with a 47% median polyp reduction). Calibration: P(open | TAI) about
-  70%, P(open | jagged) about 30%, P(open | plateau) about 10%, which gives about 40%.'
+  70%, P(open | jagged) about 30%, P(open | plateau) about 10%. Weighted by Futures Watch''s AI odds
+  (0.33/0.59/0.08, up from 0.30/0.60/0.10) that gives about 42%. Anthropic''s Dec 2026 AI R&D risk
+  update says its models'' capability gains now run about 2.2 times their pace before late 2025 (internal
+  Model 7, not released). That supports the higher transformative-AI weight but does not count as drug-design evidence by itself.'
 time_today:
   low: 2.5
   high: 4
