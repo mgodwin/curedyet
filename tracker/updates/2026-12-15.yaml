@@ -9,6 +9,26 @@ changes:
   why: "Resolved yes: Roche announced FDA approval on Dec 4, 2026."
   url: https://www.hcplive.com/view/obinutuzumab-receives-fda-approval-for-systemic-lupus-erythematosus
   disease: lupus
+- target: "Biology: odds of much faster by 2030"
+  from: 22
+  to: 23
+  why: "Anthropic's Claude Conjectures uses thousands of AI agents to propose new biology from public data, with early lab support for a few. None is confirmed in a living organism or tied to a disease target, so it adds 1 point. The stage also now uses Futures Watch's AI odds (33% transformative, 59% jagged, 8% plateau)."
+  url: https://www.anthropic.com/conjectures
+- target: "Design: odds of much faster by 2030"
+  from: 40
+  to: 42
+  why: "Reweighted to Futures Watch's AI odds (33% transformative, up from 30%). Anthropic's Dec 10 risk update says its models' capability gains now run about 2.2 times their pace before late 2025, which supports the higher weight."
+  url: https://www.anthropic.com/news/risk-report-updates
+- target: "Simulation: odds of much faster by 2030"
+  from: 31
+  to: 33
+  why: "Reweighted to Futures Watch's AI odds (33% transformative, up from 30%). No new simulation result."
+  url: https://raw.githubusercontent.com/mgodwin/futureswatch/main/questions/ai-capability.yaml
+- target: "Acceleration index"
+  from: 21
+  to: 22
+  why: "Biology, design and simulation rose 1 to 2 points each. Some diseases' blended 2045 odds rose 1 point and some cure years moved 1 year earlier."
+  url: https://www.anthropic.com/news/risk-report-updates
 news:
 - text: "Lupus: The FDA approved obinutuzumab (Gazyva) for adults with moderate to severe lupus on standard therapy."
   date: '2026-12-04'
@@ -18,3 +38,9 @@ news:
   date: '2026-12-09'
   url: https://www.timeslive.co.za/news/africa/2026-12-09-malaria-deaths-climbed-in-2025-amid-funding-gaps-who-warns/
   disease: malaria
+- text: "AI: Anthropic said its internal Model 7 makes its own AI research go faster, with capability gains about 2.2 times their pace before late 2025. It keeps the model internal and delayed its next big training run. It counts toward the AI odds behind the faster track, not toward any disease."
+  date: '2026-12-10'
+  url: https://www.anthropic.com/news/risk-report-updates
+- text: "AI: Anthropic released Claude Conjectures, several hundred AI-generated biology leads, such as new gene editors and unusual genetic codes, with up to $100 million in grants to test them. A few have early lab support. It counts toward the biology stage, whose odds rose 1 point."
+  date: '2026-12-17'
+  url: https://www.anthropic.com/conjectures

@@ -1,5 +1,5 @@
 {
- "accelIndex": 21,
+ "accelIndex": 22,
  "checks": {
   "chk-aging": 20,
   "chk-aging-dogs": 55,
@@ -1118,10 +1118,10 @@
  "gates": {
   "access": 8,
   "approval": 15,
-  "biology": 22,
-  "design": 40,
+  "biology": 23,
+  "design": 42,
   "preclinical": 20,
-  "simulation": 31,
+  "simulation": 33,
   "trials": 12
  }
 }
