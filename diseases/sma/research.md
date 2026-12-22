@@ -19,6 +19,7 @@ Evidence behind this disease's record. Every claim in disease.yaml should trace 
 
 ## Research log
 
+- 2026-12-22: Full review. No approval, rejection or pivotal readout found since the last review. Forecast unchanged.
 - 2026-11-22: Full review. FDA safety communication (Nov 6, 2026) on possible insertional oncogenesis after Zolgensma: 3 GLI1-linked tumors among more than 6,000 treated, none yet after Itvisma. FDA still judges benefits to outweigh risks. Forecast unchanged for now.
 - 2026-11-04: Added status.groups rating each subtype on the cure ladder with its own burden and survival.
 - 2026-11-03: Baseline research for the first Cure Watch snapshot (level, treatment, pipeline, forecasts).

@@ -5,10 +5,6 @@
     by end of 2026'
   url: https://www.pharmanow.live/latest-news/abivax-fda-nda-strategy-obefazimod
 - date: 2026-12
-  disease: lupus
-  event: 'Lupus: FDA decision on obinutuzumab (Gazyva) for systemic lupus erythematosus'
-  url: https://www.pharmanow.live/de/latest-news/fda-accepts-roche-sbla-obinutuzumab-sle-december-2026
-- date: 2026-12
   disease: macular-degeneration
   event: 'Macular degeneration: Topline data from REGENXBIO/AbbVie ATMOSPHERE and ASCENT Phase 3 trials
     of sura-vec gene therapy in wet AMD (Q4 2026)'
@@ -18,10 +14,6 @@
   event: 'Marburg virus disease: Sabin expects initial immunogenicity findings from its African Phase
     2 cAd3-Marburg trials during 2026'
   url: https://www.sabin.org/resources/sabin-vaccine-institute-completes-enrollment-in-all-phase-2-clinical-trials-for-cad3-marburg-vaccine-and-cad3-sudan-ebolavirus-vaccine/
-- date: 2026-12
-  disease: obesity
-  event: 'Obesity: FDA decision on Novo Nordisk''s CagriSema for obesity (Q4 2026 window)'
-  url: https://therxindex.com/guides/cagrisema-fda-approval-status/
 - date: 2026-12
   disease: osteoarthritis
   event: 'Osteoarthritis: Pacira expects Part A data from the Phase 2 ASCEND trial of PCRX-201 knee gene
@@ -36,19 +28,6 @@
   disease: depression
   event: 'Major depression: Topline results from Xenon''s X-NOVA2 Phase 3 of azetukalner in major depression'
   url: https://finviz.com/news/419393/xenon-reports-q3-2026-financial-results-and-provides-business-update
-- date: '2026-12-09'
-  disease: malaria
-  event: 'Malaria: WHO releases the World Malaria Report 2026 with 2025 estimates'
-  url: https://www.who.int/teams/global-malaria-programme/reports/world-malaria-report-2026
-- date: '2026-12-12'
-  disease: leukemia
-  event: 'Leukemias: ASH 2026 Annual Meeting (Dec 12-15, New Orleans) with major AML, ALL and CLL trial
-    data.'
-  url: https://www.hematology.org/meetings/annual-meeting
-- date: '2026-12-12'
-  disease: lymphoma
-  event: 'Lymphomas: ASH 2026 Annual Meeting with first-line bispecific and CAR-T lymphoma data.'
-  url: https://www.hematology.org/meetings/annual-meeting
 - date: '2026-12-22'
   disease: hypertension
   event: 'High blood pressure: FDA decision on lorundrostat for blood pressure not controlled on other drugs'
@@ -108,6 +87,10 @@
   disease: type-2-diabetes
   event: 'Type 2 diabetes: Lilly plans to file retatrutide with the FDA in early 2027'
   url: https://www.epocrates.com/online/article/retatrutide-heads-toward-fda-filing-after-positive-phase-3-obesity-trial-results
+- date: 2027-03
+  disease: fatty-liver-disease
+  event: 'Fatty liver disease (MASH): Inventiva expects to give an updated timeline for delayed NATiV3 lanifibranor results'
+  url: https://www.hcplive.com/view/lanifibranor-nativ3-topline-results-delayed-over-unreliable-biopsy-reads
 - date: '2027-03-03'
   disease: colorectal-cancer
   event: 'Colorectal cancer: FDA decision on zanzalintinib plus atezolizumab for previously treated metastatic

@@ -23,7 +23,7 @@ status:
     transplant or a one-time gene therapy (Casgevy, Zynteglo) can end transfusions, but each needs harsh
     chemotherapy and costs millions. Milder forms are managed with occasional transfusions and newer drugs
     such as luspatercept and mitapivat.
-  last_reviewed: '2026-11-22'
+  last_reviewed: '2026-12-22'
 treatment:
   best:
   - Regular transfusions with iron chelation
@@ -104,11 +104,7 @@ recent:
   text: FDA approved mitapivat (Aqvesme) as the first drug for anemia in both transfusion-dependent and
     non-transfusion-dependent alpha- or beta-thalassemia.
   url: https://www.biospace.com/press-releases/u-s-fda-approves-agios-aqvesme-mitapivat-for-the-treatment-of-anemia-in-adults-with-alpha-or-beta-thalassemia
-next_milestone:
-  date: '2026-12-12'
-  url: https://www.hematology.org/meetings/annual-meeting
-  what: ASH Annual Meeting (Dec 12-15, 2026), where longer-term gene therapy and new drug data in thalassemia
-    are usually presented; no thalassemia regulatory decision date is announced.
+next_milestone: null
 ai:
   impact: some
   note: Computational guide RNA and editor design underpins CRISPR and base-editing therapies like Casgevy,

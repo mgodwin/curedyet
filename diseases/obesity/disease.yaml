@@ -23,7 +23,7 @@ status:
     have surgery each year. Tirzepatide and semaglutide produce about 15-20% average weight loss and
     cut heart risk, and oral options (Wegovy pill, orforglipron) launched in 2025-26, but weight usually
     returns when they stop.
-  last_reviewed: '2026-11-22'
+  last_reviewed: '2026-12-22'
 treatment:
   best:
   - Tirzepatide
@@ -64,15 +64,19 @@ pipeline:
   note: Triple agonist with 22.6% weight loss at 80 weeks in TRIUMPH-3; filing planned early 2027.
   stage: Phase 3
   url: https://www.epocrates.com/online/article/retatrutide-heads-toward-fda-filing-after-positive-phase-3-obesity-trial-results
-- name: CagriSema
-  note: FDA decision expected Q4 2026; missed non-inferiority versus tirzepatide in a head-to-head trial.
-  stage: Filed
-  url: https://therxindex.com/guides/cagrisema-fda-approval-status/
+- name: CagriSema (Glemway)
+  note: FDA approved it on Dec 17, 2026 as the first GLP-1 plus amylin combination; about 20% weight loss
+    at 68 weeks in REDEFINE 1, though it missed non-inferiority versus tirzepatide head to head.
+  stage: Approved 2026
+  url: https://www.hcplive.com/view/fda-approves-glemway-first-glp-1-ra-amylin-analog-combination-obesity
 - name: Duodenal mucosal resurfacing (Revita)
   note: Midpoint data showed less weight regain after stopping tirzepatide versus sham.
   stage: Phase 3
   url: https://www.sciencedaily.com/releases/2026/04/260423022002.htm
 recent:
+- date: 2026-12
+  text: "FDA approved CagriSema as Glemway, the first weekly shot pairing a GLP-1 drug with an amylin analog, after about 20% weight loss in Phase 3."
+  url: https://www.hcplive.com/view/fda-approves-glemway-first-glp-1-ra-amylin-analog-combination-obesity
 - date: 2026-04
   text: FDA approved orforglipron, the first oral GLP-1 without food or water rules, in about 50 days.
   url: https://www.healio.com/news/endocrinology/20260401/fda-approves-orforglipron-an-oral-glp1-for-adults-with-obesity
@@ -82,10 +86,7 @@ recent:
 - date: 2026-02
   text: CagriSema did not prove non-inferior to tirzepatide in a head-to-head trial.
   url: https://www.drugtopics.com/view/cagrisema-did-not-meet-primary-end-point-of-noninferiority-to-tirzepatide
-next_milestone:
-  date: 2026-12
-  url: https://therxindex.com/guides/cagrisema-fda-approval-status/
-  what: FDA decision on Novo Nordisk's CagriSema for obesity (Q4 2026 window)
+next_milestone: null
 ai:
   impact: some
   note: AI tools help optimize peptide and small-molecule design across the incretin field, but the leading

@@ -1,0 +1,24 @@
+date: '2026-12-22'
+week: 8
+headline: "Metabolic, genetic, heart and other conditions reviewed with no change. The FDA approved CagriSema (Glemway) for obesity, and a key fatty liver trial was delayed."
+summary: "Reviewed all 29 conditions in the metabolic, genetic, heart and other groups, and refreshed the Ebola toll. No level, treatment burden or long-range forecast changed. The lupus check, which the last update reported but did not save, is now resolved yes, and two checks were added."
+changes:
+- target: "Lupus check: FDA approves obinutuzumab for SLE by 2026-12-31"
+  from: 85
+  to: 100
+  why: "Resolved yes: Roche announced FDA approval on Dec 4, 2026. The Dec 15 update described this but missed saving it."
+  url: https://www.hcplive.com/view/obinutuzumab-receives-fda-approval-for-systemic-lupus-erythematosus
+  disease: lupus
+news:
+- text: "Obesity: The FDA approved CagriSema as Glemway, the first weekly shot pairing a GLP-1 drug with an amylin analog, after about 20% weight loss in Phase 3."
+  date: '2026-12-17'
+  url: https://www.hcplive.com/view/fda-approves-glemway-first-glp-1-ra-amylin-analog-combination-obesity
+  disease: obesity
+- text: "Fatty liver disease: Inventiva delayed Phase 3 lanifibranor results after judging the liver biopsy reads unreliable."
+  date: '2026-12-08'
+  url: https://www.hcplive.com/view/lanifibranor-nativ3-topline-results-delayed-over-unreliable-biopsy-reads
+  disease: fatty-liver-disease
+- text: "Ebola: ECDC counted 13,392 confirmed Bundibugyo cases including 6,710 deaths in DRC as of Dec 15; Nigeria was declared Ebola-free."
+  date: '2026-12-17'
+  url: https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-12-17
+  disease: ebola

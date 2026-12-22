@@ -18,6 +18,7 @@ Evidence behind this disease's record. Every claim in disease.yaml should trace 
 
 ## Research log
 
+- 2026-12-22: Full review. No approval, rejection or pivotal readout found since the last review. Forecast unchanged.
 - 2026-11-22: Full review. The EU approved denecimig (Frehemgo) in Nov 2026. It is lifelong prevention, not a cure, so the forecast is unchanged.
 - 2026-11-04: Level 3 -> 2. About 80% of patients have hemophilia A, which has no cure since Roctavian's withdrawal; Hemgenix for B reaches few.
 - 2026-11-04: Added status.groups rating each subtype on the cure ladder with its own burden and survival.
