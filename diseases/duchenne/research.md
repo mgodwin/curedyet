@@ -15,6 +15,7 @@ Evidence behind this disease's record. Every claim in disease.yaml should trace 
 
 ## Research log
 
+- 2026-12-22: Full review. No approval, rejection or pivotal readout found since the last review. Forecast unchanged.
 - 2026-11-22: Full review. FDA issued a second rejection of deramiocel (Nov 20, 2026); it was not in the pipeline list. REGENXBIO now guides RGX-202 BLA submission to Q1 2027. Forecast unchanged.
 - 2026-11-03: Baseline research for the first Cure Watch snapshot (level, treatment, pipeline, forecasts).
 

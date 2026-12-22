@@ -13,6 +13,7 @@ Evidence behind this disease's record. Every claim in disease.yaml should trace 
 
 ## Research log
 
+- 2026-12-22: Full review. No approval, rejection or pivotal readout found since the last review. Forecast unchanged.
 - 2026-11-22: Full review. Full Lp(a)HORIZON results at AHA 2026 (Nov 7) confirmed the neutral topline: 78% Lp(a) lowering with no outcome benefit. The topline was already reflected, so the forecast is unchanged.
 - 2026-11-03: Baseline research for the first Cure Watch snapshot (level, treatment, pipeline, forecasts).
 

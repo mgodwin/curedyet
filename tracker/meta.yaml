@@ -1,15 +1,15 @@
 # Latest summary, written by each update (1st, 8th, 15th and 22nd). `week` is a running update number.
 repo: mgodwin/curedyet
-week: 7
-updated: '2026-12-15'
-next_update: '2026-12-22'
-headline: "No brain, mental health, immune or aging condition moved closer to a cure this update. The FDA approved a new lupus treatment, and WHO reported malaria deaths rose in 2025."
+week: 8
+updated: '2026-12-22'
+next_update: '2027-01-01'
+headline: "No metabolic, genetic or heart condition moved closer to a cure this update. The FDA approved CagriSema for obesity, and a key fatty liver trial was delayed."
 this_week:
-- "This update reviewed the brain and nerves, mental health, autoimmune, and aging groups, 31 conditions in all. No cure level, treatment burden or long-range forecast changed. The acceleration index is 21%."
-- "The FDA approved obinutuzumab (Gazyva) for moderate to severe lupus after it raised response rates to 77% from 54% in a Phase 3 trial. That check resolved yes against our 85% forecast, a Brier score of 0.02. It controls lupus better but is not a cure."
-- "WHO's annual report estimated about 287 million malaria cases and 634,000 deaths in 2025, both up from 2024, as funding met only 38% of need. Malaria stays cured for most where people get treatment."
-- "Two Anthropic releases came in after this update. On Dec 10 it said its unreleased Model 7 has sped up its own AI research, with capability gains about 2.2 times their pace before late 2025. On Dec 17 it published Claude Conjectures, several hundred AI-generated biology leads with up to $100 million to test them; a few have early lab support, none is tied to a disease yet. We moved the AI stages to Futures Watch's current AI odds and counted Conjectures as a small plus for the biology stage. Biology rose to 23%, design to 42% and simulation to 33%, and the acceleration index rose from 21% to 22%. No disease was pulled in, and no cure level or burden changed."
-- "Watch next: lorundrostat for high blood pressure (Dec 22), anito-cel for myeloma (Dec 23), Xenon's azetukalner depression results, and Abivax's obefazimod filing for ulcerative colitis."
+- "This update reviewed the metabolic, genetic, heart and other groups, 29 conditions in all. No cure level, treatment burden or long-range forecast changed. The acceleration index is 22%."
+- "The FDA approved CagriSema, now called Glemway, the first weekly shot that pairs a GLP-1 drug with an amylin analog. People lost about 20% of their weight in its main trial. Like other obesity drugs it works only while taken."
+- "Inventiva delayed Phase 3 results for lanifibranor in fatty liver disease after it judged the liver biopsy reads unreliable. It will give a new timeline in early 2027. The Bundibugyo Ebola epidemic reached 13,392 confirmed cases including 6,710 deaths in DRC by Dec 15."
+- "The lupus check now shows as resolved yes against our 85% forecast. The last update reported it but did not save it. Two checks were added: lorundrostat approval for high blood pressure and Abivax's obefazimod filing."
+- "Watch next: the FDA decisions on lorundrostat (Dec 22) and anito-cel for myeloma (Dec 23), sura-vec gene therapy results for macular degeneration, and z-rostudirsen for Duchenne (Jan 21)."
 scorecard:
 - id: chk-lung-cancer
   label: FDA approves ivonescimab for EGFR-mutated NSCLC by 2026-12-31
@@ -41,3 +41,9 @@ scorecard:
   outcome: 1
   resolvedOn: '2026-12-01'
   brier: 0.09
+- id: chk-lupus
+  label: FDA approves obinutuzumab (Gazyva) for systemic lupus erythematosus by 2026-12-31
+  forecast: 85
+  outcome: 1
+  resolvedOn: '2026-12-04'
+  brier: 0.0225

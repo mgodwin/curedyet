@@ -157,11 +157,11 @@
   disease: lupus
   label: FDA approves obinutuzumab (Gazyva) for systemic lupus erythematosus by 2026-12-31
   resolves_by: '2026-12-31'
-  prob: 85
-  resolved: null
-  last_forecast: null
-  note: Roche expects a decision by December 2026; Phase 3 ALLEGORY met its primary endpoint and the drug is already approved for lupus nephritis.
-  url: https://www.roche.com/media/releases/med-cor-2026-04-21
+  prob: 100
+  resolved: 'yes'
+  last_forecast: 85
+  note: Resolved yes on 2026-12-04; last forecast 85%. FDA approved obinutuzumab for adults with moderate to severe SLE.
+  url: https://www.hcplive.com/view/obinutuzumab-receives-fda-approval-for-systemic-lupus-erythematosus
 - id: chk-depression
   disease: depression
   label: FDA approves Compass's COMP360 psilocybin for treatment-resistant depression by 2027-06-30
@@ -189,3 +189,21 @@
   last_forecast: null
   note: ''
   url: https://www.sec.gov/Archives/edgar/data/1786205/000119312526063955/d112937dex991.htm
+- id: chk-ibd
+  disease: ibd
+  label: Abivax announces submission of the obefazimod NDA for ulcerative colitis by 2027-03-31
+  resolves_by: '2027-03-31'
+  prob: 75
+  resolved: null
+  last_forecast: null
+  note: Abivax guided submission by end of 2026 after a positive pre-NDA meeting; no submission found as of 2026-12-22.
+  url: https://www.pharmafocuseurope.com/news/abivax-advances-nda-plans-for-obefazimod
+- id: chk-hypertension
+  disease: hypertension
+  label: FDA approves lorundrostat for hypertension by 2027-03-31
+  resolves_by: '2027-03-31'
+  prob: 75
+  resolved: null
+  last_forecast: null
+  note: PDUFA date Dec 22, 2026; no decision announced when this check was added that morning.
+  url: https://ir.mineralystx.com/news-events/press-releases/detail/93/mineralys-therapeutics-announces-fda-acceptance-of-nda-for

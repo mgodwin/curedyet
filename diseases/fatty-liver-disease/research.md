@@ -32,9 +32,11 @@ Evidence behind this disease's record. Every claim in disease.yaml should trace 
 - [Managed Healthcare Executive: survodutide reduces liver fat in Phase 3 (Jun 2026)](https://www.managedhealthcareexecutive.com/view/survodutide-reduces-liver-fat-in-84-of-patients-in-phase-3-trial) - SYNCHRONIZE-MASLD results; LIVERAGE ongoing; cirrhosis trial to about 2029
 - [Endpoints News: Merck unwraps MASH biopsy data for efinopegdutide (AASLD 2026)](https://endpoints.news/aasld26-merck-unwraps-mash-biopsy-data-for-drug-it-got-from-south-koreas-hanmi/) - Phase 2b: 7 mg resolved MASH in 63% vs 13% placebo (headline figures)
 - [Healio: FDA qualifies first AI tool to accelerate MASH drug development (Dec 2025)](https://www.healio.com/news/gastroenterology/20251215/fda-qualifies-first-ai-tool-to-accelerate-mash-drug-development) - AIM-MASH qualification
+- [HCPLive: NATiV3 topline delayed over biopsy reads (Dec 2026)](https://www.hcplive.com/view/lanifibranor-nativ3-topline-results-delayed-over-unreliable-biopsy-reads) - delay and next steps
 
 ## Research log
 
+- 2026-12-22: Full review. Inventiva delayed NATiV3 topline (announced Dec 8, 2026) because biopsy reads were judged unreliable; updated timeline due Q1 2027. Not a trial result, so the forecast is unchanged.
 - 2026-11-22: Full review. No approval, rejection or pivotal readout found since the last review. Forecast unchanged.
 - 2026-11-05: First full record. Split into three variants (simple fatty liver, MASH before cirrhosis, MASH cirrhosis) because outlook and treatment differ sharply: simple fat rarely harms the liver, MASH with F2-F3 scarring now has two approved drugs, and cirrhosis has none and carries real risk of liver failure and death. Overall level 2 for the typical patient, who has simple fatty liver or non-cirrhotic MASH and lives a near-normal life but needs ongoing weight control or drugs.
 

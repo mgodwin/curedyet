@@ -15,6 +15,7 @@ Evidence behind this disease's record. Every claim in disease.yaml should trace 
 
 ## Research log
 
+- 2026-12-22: Full review. No approval, rejection or pivotal readout found since the last review. Forecast unchanged.
 - 2026-11-22: Full review. FDA approved asundexian (Sunharbo) on Nov 9, 2026 for secondary prevention after non-cardioembolic stroke or high-risk TIA. It prevents some repeat strokes but does not change recovery from stroke, so the forecast is unchanged.
 - 2026-11-04: Level 1 -> 3. Ischemic stroke (about 87% of strokes) rates 'cured for some' because timely clot treatment reverses a meaningful subset.
 - 2026-11-04: Added status.groups rating each subtype on the cure ladder with its own burden and survival.

@@ -13,6 +13,7 @@ Evidence behind this disease's record. Every claim in disease.yaml should trace 
 
 ## Research log
 
+- 2026-12-22: Full review. No approval, rejection or pivotal readout found since the last review. Forecast unchanged.
 - 2026-11-22: Activated from proposed. Wrote both forecast tracks from base rates for its level and pipeline, and set tracking to active. Nex-z Phase 3 MAGNITUDE-2 completed enrollment in Q3 2026; MAGNITUDE (heart) enrollment is advanced with no completion date given.
 - 2026-11-17: Added as a proposed disease at Mark's request. Level, toll and treatment drafted from the sources above; forecasts left for the next rotation update.
 
