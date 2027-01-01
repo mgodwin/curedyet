@@ -21,7 +21,7 @@ status:
     depending on subtype. Metastatic breast cancer is treated as a chronic disease with CDK4/6 inhibitors,
     oral SERDs and antibody-drug conjugates, but it is rarely cured. Triple-negative and late-relapsing
     HR-positive disease drive most deaths.
-  last_reviewed: '2026-12-01'
+  last_reviewed: '2027-01-01'
 treatment:
   best:
   - Surgery plus radiation
@@ -104,6 +104,9 @@ pipeline:
   effect_note: FDA approved this maintenance use on Oct 7, 2026; it lengthens control of HER2-positive
     spread disease (about 25 vs 16 months without progression) but is not a cure.
 recent:
+- date: "2026-12"
+  text: "At SABCS 2026, sacituzumab tirumotecan doubled progression-free survival over chemotherapy in untreated metastatic triple-negative disease, while SERENA-4 and a trial of a year of adjuvant pembrolizumab missed."
+  url: https://oncodaily.com/breast-oncology/sabcs-2026-3
 - date: 2026-11
   text: "FDA approved giredestrant (Wilserdly) after surgery for intermediate- to high-risk early ER-positive breast cancer, the first new hormone therapy in this setting in over 20 years."
   url: https://www.roche.com/media/releases/med-cor-2026-11-23

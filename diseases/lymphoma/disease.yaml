@@ -20,7 +20,7 @@ status:
     of DLBCL patients are cured with R-CHOP or Pola-R-CHP. Relapsed aggressive disease can still be cured
     in a share of patients with CAR-T or bispecific antibodies. Follicular and other indolent lymphomas
     usually relapse over years and are managed as chronic disease.
-  last_reviewed: '2026-12-01'
+  last_reviewed: '2027-01-01'
 treatment:
   best:
   - R-CHOP or Pola-R-CHP for DLBCL
@@ -99,16 +99,16 @@ pipeline:
   effect_note: If survival gains hold and it is approved, adding a bispecific to first treatment could
     cure noticeably more DLBCL patients, especially higher-risk ones.
 recent:
+- date: "2026-12"
+  text: "At ASH 2026, MANGROVE showed first-line zanubrutinib plus rituximab cut progression or death risk by 43% versus chemoimmunotherapy in mantle cell lymphoma."
+  url: https://www.curetoday.com/view/shorter-treatment-deeper-remissions-8-biggest-ash-2026-takeaways
 - date: 2026-03
   text: Nivolumab plus AVD became a new standard for advanced Hodgkin lymphoma.
   url: https://www.mdlinx.com/article/the-biggest-fda-decision-drops-in-2026-so-far-oncology-approvals/4WRnWWH8XhXAO0mgWJJvfm
 - date: 2026-06
   text: FDA accepted a filing for a chemo-free bispecific plus ADC combination in second-line LBCL.
   url: https://www.thepharmaletter.com/biotech-news/fda-accepts-roche-s-sbla-for-lunsumio-and-polivy-combo
-next_milestone:
-  date: '2026-12-12'
-  url: https://www.hematology.org/meetings/annual-meeting
-  what: ASH 2026 Annual Meeting with first-line bispecific and CAR-T lymphoma data.
+next_milestone: null
 ai:
   impact: low
   note: AI is used in research on PET scan response and pathology subtyping, but it is not yet changing

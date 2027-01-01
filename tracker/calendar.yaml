@@ -1,10 +1,5 @@
 # Dated events that could move forecasts.
 - date: 2026-12
-  disease: ibd
-  event: 'Crohn''s & ulcerative colitis: Abivax plans to submit obefazimod NDA for ulcerative colitis
-    by end of 2026'
-  url: https://www.pharmanow.live/latest-news/abivax-fda-nda-strategy-obefazimod
-- date: 2026-12
   disease: macular-degeneration
   event: 'Macular degeneration: Topline data from REGENXBIO/AbbVie ATMOSPHERE and ASCENT Phase 3 trials
     of sura-vec gene therapy in wet AMD (Q4 2026)'
@@ -24,23 +19,6 @@
   event: 'Type 1 diabetes: Sana targets IND filing and Phase 1/2 start for SC451 hypoimmune islets (as
     early as 2026)'
   url: https://ir.sana.com/news-releases/news-release-details/sana-biotechnology-reports-second-quarter-2026-financial-results
-- date: 2026-12
-  disease: depression
-  event: 'Major depression: Topline results from Xenon''s X-NOVA2 Phase 3 of azetukalner in major depression'
-  url: https://finviz.com/news/419393/xenon-reports-q3-2026-financial-results-and-provides-business-update
-- date: '2026-12-22'
-  disease: hypertension
-  event: 'High blood pressure: FDA decision on lorundrostat for blood pressure not controlled on other drugs'
-  url: https://www.sec.gov/Archives/edgar/data/1933414/000193341426000082/mlys2026q18kex991.htm
-- date: '2026-12-23'
-  disease: myeloma
-  event: 'Multiple myeloma: FDA decision on anito-cel, a BCMA CAR-T, for myeloma after four or more prior lines'
-  url: https://www.sec.gov/Archives/edgar/data/1786205/000119312526063955/d112937dex991.htm
-- date: '2026-12-31'
-  disease: h5n1
-  event: 'H5N1 bird flu: Polymarket ''New Pandemic in 2026'' resolves; H5N1 is the main candidate (trading
-    near 2%).'
-  url: https://www.lines.com/prediction-markets/science/new-pandemic-in-2026
 - date: '2027'
   disease: aging
   event: 'Aging: Loyal plans to complete its final FDA technical section and apply for expanded conditional
@@ -51,11 +29,6 @@
   event: 'Ebola: PARTNERS trial (MBP134, remdesivir) reaches its planned six-month mark; first efficacy
     data on Bundibugyo treatments possible'
   url: https://www.itg.be/en/health-stories/press-releases/partners-trial
-- date: '2027-01-04'
-  disease: lung-cancer
-  event: 'Lung cancer: FDA decision on the taletrectinib (Ibtrozi) supplemental application for advanced
-    ROS1-positive NSCLC.'
-  url: https://www.cancernetwork.com/view/fda-accepts-snda-for-taletrectinib-in-ros1-positive-nsclc
 - date: '2027-01-21'
   disease: duchenne
   event: 'Duchenne muscular dystrophy: FDA PDUFA date for Dyne''s z-rostudirsen in exon 51 DMD'
@@ -91,6 +64,10 @@
   disease: fatty-liver-disease
   event: 'Fatty liver disease (MASH): Inventiva expects to give an updated timeline for delayed NATiV3 lanifibranor results'
   url: https://www.hcplive.com/view/lanifibranor-nativ3-topline-results-delayed-over-unreliable-biopsy-reads
+- date: '2027-03'
+  disease: bladder-cancer
+  event: "Bladder cancer: CG Oncology plans to submit its cretostimogene BLA for BCG-unresponsive high-risk non-muscle-invasive disease"
+  url: https://finviz.com/news/430385/late-breaking-cretostimogene-grenadenorepvec-data-at-the-society-of-urologic-oncologys-annual-meeting-continue-to-reinforce-its-potential-as-a-backbone-therapy-across-the-nmibc-disease-spectrum
 - date: '2027-03-03'
   disease: colorectal-cancer
   event: 'Colorectal cancer: FDA decision on zanzalintinib plus atezolizumab for previously treated metastatic
@@ -130,6 +107,10 @@
   event: 'Schizophrenia: Topline results from the Phase 3 NOVA-2 trial of LB-102 (guided for first half
     of 2027).'
   url: https://www.biospace.com/press-releases/lb-pharmaceuticals-announces-accelerated-timing-of-topline-results-from-the-phase-3-nova-2-trial-of-lb-102-in-schizophrenia
+- date: '2027-06-28'
+  disease: melanoma
+  event: "Melanoma: FDA decision on intismeran autogene, a personalized mRNA vaccine, with pembrolizumab after surgery for stage IIB-IV melanoma"
+  url: https://www.cancernetwork.com/view/fda-gives-priority-review-to-intismeran-autogene-combo-in-resected-melanoma
 - date: '2027-09-17'
   disease: epilepsy
   event: 'Epilepsy: FDA target action date for azetukalner as an add-on treatment for focal seizures'

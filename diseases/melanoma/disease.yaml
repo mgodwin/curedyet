@@ -21,7 +21,7 @@ status:
     CTLA-4 or LAG-3 combinations and BRAF/MEK inhibitors produce long-term survival in roughly half of
     advanced patients. Adjuvant immunotherapy lowers relapse after surgery, and a personalized mRNA vaccine
     added to pembrolizumab cut recurrence further in a phase 3 trial.
-  last_reviewed: '2026-12-01'
+  last_reviewed: '2027-01-01'
 treatment:
   best:
   - Surgical excision
@@ -66,6 +66,9 @@ pipeline:
   effect_note: Already approved; it helps some patients after PD-1 drugs fail, but durable cures in that
     setting remain uncommon.
 recent:
+- date: "2026-12"
+  text: "FDA granted priority review to intismeran autogene plus pembrolizumab after surgery for stage IIB-IV melanoma, with a decision due June 28, 2027."
+  url: https://www.cancernetwork.com/view/fda-gives-priority-review-to-intismeran-autogene-combo-in-resected-melanoma
 - date: 2026-10
   text: INTerpath-001 at ESMO showed a personalized mRNA vaccine plus pembrolizumab lowered recurrence
     (HR 0.58) and distant spread (HR 0.62) vs pembrolizumab alone.
@@ -76,7 +79,10 @@ recent:
 - date: 2026-01
   text: ACS reported distant-stage melanoma 5-year survival climbed from 16% to 35%.
   url: https://pressroom.cancer.org/cancer-statistics-report-2026
-next_milestone: null
+next_milestone:
+  date: "2027-06-28"
+  url: https://www.cancernetwork.com/view/fda-gives-priority-review-to-intismeran-autogene-combo-in-resected-melanoma
+  what: "FDA decision on intismeran autogene, a personalized mRNA vaccine, with pembrolizumab after surgery for stage IIB-IV melanoma."
 ai:
   impact: some
   note: Personalized mRNA vaccines like intismeran rely on computational neoantigen selection, and AI

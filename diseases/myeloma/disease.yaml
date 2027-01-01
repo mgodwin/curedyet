@@ -24,7 +24,7 @@ status:
     treated people given cilta-cel in one trial were still progression-free 5 years later without further
     treatment. Myeloma experts drafted the first definition of cure in 2026, but it needs at least 5
     years off treatment with no detectable disease, and no trial has yet shown that for most patients.
-  last_reviewed: '2026-12-01'
+  last_reviewed: '2027-01-01'
 treatment:
   best:
   - Daratumumab plus bortezomib, lenalidomide and dexamethasone (D-VRd)
@@ -125,6 +125,12 @@ pipeline:
   effect_note: Already approved; it delays active myeloma in high-risk people but is not shown to prevent
     it for good.
 recent:
+- date: "2026-12"
+  text: "FDA gave accelerated approval to anito-cel (Zenddmya), a third BCMA CAR-T, after three or more prior lines; 95% responded in iMMagine-1."
+  url: https://www.onclive.com/view/fda-approves-anito-cel-for-r-r-multiple-myeloma
+- date: "2026-12"
+  text: "At ASH 2026, MonumenTAL-6 showed teclistamab plus talquetamab cut the risk of progression or death by 89% versus standard care in relapsed myeloma."
+  url: https://www.curetoday.com/view/shorter-treatment-deeper-remissions-8-biggest-ash-2026-takeaways
 - date: 2026-09
   text: Seven-year PERSEUS data showed 81% of transplant-eligible patients on D-VRd free of progression
     at 6 years, and about three-quarters of those who stopped daratumumab after sustained MRD negativity
@@ -144,10 +150,7 @@ recent:
 - date: 2026-01
   text: FDA approved D-VRd for newly diagnosed patients who are not having a transplant, based on CEPHEUS.
   url: https://ajmc.com/view/in-final-cepheus-analysis-for-myeloma-median-pfs-not-reached-after-more-than-6-years
-next_milestone:
-  date: '2026-12-23'
-  url: https://www.sec.gov/Archives/edgar/data/1786205/000119312526063955/d112937dex991.htm
-  what: FDA decision on anito-cel, a BCMA CAR-T, for myeloma after four or more prior lines of therapy.
+next_milestone: null
 ai:
   impact: low
   note: 'Unclear: the leading therapies, CD38 antibodies, BCMA CAR-T cells and bispecific antibodies,

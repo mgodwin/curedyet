@@ -19,7 +19,7 @@ status:
   today: Anti-TNF, anti-integrin, IL-12/23 and IL-23 antibodies, and JAK or S1P drugs put many patients
     in remission. Typical one-year remission rates on any single drug are still often under half. Removing
     the colon cures ulcerative colitis but not Crohn's.
-  last_reviewed: '2026-12-15'
+  last_reviewed: '2027-01-01'
 treatment:
   best:
   - Anti-TNF (infliximab, adalimumab)
@@ -93,16 +93,16 @@ pipeline:
   effect_note: If positive, a daily pill shown to work in ulcerative colitis could extend to Crohn's,
     adding control rather than a cure.
 recent:
+- date: "2026-12"
+  text: "Abivax submitted its NDA for obefazimod in moderately to severely active ulcerative colitis."
+  url: https://finviz.com/news/436316/abivax-submits-new-drug-application-to-us-fda-for-obefazimod-for-the-treatment-of-ulcerative-colitis
 - date: 2026-06
   text: Obefazimod met all endpoints in the ABTECT maintenance trial in UC.
   url: https://sofinnovapartners.com/news/abivax-announces-landmark-phase-3-abtect-maintenance-trial-results-evaluating-obefazimod-in-moderately-to-severely-active-ulcerative-colitis
 - date: 2026-06
   text: Tulisokibart met primary and key secondary endpoints in the ATLAS-UC induction study.
   url: https://www.hcplive.com/view/tulisokibart-phase-3-endpoints-ulcerative-colitis-anti-tl1a
-next_milestone:
-  date: 2026-12
-  url: https://www.pharmanow.live/latest-news/abivax-fda-nda-strategy-obefazimod
-  what: Abivax plans to submit obefazimod NDA for ulcerative colitis by end of 2026
+next_milestone: null
 ai:
   impact: some
   note: AI scoring of endoscopy and histology is being used in trials to grade inflammation more consistently.

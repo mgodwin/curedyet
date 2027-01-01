@@ -26,9 +26,12 @@ Evidence behind this disease's record. Every claim in disease.yaml should trace 
 - [CARTITUDE-5 trial listing (NCT04923893)](https://clinicaltrials.gov/study/NCT04923893) - VRd then cilta-cel vs VRd then Rd, 743 participants, primary completion est. Feb 14, 2029
 - [CARTITUDE-6 trial listing (NCT05257083)](https://clinicaltrials.gov/study/NCT05257083) - DVRd then cilta-cel vs DVRd then transplant, 759 participants, primary completion est. June 2033
 - [MajesTEC-7 trial listing (NCT05552222)](https://clinicaltrials.gov/study/NCT05552222) - Tec-DR and Tal-DR vs DRd in newly diagnosed myeloma, about 1,590 participants, primary completion est. Apr 30, 2031
+- [FDA approves anito-cel for R/R multiple myeloma (OncLive)](https://www.onclive.com/view/fda-approves-anito-cel-for-r-r-multiple-myeloma) - accelerated approval Dec 2026, ORR 95%, CR 61%
+- [8 biggest ASH 2026 takeaways (CURE)](https://www.curetoday.com/view/shorter-treatment-deeper-remissions-8-biggest-ash-2026-takeaways) - MonumenTAL-6, MagnetisMM-32, IMMUNOPLANT
 
 ## Research log
 
+- 2027-01-01: FDA gave anito-cel accelerated approval on Dec 21-22 (the check resolved yes). ASH brought MonumenTAL-6 and early MRD-negative data for linvoseltamab in newly diagnosed disease. These add options and depth of response but no proof of treatment-free cure, so level and forecast are unchanged.
 - 2026-12-01: Full review. No approval, rejection or pivotal readout found since the last review. Forecast unchanged.
 - 2026-11-05: Baseline research for the first Cure Watch record. Split into smoldering, newly diagnosed and relapsed or refractory variants, since myeloma is not staged like solid tumours and outlook and treatment differ by phase. Rated all three at level 2, with explicit discussion of the emerging "cured for some" evidence.
 

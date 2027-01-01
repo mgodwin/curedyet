@@ -20,7 +20,7 @@ status:
     all-oral fixed-duration regimen. AML remains the hardest, with cure mostly limited to younger fit
     patients who get intensive chemo or a transplant, though menin and other targeted inhibitors are
     adding options.
-  last_reviewed: '2026-12-01'
+  last_reviewed: '2027-01-01'
 treatment:
   best:
   - Multi-agent chemotherapy for childhood ALL
@@ -94,6 +94,9 @@ pipeline:
   effect_note: If later trials work, another menin inhibitor would help relapsed KMT2A-rearranged leukemia,
     a small subset, mostly as a bridge to transplant.
 recent:
+- date: "2026-12"
+  text: "At ASH 2026, the HOVON150 Phase 3 found adding ivosidenib to intensive chemotherapy improved event-free and overall survival in IDH1-mutated AML."
+  url: https://oncodaily.com/pub/uploads/2026/12/2026-12-18-Key-Themes-from-ASH-2026-ZS-Perspective-Full-Article-vSent-1-1.pdf
 - date: 2026-02
   text: FDA approved the first all-oral fixed-duration BTK plus BCL2 regimen for untreated CLL.
   url: https://www.fda.gov//drugs/resources-information-approved-drugs/fda-approves-acalabrutinib-venetoclax-chronic-lymphocytic-leukemia-or-small-lymphocytic-lymphoma
@@ -105,10 +108,7 @@ recent:
   text: An all-oral decitabine-cedazuridine plus venetoclax regimen won approval for older or unfit AML
     patients.
   url: https://www.fda.gov/drugs/resources-information-approved-drugs/fda-approves-oral-combination-decitabine-and-cedazuridine-tablets-venetoclax-newly-diagnosed-acute
-next_milestone:
-  date: '2026-12-12'
-  url: https://www.hematology.org/meetings/annual-meeting
-  what: ASH 2026 Annual Meeting (Dec 12-15, New Orleans) with major AML, ALL and CLL trial data.
+next_milestone: null
 ai:
   impact: low
   note: AI helps with flow cytometry and marrow slide analysis, but no AI-discovered leukemia drug is

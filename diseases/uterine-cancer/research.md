@@ -20,9 +20,11 @@ Evidence behind this disease's record. Every claim in disease.yaml should trace 
 - [CURE: ESMO 2026 endometrial results](https://www.curetoday.com/view/3-esmo-2026-results-in-endometrial-and-breast-cancer-to-know) - KEYNOTE-C93: pembrolizumab alone vs chemotherapy in first-line dMMR, median PFS 38.2 vs 8.4 months, 3-year OS 70.7% vs 62.0% (not significant), serious treatment-related events 18.1% vs 50.7%
 - [Kucera et al., JAMA Netw Open 2023: survival disparities between Black and White patients with uterine cancer](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10111180/) - NCDB, 274,838 patients; 5-year survival 58.6% vs 78.5%; histologic subtype linked to about 54% of the gap; insurance about 11.5% under age 65
 - [Eakin et al., Curr Opin Obstet Gynecol 2023: trends and disparities in high-risk endometrial cancer](https://pmc.ncbi.nlm.nih.gov/articles/PMC9812879) - 5-year relative survival 63% Black vs 84% White women, the largest Black-White gap of any cancer
+- [Top gynecologic cancer news of 2026 (Targeted Oncology)](https://www.targetedonc.com/view/top-gynecologic-cancer-news-2026) - TroFuse-005 and PDUFA date
 
 ## Research log
 
+- 2027-01-01: Confirmed the sac-TMT priority review with a June 15, 2027 goal date. No new Phase 3 readout. Forecast unchanged.
 - 2026-12-01: Full review. No approval, rejection or pivotal readout found since the last review. Forecast unchanged.
 - 2026-11-05: First full record. Split into FIGO stages I-IV with England stage survival from Cancer Research UK (2013-2017) and US stage shares from SEER. Covered molecular classification, 2023-24 immunotherapy approvals, rising incidence and the US racial survival gap. Uterine sarcoma excluded.
 

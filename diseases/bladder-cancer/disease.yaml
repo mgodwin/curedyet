@@ -27,7 +27,7 @@ status:
     but rarely cures it. A BCG shortage since 2019 limits the main treatment for early disease, and in
     parts of Africa and the Middle East bladder cancer linked to schistosomiasis is common and treatment
     harder to reach.
-  last_reviewed: '2026-12-01'
+  last_reviewed: '2027-01-01'
 treatment:
   best:
   - Transurethral resection (TURBT) and surveillance cystoscopy
@@ -135,6 +135,9 @@ pipeline:
   effect_note: Already approved; it doubled survival and some complete responders stay well for years,
     but most people still die of the cancer.
 recent:
+- date: "2026-12"
+  text: "At SUO, PIVOT-006 showed 75% of intermediate-risk patients on cretostimogene were recurrence-free at 12 months versus 42% with surveillance."
+  url: https://finviz.com/news/430385/late-breaking-cretostimogene-grenadenorepvec-data-at-the-society-of-urologic-oncologys-annual-meeting-continue-to-reinforce-its-potential-as-a-backbone-therapy-across-the-nmibc-disease-spectrum
 - date: 2026-11
   text: "CG Oncology said the PIVOT-006 Phase 3 trial of cretostimogene cut recurrence risk in intermediate-risk non-muscle-invasive bladder cancer."
   url: https://www.globenewswire.com/news-release/2026/11/16/3403439/0/en/pivot-006-phase-3-registrational-trial-demonstrates-unprecedented-improvement-in-recurrence-free-survival-rfs-for-intermediate-risk-and-high-grade-ta-non-muscle-invasive-bladder-ca.html
@@ -157,10 +160,9 @@ recent:
     in situ.
   url: https://www.targetedonc.com/view/fda-approves-intravesical-gemcitabine-delivery-for-bladder-cancer
 next_milestone:
-  date: '2026-12'
-  url: https://www.nasdaq.com/articles/cg-oncology-touts-cretostimogene-data-bla-progress-bladder-cancer-push
-  what: CG Oncology expects to complete its rolling application for cretostimogene in BCG-unresponsive
-    high-risk non-muscle-invasive bladder cancer by year end.
+  date: "2027-03"
+  url: https://finviz.com/news/430385/late-breaking-cretostimogene-grenadenorepvec-data-at-the-society-of-urologic-oncologys-annual-meeting-continue-to-reinforce-its-potential-as-a-backbone-therapy-across-the-nmibc-disease-spectrum
+  what: "CG Oncology plans to submit its cretostimogene BLA for BCG-unresponsive high-risk non-muscle-invasive bladder cancer, with a second BLA for intermediate-risk disease in Q2 2027."
 ai:
   impact: some
   note: An AI test that reads routine pathology slides to sort early bladder cancers by risk won FDA Breakthrough

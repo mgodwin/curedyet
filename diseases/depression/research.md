@@ -13,9 +13,11 @@ Evidence behind this disease's record. Every claim in disease.yaml should trace 
 - [Kalshi: COMP360 FDA approval date market](https://kalshi.com/markets/kxfdaapprovaldatecmps/compass-pathways-drug-approval/kxfdaapprovaldatecmps-360) - about 81% before July 2027 (Nov 2026)
 - [Xenon Q3 2026 results (Nov 9, 2026)](https://finviz.com/news/419393/xenon-reports-q3-2026-financial-results-and-provides-business-update) - X-NOVA2 topline Dec 2026; enrollment pause
 - [NL Times: antidepressant long-term comparison (Nov 14, 2026)](https://nltimes.nl/2026/11/14/study-three-antidepressants-beat-fluoxetine-active-ingredient-prozac-long-term) - Radboud review of 115 trials in The Lancet Psychiatry
+- [Positive Phase 3 topline data on azetukalner for MDD (Psychiatric Times)](https://www.psychiatrictimes.com/view/positive-phase-3-topline-data-on-azetukalner-for-the-treatment-of-major-depressive-disorder) - X-NOVA2 results, Dec 2026
 
 ## Research log
 
+- 2027-01-01: Pulled in out of turn: X-NOVA2 met its primary endpoint (HAMD-17 -3.94 vs placebo at week 6), with 19.8% stopping for side effects vs 1.7%. Xenon meets FDA in Q1 2027. A new daily treatment, not a cure, so forecast unchanged.
 - 2026-12-15: Full review. No approval, rejection or pivotal readout found since the last review. Forecast unchanged.
 - 2026-11-15: Full review. Compass completed the COMP360 NDA on Nov 9 (rolling review, priority voucher, no published decision date); Kalshi prices FDA approval at about 81% before July 2027. Xenon moved X-NOVA2 topline to Dec 2026 and paused new enrollment after a safety review. A Lancet Psychiatry network analysis (Nov 2026) ranked escitalopram, agomelatine and duloxetine best for lasting recovery. Psilocybin would add an option for treatment-resistant depression, not a cure for most, so the forecast is unchanged.
 - 2026-11-03: Baseline research for the first Cure Watch snapshot (level, treatment, pipeline, forecasts).

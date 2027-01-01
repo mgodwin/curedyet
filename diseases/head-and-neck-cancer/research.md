@@ -30,6 +30,7 @@ Evidence behind this disease's record. Every claim in disease.yaml should trace 
 
 ## Research log
 
+- 2027-01-01: Full review, including December approvals lists and ASH/SABCS coverage. No approval, rejection or pivotal readout that changes the outlook. Forecast unchanged.
 - 2026-12-01: Full review. FDA granted accelerated approval to subcutaneous amivantamab for recurrent or metastatic head and neck squamous cell cancer after platinum and PD-1 therapy (Nov 5, 2026). It treats advanced disease, so the cure forecast is unchanged.
 - 2026-11-05: First full record. Split into HPV-positive oropharyngeal cancer (non-metastatic), early and advanced HPV-negative cancer, and recurrent or metastatic disease, because HPV status changes outlook more than site does. Survival from SEER (2016-2022), RTOG 1016 and KEYNOTE-048. Prevention block placed on the HPV-positive variant only, since HPV vaccination does not prevent tobacco- and alcohol-related cancers.
 

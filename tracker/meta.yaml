@@ -1,15 +1,15 @@
 # Latest summary, written by each update (1st, 8th, 15th and 22nd). `week` is a running update number.
 repo: mgodwin/curedyet
-week: 8
-updated: '2026-12-22'
-next_update: '2027-01-01'
-headline: "No metabolic, genetic or heart condition moved closer to a cure this update. The FDA approved CagriSema for obesity, and a key fatty liver trial was delayed."
+week: 9
+updated: '2027-01-01'
+next_update: '2027-01-08'
+headline: "The FDA approved a new CAR-T cell therapy for myeloma and set a June date for the first personalized mRNA cancer vaccine. No cancer moved closer to a cure this update."
 this_week:
-- "This update reviewed the metabolic, genetic, heart and other groups, 29 conditions in all. No cure level, treatment burden or long-range forecast changed. The acceleration index is 22%."
-- "The FDA approved CagriSema, now called Glemway, the first weekly shot that pairs a GLP-1 drug with an amylin analog. People lost about 20% of their weight in its main trial. Like other obesity drugs it works only while taken."
-- "Inventiva delayed Phase 3 results for lanifibranor in fatty liver disease after it judged the liver biopsy reads unreliable. It will give a new timeline in early 2027. The Bundibugyo Ebola epidemic reached 13,392 confirmed cases including 6,710 deaths in DRC by Dec 15."
-- "The lupus check now shows as resolved yes against our 85% forecast. The last update reported it but did not save it. Two checks were added: lorundrostat approval for high blood pressure and Abivax's obefazimod filing."
-- "Watch next: the FDA decisions on lorundrostat (Dec 22) and anito-cel for myeloma (Dec 23), sura-vec gene therapy results for macular degeneration, and z-rostudirsen for Duchenne (Jan 21)."
+- "This update reviewed all 22 cancers and the seven pipeline stages. No cancer changed its cure level, treatment burden or long-range forecast. The acceleration index stays at 22%."
+- "The FDA gave accelerated approval to anito-cel, a third BCMA CAR-T therapy for myeloma, after 95% of heavily treated patients responded. It also set June 28 to decide on intismeran, Merck and Moderna's personalized mRNA vaccine given with pembrolizumab after melanoma surgery. It would be the first approved vaccine of its kind. ASH and SABCS brought strong Phase 3 results in myeloma, lymphoma and triple-negative breast cancer, but none shows a cure."
+- "Three conditions were pulled in out of turn. Xenon's azetukalner met its goal in a Phase 3 depression trial. The FDA approved lorundrostat for hard-to-control blood pressure. Abivax filed obefazimod for ulcerative colitis. All three add treatments, not cures, so their forecasts held."
+- "Futures Watch raised its odds of transformative AI to 36% from 33%, so the biology, design and simulation stages each rose 1 point. Anthropic CEO Dario Amodei repeated in his company's IPO roadshow that AI could end cancer and other major diseases within a decade. We log that as a signal from someone with a stake, and it moved no number. Isomorphic Labs missed its own goal of a first human trial by the end of 2026. The Ebola epidemic in DRC reached 13,759 confirmed cases including 6,917 deaths by Dec 22."
+- "Four checks resolved: anito-cel, lorundrostat and the obefazimod filing came true, and no pandemic was declared. Watch next: the FDA decision on zanzalintinib for colorectal cancer (Mar 3), CG Oncology's bladder cancer filing (March), and the intismeran decision (Jun 28)."
 scorecard:
 - id: chk-lung-cancer
   label: FDA approves ivonescimab for EGFR-mutated NSCLC by 2026-12-31
@@ -47,3 +47,27 @@ scorecard:
   outcome: 1
   resolvedOn: '2026-12-04'
   brier: 0.0225
+- id: chk-myeloma
+  label: "FDA approves anito-cel (anitocabtagene autoleucel) for relapsed or refractory myeloma by 2026-12-31"
+  forecast: 85
+  outcome: 1
+  resolvedOn: '2027-01-01'
+  brier: 0.0225
+- id: chk-hypertension
+  label: "FDA approves lorundrostat for hypertension by 2027-03-31"
+  forecast: 75
+  outcome: 1
+  resolvedOn: '2027-01-01'
+  brier: 0.0625
+- id: chk-ibd
+  label: "Abivax announces submission of the obefazimod NDA for ulcerative colitis by 2027-03-31"
+  forecast: 75
+  outcome: 1
+  resolvedOn: '2027-01-01'
+  brier: 0.0625
+- id: chk-h5n1
+  label: "WHO declares a new pandemic (H5N1 or other) by 2026-12-31"
+  forecast: 1
+  outcome: 0
+  resolvedOn: '2027-01-01'
+  brier: 0.0001

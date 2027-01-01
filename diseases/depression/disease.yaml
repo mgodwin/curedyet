@@ -19,7 +19,7 @@ status:
     from an episode. About a third do not respond to two or more drugs; esketamine, augmenting drugs,
     ECT and TMS help some of them. Only about a third of people with depression get treatment even in
     high-income countries.
-  last_reviewed: '2026-12-15'
+  last_reviewed: '2027-01-01'
 treatment:
   best:
   - Psychotherapy (CBT, behavioral activation)
@@ -70,6 +70,9 @@ pipeline:
   stage: Phase 3
   url: https://clinicaltrials.gov/study/NCT06963021
 recent:
+- date: "2026-12"
+  text: "Xenon's X-NOVA2 Phase 3 of azetukalner met its main goal in major depression, though about 1 in 5 stopped the drug for side effects."
+  url: https://www.psychiatrictimes.com/view/positive-phase-3-topline-data-on-azetukalner-for-the-treatment-of-major-depressive-disorder
 - date: 2026-11
   text: Compass completed its NDA for COMP360 psilocybin in treatment-resistant depression, the first full
     psilocybin filing with the FDA.
@@ -81,10 +84,7 @@ recent:
 - date: 2025-11
   text: FDA approved lumateperone as adjunctive therapy for MDD based on two Phase 3 trials.
   url: https://www.indianpharmapost.com/regulatory/johnson-johnson-gets-fda-nod-for-new-depression-treatment-18193
-next_milestone:
-  date: 2026-12
-  url: https://finviz.com/news/419393/xenon-reports-q3-2026-financial-results-and-provides-business-update
-  what: Topline results from Xenon's X-NOVA2 Phase 3 of azetukalner in major depression
+next_milestone: null
 ai:
   impact: low
   note: No AI-discovered antidepressant is near approval; AI mainly appears in digital therapy and screening

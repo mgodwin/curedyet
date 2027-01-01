@@ -6,9 +6,7 @@ tracking: active
 summary: A severe, often fatal viral hemorrhagic fever caused by several ebolavirus species, spread by
   contact with body fluids.
 toll:
-  text: '2026 Bundibugyo outbreak: 13,392 confirmed cases including 6,710 deaths in DRC as of 15 Dec 2026,
-    plus 20 cases in Uganda, 9 cases and 2 deaths in Kenya and one case from Nigeria (ECDC); historic outbreaks
-    kill roughly 25-90% of cases.'
+  text: "2026 Bundibugyo outbreak: 13,759 confirmed cases including 6,917 deaths in DRC as of 22 Dec 2026, plus 20 cases in Uganda, 9 cases and 2 deaths in Kenya (declared over 23 Dec) and one case from Nigeria (ECDC); historic outbreaks kill roughly 25-90% of cases."
   url: https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-12-17
 status:
   level: 3

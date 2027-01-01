@@ -9,23 +9,23 @@ cleared_when: 'AI or new tools routinely identify validated causal targets for d
   or biology foundation models used routinely in target choice.'
 status: easing
 odds_much_faster:
-  by_2030: 23
+  by_2030: 24
   by_2035: 40
 ai_linked: true
-status_note: 'There is one strong test case: Insilico''s AI-ranked target TNIK (rentosertib, for lung
-  fibrosis) entered a 320-patient Phase 3 in mid-2026, but results aren''t due until about Dec 2029. Virtual-cell
-  models are growing fast (Xaira X-Cell has 4.9B parameters; Arc runs a zero-shot challenge in 2026),
-  yet in Arc''s 2025 challenge no entry beat a naive baseline on mean absolute error. AI maps of cell wiring
-  are now checked in living cells: Google DeepMind''s AlphaFold Kinome (Dec 2026) ranks which kinase tags
-  each protein site, beats wet-lab peptide screens on human data, and its new yeast predictions held up
-  in live-cell tests. It covers serine/threonine kinases only and is not peer reviewed, so the odds rise
-  by 2 points, the cap without a discrete event. Anthropic''s Claude Conjectures (Dec 17, 2026) adds a
-  new way to find biology: thousands of Claude agents mined public genome and protein data and Anthropic
-  kept several hundred candidate discoveries. A few have early support in test-tube experiments, none
-  in a living organism, and none names a drug target for a disease yet. It nudges P(open | jagged) from
-  13% to 14%. Calibration: P(open | transformative AI) about 45%, P(open | jagged) about 14%, P(open
-  | plateau) about 3%. Weighted by Futures Watch''s AI odds (0.33/0.59/0.08, up from the 0.30/0.60/0.10
-  used before) that gives about 23%, and human confirmation lags discovery by years.'
+status_note: 'There is one strong test case: Insilico''s AI-ranked target TNIK (rentosertib, for lung fibrosis)
+  entered a 320-patient Phase 3 in mid-2026, but results aren''t due until about Dec 2029. Virtual-cell models
+  are growing fast (Xaira X-Cell has 4.9B parameters; Arc runs a zero-shot challenge in 2026), yet in Arc''s
+  2025 challenge no entry beat a naive baseline on mean absolute error. AI maps of cell wiring are now checked
+  in living cells: Google DeepMind''s AlphaFold Kinome (Dec 2026) ranks which kinase tags each protein site,
+  beats wet-lab peptide screens on human data, and its new yeast predictions held up in live-cell tests. It
+  covers serine/threonine kinases only and is not peer reviewed, so the odds rise by 2 points, the cap without
+  a discrete event. Anthropic''s Claude Conjectures (Dec 17, 2026) adds a new way to find biology: thousands
+  of Claude agents mined public genome and protein data and Anthropic kept several hundred candidate discoveries.
+  A few have early support in test-tube experiments, none in a living organism, and none names a drug target
+  for a disease yet. It nudges P(open | jagged) from 13% to 14%. Calibration: P(open | transformative AI) about
+  45%, P(open | jagged) about 14%, P(open | plateau) about 3%. Weighted by Futures Watch''s AI odds (0.36/0.56/0.08
+  as of Jan 2027, up from 0.33/0.59/0.08) that gives 0.45 x 0.36 + 0.14 x 0.56 + 0.03 x 0.08, about 24%, and
+  human confirmation lags discovery by years.'
 time_today:
   low: 3
   high: 10
@@ -41,6 +41,10 @@ time_best_case:
     was chosen as the vaccine target within days of the genome release in January 2020, and Insilico used
     its AI target-discovery platform to nominate TNIK for lung fibrosis before designing rentosertib.'
 signals:
+- asOf: 2026-12
+  name: "Futures Watch AI scenario odds (transformative/jagged/plateau)"
+  url: https://raw.githubusercontent.com/mgodwin/futureswatch/main/questions/ai-capability.yaml
+  value: "36/56/8 as of Dec 2026 (was 33/59/8)"
 - asOf: 2026-07
   name: AI-derived novel targets with positive Phase 3 data
   url: https://www.bio-itworld.com/news/2026/07/08/insilico-medicine-launches-phase-iii-trial-for-ai-developed-drug
@@ -71,6 +75,8 @@ watch: A virtual-cell model clearly beating baselines on unseen cell types in in
   predictions lead to a new human drug target, and whether it extends to tyrosine kinases. Also whether any Claude Conjecture
   is confirmed in living cells and turns into a disease target or drug program.
 sources:
+- title: "Futures Watch: AI capability question (scenario odds)"
+  url: https://raw.githubusercontent.com/mgodwin/futureswatch/main/questions/ai-capability.yaml
 - title: 'ACC: PCSK9, From Discovery and Validation to Therapy'
   url: https://www.acc.org/Latest-in-Cardiology/Articles/2014/07/18/16/07/PCSK9-From-Discovery-and-Validation-to-Therapy
 - title: 'ScienceDaily: Timelines of translational science (McNamee, Walsh and Ledley, PLOS ONE 2017)'

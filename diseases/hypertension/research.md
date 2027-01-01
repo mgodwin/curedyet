@@ -19,9 +19,11 @@ Evidence behind this disease's record. Every claim in disease.yaml should trace 
 - [CI Today: CMS finalises national coverage for renal denervation (Oct 2025)](https://citoday.com/news/cms-finalizes-national-coverage-determination-for-renal-denervation-systems-1) - Symplicity Spyral and Paradise, both FDA-approved Nov 2023
 - [Williams et al., Lancet Diabetes Endocrinol 2017: PASO outcomes after adrenalectomy (PubMed)](https://pubmed.ncbi.nlm.nih.gov/28576687/) - 705 patients: 94% complete biochemical success, 37% complete clinical success, 47% partial
 - [Endocrine Society guideline: Management of primary aldosteronism (2016, PubMed)](https://pubmed.ncbi.nlm.nih.gov/26934393/) - primary aldosteronism is common among people with hypertension (above 5%, possibly above 10%); surgery for unilateral disease, mineralocorticoid antagonists for bilateral
+- [FDA approves lorundrostat (HCPLive)](https://www.hcplive.com/view/fda-approves-lorundrostat-lohypto-for-hypertension) - Dec 21, 2026 approval
 
 ## Research log
 
+- 2027-01-01: Pulled in out of turn: FDA approved lorundrostat on Dec 21, 2026, resolving the check yes. It adds a daily pill for resistant hypertension, so level and forecast are unchanged.
 - 2026-12-22: Full review. No approval, rejection or pivotal readout found since the last review. Forecast unchanged.
 - 2026-11-22: Full review. No approval, rejection or pivotal readout found since the last review. Forecast unchanged.
 - 2026-11-05: Baseline research for the first Cure Watch record (level, treatment, variants, pipeline, forecasts). Split into primary and secondary high blood pressure because secondary causes can sometimes be cured by surgery while primary cannot; resistant high blood pressure kept inside primary because its outlook is still lifelong control.

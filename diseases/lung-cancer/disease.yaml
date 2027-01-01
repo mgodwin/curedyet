@@ -21,7 +21,7 @@ status:
     raises cure rates in stage II-III. Metastatic disease is treated with targeted drugs (EGFR, ALK,
     ROS1, HER2 and others) or immunotherapy, which give years of control for some but rarely cure. Small
     cell lung cancer is still rarely cured.
-  last_reviewed: '2026-12-01'
+  last_reviewed: '2027-01-01'
 treatment:
   best:
   - Surgery or stereotactic radiation for early disease
@@ -118,11 +118,7 @@ recent:
   text: ACS reported lung cancer 5-year survival rose from 15% to 28%, and distant-stage survival from
     2% to 10%.
   url: https://pressroom.cancer.org/cancer-statistics-report-2026
-next_milestone:
-  date: '2027-01-04'
-  url: https://www.cancernetwork.com/view/fda-accepts-snda-for-taletrectinib-in-ros1-positive-nsclc
-  what: FDA decision on the taletrectinib (Ibtrozi) supplemental application for advanced ROS1-positive
-    NSCLC.
+next_milestone: null
 ai:
   impact: some
   note: AI reading of low-dose CT scans for nodule risk is spreading in screening programs, while AI-designed
