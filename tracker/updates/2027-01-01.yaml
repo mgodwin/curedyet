@@ -1,0 +1,69 @@
+date: '2027-01-01'
+week: 9
+headline: "The FDA approved a new CAR-T cell therapy for myeloma and set a June date for the first personalized mRNA cancer vaccine. No cancer moved closer to a cure this update."
+summary: "Reviewed all 22 cancers and the seven pipeline stages, and pulled in depression, high blood pressure and Crohn's and colitis for December news. No level, treatment burden or long-range forecast changed. Three AI-linked stages rose 1 point each as Futures Watch raised its transformative-AI odds; the acceleration index stays at 22%. Four checks resolved."
+changes:
+- target: "Biology: odds of much faster by 2030"
+  from: 23
+  to: 24
+  why: "Futures Watch's AI scenario odds moved to 36/56/8 from 33/59/8; the stage's calibration is unchanged."
+  url: https://raw.githubusercontent.com/mgodwin/futureswatch/main/questions/ai-capability.yaml
+- target: "Design: odds of much faster by 2030"
+  from: 42
+  to: 43
+  why: "Same Futures Watch reweighting. Isomorphic Labs had not announced its first human trial by its end-2026 target."
+  url: https://raw.githubusercontent.com/mgodwin/futureswatch/main/questions/ai-capability.yaml
+- target: "Simulation: odds of much faster by 2030"
+  from: 33
+  to: 34
+  why: "Same Futures Watch reweighting: 0.58 x 0.36 + 0.22 x 0.56 + 0.05 x 0.08."
+  url: https://raw.githubusercontent.com/mgodwin/futureswatch/main/questions/ai-capability.yaml
+- target: "Myeloma check: FDA approves anito-cel by 2026-12-31"
+  from: 85
+  to: 100
+  why: "Resolved yes: accelerated approval as Zenddmya in December 2026."
+  url: https://www.onclive.com/view/fda-approves-anito-cel-for-r-r-multiple-myeloma
+  disease: myeloma
+- target: "High blood pressure check: FDA approves lorundrostat by 2027-03-31"
+  from: 75
+  to: 100
+  why: "Resolved yes: FDA approved lorundrostat (Lohypto) on Dec 21, 2026."
+  url: https://www.hcplive.com/view/fda-approves-lorundrostat-lohypto-for-hypertension
+  disease: hypertension
+- target: "Crohn's and colitis check: Abivax submits the obefazimod NDA by 2027-03-31"
+  from: 75
+  to: 100
+  why: "Resolved yes: Abivax submitted the NDA on Dec 23, 2026."
+  url: https://finviz.com/news/436316/abivax-submits-new-drug-application-to-us-fda-for-obefazimod-for-the-treatment-of-ulcerative-colitis
+  disease: ibd
+- target: "H5N1 check: WHO declares a new pandemic by 2026-12-31"
+  from: 1
+  to: 0
+  why: "Resolved no: no pandemic was declared in 2026."
+  url: https://www.lines.com/prediction-markets/science/new-pandemic-in-2026
+  disease: h5n1
+news:
+- text: "Myeloma: The FDA gave accelerated approval to anito-cel (Zenddmya), a third BCMA CAR-T cell therapy, after 95% of patients responded in its main trial."
+  date: '2026-12-22'
+  url: https://www.onclive.com/view/fda-approves-anito-cel-for-r-r-multiple-myeloma
+  disease: myeloma
+- text: "Melanoma: The FDA granted priority review to Merck and Moderna's personalized mRNA vaccine intismeran with pembrolizumab, with a decision due June 28, 2027."
+  date: '2026-12-22'
+  url: https://www.cancernetwork.com/view/fda-gives-priority-review-to-intismeran-autogene-combo-in-resected-melanoma
+  disease: melanoma
+- text: "Major depression: Xenon's azetukalner met its main goal in the X-NOVA2 Phase 3, though about 1 in 5 stopped it for side effects."
+  date: '2026-12-16'
+  url: https://www.psychiatrictimes.com/view/positive-phase-3-topline-data-on-azetukalner-for-the-treatment-of-major-depressive-disorder
+  disease: depression
+- text: "High blood pressure: The FDA approved lorundrostat (Lohypto) for blood pressure not controlled on other drugs."
+  date: '2026-12-21'
+  url: https://www.hcplive.com/view/fda-approves-lorundrostat-lohypto-for-hypertension
+  disease: hypertension
+- text: "Bladder cancer: Cretostimogene kept 75% of intermediate-risk patients recurrence-free at a year versus 42% with watching; CG Oncology plans its first BLA in March."
+  date: '2026-12-04'
+  url: https://finviz.com/news/430385/late-breaking-cretostimogene-grenadenorepvec-data-at-the-society-of-urologic-oncologys-annual-meeting-continue-to-reinforce-its-potential-as-a-backbone-therapy-across-the-nmibc-disease-spectrum
+  disease: bladder-cancer
+- text: "Ebola: ECDC counted 13,759 confirmed Bundibugyo cases including 6,917 deaths in DRC as of Dec 22; Kenya was declared Ebola-free."
+  date: '2026-12-23'
+  url: https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-12-23
+  disease: ebola

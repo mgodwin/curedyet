@@ -33,9 +33,11 @@ Evidence behind this disease's record. Every claim in disease.yaml should trace 
 - [WHO Disease Outbreak News 630 (Nov 2026)](https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON630) - Bundibugyo outbreak counts to Nov 17
 - [ECDC: Bundibugyo Ebola updates (Nov 2026)](https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026) - DRC counts to Nov 24
 - [ECDC: Bundibugyo Ebola update (Dec 17, 2026)](https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-12-17) - DRC and other-country counts to Dec 15
+- [ECDC: Bundibugyo Ebola update (23 Dec 2026)](https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-12-23) - DRC 13,759 confirmed and 6,917 deaths as of 22 Dec; Kenya declared over
 
 ## Research log
 
+- 2027-01-01: Toll refreshed from ECDC's Dec 23 update (DRC data to Dec 21). Kenya was declared Ebola-free on Dec 23. No forecast change.
 - 2026-12-22: Outbreak toll refreshed from ECDC (data to Dec 15, 2026): 13,392 confirmed cases including 6,710 deaths in DRC; Nigeria declared Ebola-free on Dec 7.
 - 2026-12-08: Full review. Outbreak toll refreshed from ECDC (data to Dec 1, 2026): 12,484 confirmed cases including 6,162 related deaths in DRC. No treatment or vaccine efficacy results yet. Forecast unchanged.
 - 2026-12-01: Outbreak toll refreshed from ECDC (data to Nov 24, 2026): 12,021 confirmed cases and 5,904 related deaths in DRC.

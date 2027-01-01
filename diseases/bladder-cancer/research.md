@@ -26,9 +26,11 @@ Evidence behind this disease's record. Every claim in disease.yaml should trace 
 - [LabMedica: AI pathology test gets FDA Breakthrough designation (May 2026)](https://mobile.labmedica.com/pathology/articles/294810629/ai-pathology-test-receives-fda-breakthrough-for-bladder-cancer-risk-stratification.html) - Valar Labs' Vesta risk test from routine slides in NMIBC
 - [CG Oncology: PIVOT-006 Phase 3 results (Nov 2026)](https://www.globenewswire.com/news-release/2026/11/16/3403439/0/en/pivot-006-phase-3-registrational-trial-demonstrates-unprecedented-improvement-in-recurrence-free-survival-rfs-for-intermediate-risk-and-high-grade-ta-non-muscle-invasive-bladder-ca.html) - recurrence-free survival in intermediate-risk NMIBC
 - [AJMC: November FDA approvals across 5 cancers (Nov 2026)](https://www.ajmc.com/view/november-fda-approvals-bring-new-options-across-5-cancers) - durvalumab plus enfortumab vedotin approval
+- [CG Oncology SUO 2026 cretostimogene data (GlobeNewswire via Finviz)](https://finviz.com/news/430385/late-breaking-cretostimogene-grenadenorepvec-data-at-the-society-of-urologic-oncologys-annual-meeting-continue-to-reinforce-its-potential-as-a-backbone-therapy-across-the-nmibc-disease-spectrum) - PIVOT-006 detail and BLA timing
 
 ## Research log
 
+- 2027-01-01: CG Oncology presented full PIVOT-006 data (12-month RFS 75.1% vs 41.7%, HR 0.32) and now plans the BCG-unresponsive BLA in March, later than its year-end guidance. Forecast unchanged; added a short-range check.
 - 2026-12-01: Full review. FDA approved perioperative durvalumab plus enfortumab vedotin for cisplatin-ineligible muscle-invasive disease (Nov 13, 2026). PIVOT-006 showed cretostimogene cut recurrence in intermediate-risk NMIBC (Nov 16). Both add options but do not change the cure fraction yet, so the forecast is unchanged.
 - 2026-11-05: First full record. Split into non-muscle-invasive, muscle-invasive and metastatic disease. Survival from SEER (2016-2022) and Cancer Research UK (England 2016-2020), both before the 2025-26 perioperative approvals; trial figures from NIAGARA, KEYNOTE-905, KEYNOTE-B15 and EV-302. Added the BCG shortage and the newer intravesical drugs with dates.
 

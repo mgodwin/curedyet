@@ -14,9 +14,11 @@ Evidence behind this disease's record. Every claim in disease.yaml should trace 
 - [SEER Cancer Stat Facts: Female Breast Cancer](https://seer.cancer.gov/statfacts/html/breast.html) - survival by stage
 - [Roche: FDA approves Wilserdly for early ER-positive breast cancer (Nov 2026)](https://www.roche.com/media/releases/med-cor-2026-11-23) - approval date, indication and lidERA results
 - [AJMC: November FDA approvals across 5 cancers (Nov 2026)](https://www.ajmc.com/view/november-fda-approvals-bring-new-options-across-5-cancers) - November 2026 cancer approvals with dates
+- [SABCS 2026 top 10 insights (OncoDaily)](https://oncodaily.com/breast-oncology/sabcs-2026-3) - Phase 3 results summary
 
 ## Research log
 
+- 2027-01-01: SABCS 2026 reviewed: OptiTROP-Breast03 positive (PFS 12.1 vs 6.0 months), SERENA-4 and SWOG S1418 negative. Level 4 status unchanged.
 - 2026-12-01: Full review. FDA approved giredestrant (Wilserdly) for adjuvant treatment of intermediate- to high-risk early ER-positive, HER2-negative disease on Nov 23, 2026 (lidERA HR 0.70), and with everolimus for ESR1-mutated advanced disease on Nov 16. The effect on cure rates is modest, so the forecast is unchanged.
 - 2026-11-04: Added status.groups rating each stage on the cure ladder with its own burden and survival.
 - 2026-11-03: Baseline research for the first Cure Watch snapshot (level, treatment, pipeline, forecasts).

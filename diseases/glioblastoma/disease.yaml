@@ -20,7 +20,7 @@ status:
     with Optune tumor treating fields. Median survival is still well under two years, and tumors with
     unmethylated MGMT respond worst. Recurrent disease has no reliably effective option; bevacizumab delays
     progression but does not extend survival.
-  last_reviewed: '2026-12-01'
+  last_reviewed: '2027-01-01'
 treatment:
   best:
   - Maximal safe resection
@@ -74,6 +74,9 @@ pipeline:
   stage: Phase 2
   url: https://practicalneurology.com/news/survaxm-vaccine-evaluated-in-phase-2b-trial-for-those-with-newly-diagnosed-glioblastoma/2488651/
 recent:
+- date: "2026-12"
+  text: "Northwest Bio closed long-term follow-up of its DCVax-L Phase 3 and said 47 of 331 patients lived more than 5 years; the data are preliminary and compared with external controls."
+  url: https://www.cancernetwork.com/view/dcvax-l-phase-3-trial-closes-long-term-survival-follow-up-in-glioblastoma
 - date: 2026-06
   text: 'Phase 3 TRIDENT failed: starting tumor treating fields during chemoradiation did not improve
     survival (17.7 vs 17.5 months).'

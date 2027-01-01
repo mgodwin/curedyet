@@ -13,9 +13,11 @@ Evidence behind this disease's record. Every claim in disease.yaml should trace 
 - [SEER Cancer Stat Facts: Diffuse Large B-Cell Lymphoma](https://seer.cancer.gov/statfacts/html/dlbcl.html) - survival by subtype
 - [SEER Cancer Stat Facts: Follicular Lymphoma](https://seer.cancer.gov/statfacts/html/follicular.html) - survival by subtype
 - [ASH 2024 abstract: Racial and Socioeconomic Disparities in Survival Outcomes of Mantle Cell Lymphoma (SEER 2000-2021)](https://ash.confex.com/ash/2024/webprogram/Paper212410.html) - survival by subtype
+- [8 biggest ASH 2026 takeaways (CURE)](https://www.curetoday.com/view/shorter-treatment-deeper-remissions-8-biggest-ash-2026-takeaways) - MANGROVE and marginal zone data
 
 ## Research log
 
+- 2027-01-01: ASH 2026 brought MANGROVE in mantle cell lymphoma and phase 3 bispecific data (SUNMO, STARGLO, CELESTIMO) in relapsed disease. Forecast unchanged; first-line bispecific data in DLBCL still pending.
 - 2026-12-01: Full review. No approval, rejection or pivotal readout found since the last review. Forecast unchanged.
 - 2026-11-04: Added status.groups rating each subtype on the cure ladder with its own burden and survival.
 - 2026-11-03: Baseline research for the first Cure Watch snapshot (level, treatment, pipeline, forecasts).

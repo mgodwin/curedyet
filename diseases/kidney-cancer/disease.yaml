@@ -24,7 +24,7 @@ status:
     disease, immunotherapy combinations such as nivolumab with ipilimumab or pembrolizumab with axitinib
     or lenvatinib extend life by years for many, and about 1 in 10 have complete responses that can last,
     but most still progress.
-  last_reviewed: '2026-12-01'
+  last_reviewed: '2027-01-01'
 treatment:
   best:
   - Partial or radical nephrectomy
@@ -127,7 +127,7 @@ next_milestone:
   date: '2026-12'
   url: https://www.sec.gov/Archives/edgar/data/0000939767/000093976726000058/exel20260331exhibit991.htm
   what: Expected topline results of STELLAR-304, zanzalintinib plus nivolumab for advanced non-clear cell
-    kidney cancer (guided for the second half of 2026).
+    kidney cancer (guided for the second half of 2026; not reported as of 2027-01-01).
 ai:
   impact: low
   note: Deep learning models can help tell benign from malignant small kidney masses on CT in research

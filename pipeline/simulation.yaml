@@ -10,24 +10,23 @@ cleared_when: Cleared when computational models (virtual cell / bio foundation m
   control arms shrinking trials and in-silico evidence in submissions.
 status: easing
 odds_much_faster:
-  by_2030: 33
+  by_2030: 34
   by_2035: 57
 ai_linked: true
-status_note: 'Narrow mechanistic models are already accepted: FDA took Certara Simcyp PBPK simulations
-  in place of at least ten clinical pharmacology studies for asciminib (Mar 2026), EMA has qualified Unlearn''s
-  digital-twin PROCOVA method, and in Jun 2026 FDA accepted its first in-silico tool (an AI digital liver
-  model for DILI) into ISTAND, though only at the letter-of-intent stage. The AI-heavy frontier lags:
-  Arc''s 2025 Virtual Cell Challenge models did not consistently beat naive baselines, Boltz-2 affinity
-  correlation hit about 0.66 on an FEP+ subset but did poorly on 5 of 8 blinded Recursion assays, and
-  FDA''s Jan 2025 AI-credibility guidance was still a draft as of Apr 2026 (FDA and EMA did publish joint
-  good-AI-practice principles in Jan 2026). Virtual-cell models are now starting to beat simple
-  averages. Google DeepMind''s open CellGemma (Dec 2026) beat a population-average baseline on all 32
-  of its own benchmarks, and drugs it picked made resistant thyroid cancer cells killable by CAR T cells
-  in the lab. Arc''s 2026 challenge winner closed 44% of the gap from the average to a repeat experiment,
-  though cell-specific responses stay hard. Neither is peer reviewed or used by regulators yet, so the
-  odds rose by 2 points, the cap without a discrete event. In Dec 2026 the scenario weights moved to
-  Futures Watch''s AI odds (0.33/0.59/0.08, up from 0.30/0.60/0.10), so pOpen2030 = 0.58 x 0.33
-  (transformative) + 0.22 x 0.59 (jagged) + 0.05 x 0.08 (plateau) = 0.33.'
+status_note: 'Narrow mechanistic models are already accepted: FDA took Certara Simcyp PBPK simulations in place
+  of at least ten clinical pharmacology studies for asciminib (Mar 2026), EMA has qualified Unlearn''s digital-twin
+  PROCOVA method, and in Jun 2026 FDA accepted its first in-silico tool (an AI digital liver model for DILI)
+  into ISTAND, though only at the letter-of-intent stage. The AI-heavy frontier lags: Arc''s 2025 Virtual Cell
+  Challenge models did not consistently beat naive baselines, Boltz-2 affinity correlation hit about 0.66 on
+  an FEP+ subset but did poorly on 5 of 8 blinded Recursion assays, and FDA''s Jan 2025 AI-credibility guidance
+  was still a draft as of Apr 2026 (FDA and EMA did publish joint good-AI-practice principles in Jan 2026).
+  Virtual-cell models are now starting to beat simple averages. Google DeepMind''s open CellGemma (Dec 2026)
+  beat a population-average baseline on all 32 of its own benchmarks, and drugs it picked made resistant thyroid
+  cancer cells killable by CAR T cells in the lab. Arc''s 2026 challenge winner closed 44% of the gap from
+  the average to a repeat experiment, though cell-specific responses stay hard. Neither is peer reviewed or
+  used by regulators yet, so the odds rose by 2 points, the cap without a discrete event. In Jan 2027 the scenario
+  weights moved to Futures Watch''s latest AI odds (0.36/0.56/0.08, up from 0.33/0.59/0.08), so pOpen2030 =
+  0.58 x 0.36 (transformative) + 0.22 x 0.56 (jagged) + 0.05 x 0.08 (plateau) = 0.34.'
 shortens:
 - preclinical
 - trials
@@ -37,6 +36,10 @@ effect_note: Model-informed drug development saved one large sponsor about 10 mo
   trials can enroll fewer people. FDA's 2025 plan to accept AI toxicity models and organoids in place
   of some animal studies targets the preclinical stage, though no time savings have been quantified yet.
 signals:
+- asOf: 2026-12
+  name: "Futures Watch AI scenario odds (transformative/jagged/plateau)"
+  url: https://raw.githubusercontent.com/mgodwin/futureswatch/main/questions/ai-capability.yaml
+  value: "36/56/8 as of Dec 2026 (was 33/59/8)"
 - asOf: 2026-11
   name: 'Virtual Cell Challenge: top models beat naive baselines on all metrics'
   url: https://arcinstitute.org/news/virtual-cell-challenge-2026-wrap-up
@@ -60,6 +63,8 @@ signals:
 watch: Independent benchmarks of Google's CellGemma, and whether FDA finalizes its AI-credibility
   guidance or qualifies an AI/in-silico tool.
 sources:
+- title: "Futures Watch: AI capability question (scenario odds)"
+  url: https://raw.githubusercontent.com/mgodwin/futureswatch/main/questions/ai-capability.yaml
 - title: Impact of Model-Informed Drug Development on Drug Development Cycle Times and Clinical Trial
     Cost (CPT 2025)
   url: https://www.citedrive.com/en/discovery/impact-of-modelinformed-drug-development-on-drug-development-cycle-times-and-clinical-trial-cost

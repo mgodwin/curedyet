@@ -30,10 +30,10 @@
   disease: h5n1
   label: WHO declares a new pandemic (H5N1 or other) by 2026-12-31
   resolves_by: '2026-12-31'
-  prob: 1
-  resolved: null
-  last_forecast: null
-  note: ''
+  prob: 0
+  resolved: 'no'
+  last_forecast: 1
+  note: "Resolved no on 2027-01-01; last forecast 1%. WHO declared no new pandemic in 2026."
   url: https://www.lines.com/prediction-markets/science/new-pandemic-in-2026
 - id: chk-hepatitis-b
   disease: hepatitis-b
@@ -184,26 +184,62 @@
   disease: myeloma
   label: FDA approves anito-cel (anitocabtagene autoleucel) for relapsed or refractory myeloma by 2026-12-31
   resolves_by: '2026-12-31'
-  prob: 85
-  resolved: null
-  last_forecast: null
-  note: ''
-  url: https://www.sec.gov/Archives/edgar/data/1786205/000119312526063955/d112937dex991.htm
+  prob: 100
+  resolved: 'yes'
+  last_forecast: 85
+  note: "Resolved yes on 2027-01-01; last forecast 85%. FDA granted accelerated approval to anito-cel (Zenddmya) on Dec 21-22, 2026."
+  url: https://www.onclive.com/view/fda-approves-anito-cel-for-r-r-multiple-myeloma
 - id: chk-ibd
   disease: ibd
   label: Abivax announces submission of the obefazimod NDA for ulcerative colitis by 2027-03-31
   resolves_by: '2027-03-31'
-  prob: 75
-  resolved: null
-  last_forecast: null
-  note: Abivax guided submission by end of 2026 after a positive pre-NDA meeting; no submission found as of 2026-12-22.
-  url: https://www.pharmafocuseurope.com/news/abivax-advances-nda-plans-for-obefazimod
+  prob: 100
+  resolved: 'yes'
+  last_forecast: 75
+  note: "Resolved yes on 2027-01-01; last forecast 75%. Abivax announced it submitted the obefazimod NDA on Dec 23, 2026."
+  url: https://finviz.com/news/436316/abivax-submits-new-drug-application-to-us-fda-for-obefazimod-for-the-treatment-of-ulcerative-colitis
 - id: chk-hypertension
   disease: hypertension
   label: FDA approves lorundrostat for hypertension by 2027-03-31
   resolves_by: '2027-03-31'
+  prob: 100
+  resolved: 'yes'
+  last_forecast: 75
+  note: "Resolved yes on 2027-01-01; last forecast 75%. FDA approved lorundrostat (Lohypto) on Dec 21, 2026."
+  url: https://www.hcplive.com/view/fda-approves-lorundrostat-lohypto-for-hypertension
+- id: chk-melanoma
+  disease: melanoma
+  label: "FDA approves intismeran autogene plus pembrolizumab for resected melanoma by 2027-06-30"
+  resolves_by: '2027-06-30'
+  prob: 80
+  resolved: null
+  last_forecast: null
+  note: "Priority review; PDUFA date June 28, 2027. Would be the first approved personalized mRNA cancer vaccine."
+  url: https://www.cancernetwork.com/view/fda-gives-priority-review-to-intismeran-autogene-combo-in-resected-melanoma
+- id: chk-uterine-cancer
+  disease: uterine-cancer
+  label: "FDA approves sacituzumab tirumotecan for previously treated endometrial cancer by 2027-06-30"
+  resolves_by: '2027-06-30'
+  prob: 80
+  resolved: null
+  last_forecast: null
+  note: "Priority review; PDUFA date June 15, 2027, based on TroFuse-005."
+  url: https://www.onclive.com/view/sac-tmt-improves-pfs-and-os-is-under-fda-priority-review-in-previously-treated-endometrial-cancer
+- id: chk-colorectal-cancer
+  disease: colorectal-cancer
+  label: "FDA approves zanzalintinib plus atezolizumab for previously treated metastatic colorectal cancer by 2027-03-31"
+  resolves_by: '2027-03-31'
+  prob: 60
+  resolved: null
+  last_forecast: null
+  note: "PDUFA date March 3, 2027 after a three-month review extension."
+  url: https://www.onclive.com/view/fda-extends-review-period-for-zanzalintinib-plus-atezolizumab-nda-in-pretreated-mcrc
+- id: chk-bladder-cancer
+  disease: bladder-cancer
+  label: "CG Oncology announces submission of its cretostimogene BLA for BCG-unresponsive bladder cancer by 2027-04-30"
+  resolves_by: '2027-04-30'
   prob: 75
   resolved: null
   last_forecast: null
-  note: PDUFA date Dec 22, 2026; no decision announced when this check was added that morning.
-  url: https://ir.mineralystx.com/news-events/press-releases/detail/93/mineralys-therapeutics-announces-fda-acceptance-of-nda-for
+  note: "Company guided to March 2027 after missing its year-end 2026 target."
+  url: https://finviz.com/news/430385/late-breaking-cretostimogene-grenadenorepvec-data-at-the-society-of-urologic-oncologys-annual-meeting-continue-to-reinforce-its-potential-as-a-backbone-therapy-across-the-nmibc-disease-spectrum

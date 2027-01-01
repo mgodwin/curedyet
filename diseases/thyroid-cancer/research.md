@@ -14,6 +14,7 @@ Evidence behind this disease's record. Every claim in disease.yaml should trace 
 
 ## Research log
 
+- 2027-01-01: Full review, including December approvals lists and ASH/SABCS coverage. No approval, rejection or pivotal readout that changes the outlook. Forecast unchanged.
 - 2026-12-08: Logged Google DeepMind's CellGemma (released Dec 1, 2026). In cell lines, drugs it prioritized raised GPNMB on thyroid cancer cells with little or none, and GPNMB CAR T cells then killed them. Lab-only and not peer reviewed, so no level or forecast change. Added an ai note.
 - 2026-12-01: Full review. No approval, rejection or pivotal readout found since the last review. Forecast unchanged.
 - 2026-11-22: Activated from proposed. Added the ACS 2026 toll. Disease-level reached year matches the follicular and papillary variants (1975). Added a forecast for anaplastic disease.

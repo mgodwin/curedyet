@@ -11,6 +11,7 @@ Evidence behind this disease's record. Every claim in disease.yaml should trace 
 
 ## Research log
 
+- 2027-01-01: Full review, including December approvals lists and ASH/SABCS coverage. No approval, rejection or pivotal readout that changes the outlook. Forecast unchanged.
 - 2026-12-01: Full review. No approval, rejection or pivotal readout found since the last review. Forecast unchanged.
 - 2026-11-22: Activated from proposed. Disease-level reached years match the primary variant (1989). Added a forecast for the advanced variant.
 - 2026-11-17: Added as a proposed disease at Mark's request. Level, toll and treatment drafted from the sources above; forecasts left for the next rotation update.
